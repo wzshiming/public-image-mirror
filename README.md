@@ -34,19 +34,19 @@ docker run -d -P m.daocloud.io/public.ecr.aws/nginx/nginx
 **增加前缀** (推荐方式)。比如：
 
 ``` log
-              registry.k8s.io/pause
+              registry.k8s.io/kube-apiserver
                  |
                  V
-m.daocloud.io/registry.k8s.io/pause
+m.daocloud.io/registry.k8s.io/kube-apiserver
 ```
 
 或者 支持的镜像仓库 的 *前缀替换* 就可以使用。比如：
 
 ``` log
-        registry.k8s.io/pause
+        registry.k8s.io/kube-apiserver
              |
              V
-   k8s.m.daocloud.io/pause
+   k8s.m.daocloud.io/kube-apiserver
 ```
 
 ## 支持前缀替换的 Registry (不推荐)
@@ -75,17 +75,6 @@ m.daocloud.io/registry.k8s.io/pause
 [请参考文档](https://github.com/DaoCloud/public-image-mirror/tree/main/docs/local-cache)
 
 ### 加速 Kubneretes
-
-#### 加速安装 kubeadm
-
-``` yaml
-apiVersion: kubeadm.k8s.io/v1beta3
-kind: ClusterConfiguration
-dns:
-  imageRepository: k8s.m.daocloud.io/coredns
-imageRepository: k8s.m.daocloud.io
-...
-```
 
 #### 加速所有 Pod
 
