@@ -12,8 +12,6 @@ gcr.io/**
 ghcr.io/666ghj/bettafish
 ghcr.io/9001/copyparty-ac
 ghcr.io/aas-ee/open-web-search
-ghcr.io/abhigyanpatwari/gitnexus
-ghcr.io/abhigyanpatwari/gitnexus-web
 ghcr.io/actions/**
 ghcr.io/advplyr/audiobookshelf
 ghcr.io/agent-infra/**
@@ -68,7 +66,6 @@ ghcr.io/crazy-max/fail2ban
 ghcr.io/danny-avila/librechat-dev
 ghcr.io/daocloud/**
 ghcr.io/dbt-labs/dbt-core
-ghcr.io/decohererk/decotv
 ghcr.io/deepflowio/rust-build
 ghcr.io/devmachine-fr/cert-manager-alidns-webhook
 ghcr.io/dexidp/**
@@ -165,7 +162,6 @@ ghcr.io/llm-d/**
 ghcr.io/loft-sh/kubernetes
 ghcr.io/logseq/logseq-webapp
 ghcr.io/luckjiawei/podux
-ghcr.io/lunatechlab/moontv
 ghcr.io/luskits/**
 ghcr.io/macbre/nginx-http3
 ghcr.io/mastodon/mastodon
@@ -233,14 +229,12 @@ ghcr.io/sumologic/**
 ghcr.io/suwayomi/suwayomi-server
 ghcr.io/suwayomi/tachidesk
 ghcr.io/systemed/tilemaker
-ghcr.io/szemeng76/lunatv
 ghcr.io/tangly1024/notionnext
 ghcr.io/tektoncd/**
 ghcr.io/telepresenceio/*
 ghcr.io/thomiceli/opengist
 ghcr.io/timeplus-io/**
 ghcr.io/tiryoh/ros2-desktop-vnc
-ghcr.io/toeverything/affine-graphql
 ghcr.io/umami-software/umami
 ghcr.io/unifabric-io/**
 ghcr.io/universaloj/**
