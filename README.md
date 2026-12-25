@@ -65,7 +65,7 @@ m.daocloud.io/registry.k8s.io/pause
 | k8s.gcr.io         | k8s-gcr.m.daocloud.io | k8s.gcr.io 已被迁移到 registry.k8s.io          |
 | registry.k8s.io    | k8s.m.daocloud.io     |                                                |
 | quay.io            | quay.m.daocloud.io    |                                                |
-| registry.ollama.ai | ollama.m.daocloud.io  | 实验内测中，[使用方法](#加速-ollama--deepseek) |
+| registry.ollama.ai | ollama.m.daocloud.io  | 实验内测中，[使用方法](#加速-ollama) |
 
 ## 最佳实践
 
@@ -134,20 +134,20 @@ location = "k8s.m.daocloud.io"
 
 * 参考 Podman 官方文档: [registries.conf](https://github.com/containers/image/blob/main/docs/containers-registries.conf.5.md)
 
-### 加速 Ollama & DeepSeek
+### 加速 Ollama
 
-#### 加速使用 Deepseek-R1 模型（实验内测中）
+#### 加速使用 Qwen3 模型（实验内测中）
 
 在已经运行 Ollama（[安装方法](https://ollama.com/blog/ollama-is-now-available-as-an-official-docker-image)，容器名为 `ollama`）的前提下，可以通过加速源拉取模型
 
-注：目前 Ollama 官方源的下载速度已经很快，您也可以直接使用[官方源](https://ollama.com/library/deepseek-r1:1.5b)。
+注：目前 Ollama 官方源的下载速度已经很快，您也可以直接使用[官方源](https://ollama.com/library/qwen3:0.6b)。
 
 ```bash
 # 使用加速源
-docker exec -it ollama ollama run ollama.m.daocloud.io/library/deepseek-r1:1.5b
+docker exec -it ollama ollama run ollama.m.daocloud.io/library/qwen3:0.6b
 
 # 或直接使用官方源下载模型
-# docker exec -it ollama ollama run deepseek-r1:1.5b
+# docker exec -it ollama ollama run qwen3:0.6b
 ```
 
 ## [友情链接]加速二剑客
