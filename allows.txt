@@ -5,7 +5,6 @@ cr.agentgateway.dev/**
 cr.kgateway.dev/kgateway-dev/*
 cr.l5d.io/**
 cr.weaviate.io/**
-dhi.io/**
 docker.elastic.co/**
 docker.getcollate.io/openmetadata/*
 docker.osgeo.org/**
