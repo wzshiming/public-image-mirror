@@ -17,7 +17,7 @@
 ```yaml
 services:
   registry:
-    image: m.daocloud.io/docker.io/library/registry:3
+    image: registry:3
     restart: unless-stopped
     ports:
     - 8888:8888
@@ -70,8 +70,8 @@ systemctl restart docker
 
 后续就像 `m.daocloud.io` 加前缀一样, 只需要在原始镜像地址前加上 `<your-registry-ip>:<your-registry-port>/` 即可。
 
-例如，拉取 `docker.io/library/nginx:latest` 镜像，可以使用以下命令：
+例如，拉取 `registry.k8s.io/pause:3.10` 镜像，可以使用以下命令：
 ```bash
-docker pull <your-registry-ip>:<your-registry-port>/docker.io/library/nginx:latest
+docker pull <your-registry-ip>:<your-registry-port>/registry.k8s.io/pause:3.10
 ```
 
