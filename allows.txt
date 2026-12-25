@@ -65,7 +65,6 @@ ghcr.io/coqui-ai/tts
 ghcr.io/corentinth/it-tools
 ghcr.io/cowboysysop/pytest
 ghcr.io/crazy-max/fail2ban
-ghcr.io/cross-rs/**
 ghcr.io/danny-avila/librechat-dev
 ghcr.io/daocloud/**
 ghcr.io/dbt-labs/dbt-core
@@ -269,7 +268,6 @@ public.ecr.aws/appmesh/**
 public.ecr.aws/bitnami/*
 public.ecr.aws/cloudwatch-agent/**
 public.ecr.aws/datadog/**
-public.ecr.aws/docker/**
 public.ecr.aws/dynatrace/**
 public.ecr.aws/eks-distro/**
 public.ecr.aws/karpenter/**
@@ -346,7 +344,6 @@ registry.jujucharms.com/**
 registry.k8s.io/**
 registry.librechat.ai/**
 registry.opensource.zalan.do/**
-registry.supertokens.io/**
 rocks.canonical.com/**
 us-central1-docker.pkg.dev/k8s-staging-images/**
 us-central1-docker.pkg.dev/keephq/keep/keep-api
