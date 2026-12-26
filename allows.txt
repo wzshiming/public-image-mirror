@@ -1,705 +1,705 @@
-code.forgejo.org/forgejo/forgejo
-code.forgejo.org/forgejo/runner
-codeberg.org/forgejo/forgejo
-cr.agentgateway.dev/**
-cr.kgateway.dev/kgateway-dev/*
-cr.l5d.io/**
-docker.elastic.co/beats/filebeat-oss
-docker.elastic.co/beats/metricbeat-oss
-docker.elastic.co/elasticsearch/elasticsearch-oss
-docker.elastic.co/kibana/kibana-oss
-docker.elastic.co/logstash/logstash-oss
-docker.osgeo.org/**
-gcr.io/cadvisor/*
-gcr.io/distroless/**
-ghcr.io/9001/copyparty-ac
-ghcr.io/aas-ee/open-web-search
-ghcr.io/actions/**
-ghcr.io/advplyr/audiobookshelf
-ghcr.io/agent-substrate/**
-ghcr.io/ajnart/homarr
-ghcr.io/amamba-io/**
-ghcr.io/anduin2017/how-to-cook
-ghcr.io/anomalyco/opencode
-ghcr.io/ansible/awx
-ghcr.io/ansible/awx-ee
-ghcr.io/ansible/awx-operator
-ghcr.io/ansible/receptor
-ghcr.io/apache/camel-karavan-operator
-ghcr.io/apache/flink-kubernetes-operator
-ghcr.io/apache/shardingsphere-proxy
-ghcr.io/apple/**
-ghcr.io/aquasecurity/node-collector
-ghcr.io/aquasecurity/trivy
-ghcr.io/aquasecurity/trivy-checks
-ghcr.io/aquasecurity/trivy-db
-ghcr.io/aquasecurity/trivy-java-db
-ghcr.io/aquasecurity/trivy-operator
-ghcr.io/argoproj/argo-helm/**
-ghcr.io/astral-sh/**
-ghcr.io/authzed/spicedb
-ghcr.io/authzed/spicedb-operator
-ghcr.io/axoflow/axosyslog
-ghcr.io/axoflow/axosyslog-metrics-exporter
-ghcr.io/axoflow/openwec
-ghcr.io/baizeai/dataset-controller
-ghcr.io/baizeai/dataset-data-loader
-ghcr.io/baizeai/kcover-controller
-ghcr.io/baizeai/snapshot-controller
-ghcr.io/benc-uk/kubeview
-ghcr.io/bigcode-project/evaluation-harness
-ghcr.io/bigcode-project/evaluation-harness-multiple
-ghcr.io/biliup/caution
-ghcr.io/brenner-tobias/cloudflared/*
-ghcr.io/canner/wren-ai-service
-ghcr.io/canner/wren-bootstrap
-ghcr.io/canner/wren-engine
-ghcr.io/canner/wren-ui
-ghcr.io/cdelivery-dev/cdelivery
-ghcr.io/cdelivery-dev/cdelivery-agent
-ghcr.io/cdelivery-dev/cdelivery-postgres
-ghcr.io/cdelivery-dev/hurl
-ghcr.io/cdelivery-dev/insight
-ghcr.io/cdelivery-dev/insight-agent
-ghcr.io/cdelivery-dev/pingress
-ghcr.io/chaos-mesh/**
-ghcr.io/chaosblade-io/chaosblade-agent
-ghcr.io/chaosblade-io/chaosblade-box
-ghcr.io/chaosblade-io/chaosblade-box-agent
-ghcr.io/chaosblade-io/chaosblade-operator
-ghcr.io/chaosblade-io/chaosblade-tool
-ghcr.io/chroma-core/chroma
-ghcr.io/cinnamon/kotaemon
-ghcr.io/cloudnative-pg/**
-ghcr.io/cloudtty/cloudshell
-ghcr.io/clusterpedia-io/clusterpedia/apiserver
-ghcr.io/clusterpedia-io/clusterpedia/binding-apiserver
-ghcr.io/clusterpedia-io/clusterpedia/builder
-ghcr.io/clusterpedia-io/clusterpedia/clustersynchro-manager
-ghcr.io/clusterpedia-io/clusterpedia/controller-manager
-ghcr.io/coder/code-marketplace
-ghcr.io/coder/code-server
-ghcr.io/coder/envbuilder
-ghcr.io/codex-team/codex.docs
-ghcr.io/containerd/nerdctl
-ghcr.io/containerd/nydus-snapshotter
-ghcr.io/containerd/stargz-snapshotter
-ghcr.io/controlplaneio-fluxcd/charts/flux-operator
-ghcr.io/controlplaneio-fluxcd/flux-operator
-ghcr.io/controlplaneio-fluxcd/flux-operator-manifests
-ghcr.io/coollabsio/coolify-helper
-ghcr.io/corentinth/it-tools
-ghcr.io/cowboysysop/pytest
-ghcr.io/crazy-max/fail2ban
-ghcr.io/danny-avila/librechat-dev
-ghcr.io/dbt-labs/dbt-core
-ghcr.io/devmachine-fr/cert-manager-alidns-webhook
-ghcr.io/dexidp/**
-ghcr.io/dgtlmoon/changedetection.io
-ghcr.io/ding113/claude-code-hub
-ghcr.io/docling-project/*
-ghcr.io/dtzar/**
-ghcr.io/dynamia-ai/kube-image-watch
-ghcr.io/easytier/easytier
-ghcr.io/edgestorage/*
-ghcr.io/emqx/emqx-operator
-ghcr.io/esphome/esphome
-ghcr.io/estrellaxd/auto_bangumi
-ghcr.io/eunomia-bpf/libbpf-template
-ghcr.io/fatedier/frpc
-ghcr.io/fief-dev/fief
-ghcr.io/fish2018/pansou
-ghcr.io/fission/**
-ghcr.io/flannel-io/*
-ghcr.io/flexget/flexget
-ghcr.io/fluent/**
-ghcr.io/fluxcd/**
-ghcr.io/fullstorydev/grpcui
-ghcr.io/garethgeorge/backrest
-ghcr.io/gcwing/bitfun-relay-server
-ghcr.io/gethomepage/homepage
-ghcr.io/getpaseo/hub
-ghcr.io/getpaseo/paseo-relay
-ghcr.io/getsentry/relay
-ghcr.io/getsentry/sentry
-ghcr.io/getsentry/snuba
-ghcr.io/getsentry/symbolicator
-ghcr.io/getsentry/taskbroker
-ghcr.io/getsentry/vroom
-ghcr.io/github/github-mcp-server
-ghcr.io/go-rod/rod
-ghcr.io/gohugoio/hugo
-ghcr.io/google/addlicense
-ghcr.io/google/cadvisor
-ghcr.io/google/k8s-digester
-ghcr.io/google/kube-startup-cpu-boost
-ghcr.io/google/mtail
-ghcr.io/google/osv-scanner
-ghcr.io/google/slo-generator
-ghcr.io/google/yamlfmt
-ghcr.io/graalvm/*
-ghcr.io/grafana-operator/*
-ghcr.io/grafana/alloy-operator
-ghcr.io/grafana/docker-otel-lgtm
-ghcr.io/grafana/grafana-image-renderer
-ghcr.io/grafana/grafana-operator
-ghcr.io/grafana/helm-charts/*
-ghcr.io/grafana/k6
-ghcr.io/grafana/k6-operator
-ghcr.io/headlamp-k8s/**
-ghcr.io/helm/**
-ghcr.io/hkuds/deeptutor
-ghcr.io/hkuds/lightrag
-ghcr.io/homarr-labs/homarr
-ghcr.io/home-assistant/aarch64-hassio-audio
-ghcr.io/home-assistant/aarch64-hassio-cli
-ghcr.io/home-assistant/aarch64-hassio-dns
-ghcr.io/home-assistant/aarch64-hassio-multicast
-ghcr.io/home-assistant/aarch64-hassio-observer
-ghcr.io/home-assistant/aarch64-hassio-supervisor
-ghcr.io/home-assistant/amd64-hassio-audio
-ghcr.io/home-assistant/amd64-hassio-cli
-ghcr.io/home-assistant/amd64-hassio-dns
-ghcr.io/home-assistant/amd64-hassio-multicast
-ghcr.io/home-assistant/amd64-hassio-observer
-ghcr.io/home-assistant/amd64-hassio-supervisor
-ghcr.io/home-assistant/home-assistant
-ghcr.io/huggingface/chat-ui
-ghcr.io/huggingface/hf-csi-driver
-ghcr.io/huggingface/hf-mount-fuse
-ghcr.io/hwameistor/admission
-ghcr.io/hwameistor/apiserver
-ghcr.io/hwameistor/exporter
-ghcr.io/hwameistor/local-disk-manager
-ghcr.io/hwameistor/local-storage
-ghcr.io/hwameistor/operator
-ghcr.io/hwameistor/scheduler
-ghcr.io/iflytek/**
-ghcr.io/immich-app/postgres
-ghcr.io/inspektor-gadget/gadget/*
-ghcr.io/jd-opensource/charts/joylive-injector
-ghcr.io/jd-opensource/joylive-agent
-ghcr.io/jd-opensource/joylive-injector
-ghcr.io/jimmidyson/configmap-reload
-ghcr.io/jkroepke/access-log-exporter
-ghcr.io/joeferner/redis-commander
-ghcr.io/joernio/joern
-ghcr.io/k3d-io/**
-ghcr.io/k3s-io/**
-ghcr.io/k8snetworkplumbingwg/**
-ghcr.io/kagent-dev/kagent/controller
-ghcr.io/kagent-dev/kagent/golang-adk
-ghcr.io/kagent-dev/kagent/ui
-ghcr.io/karakeep-app/karakeep
-ghcr.io/kdoctor-io/**
-ghcr.io/kedacore/http-add-on-interceptor
-ghcr.io/kedacore/http-add-on-operator
-ghcr.io/kedacore/http-add-on-scaler
-ghcr.io/kedacore/keda
-ghcr.io/kedacore/keda-admission-webhooks
-ghcr.io/kedacore/keda-metrics-apiserver
-ghcr.io/khoj-ai/**
-ghcr.io/kite-org/kite
-ghcr.io/klts-io/**
-ghcr.io/komari-monitor/komari
-ghcr.io/koordinator-sh/**
-ghcr.io/ksmartdata/mysql-operator
-ghcr.io/ksmartdata/mysql-operator-orchestrator
-ghcr.io/ksmartdata/mysql-operator-sidecar-8.0
-ghcr.io/kube-logging/**
-ghcr.io/kube-vip/**
-ghcr.io/kubean-io/**
-ghcr.io/kubeflow/katib/katib-controller
-ghcr.io/kubeflow/katib/katib-db-manager
-ghcr.io/kubeflow/kfp-api-server
-ghcr.io/kubeflow/kfp-driver
-ghcr.io/kubeflow/kfp-frontend
-ghcr.io/kubeflow/kfp-launcher
-ghcr.io/kubeflow/kfp-persistence-agent
-ghcr.io/kubeflow/kfp-scheduled-workflow-controller
-ghcr.io/kubeflow/trainer/trainer-controller-manager
-ghcr.io/kyverno/**
-ghcr.io/labring/calico
-ghcr.io/labring/fastgpt-sandbox
-ghcr.io/libredb/libredb-studio
-ghcr.io/librespeed/speedtest
-ghcr.io/limlll/codex-webui
-ghcr.io/linuxsuren/api-testing
-ghcr.io/linuxsuren/atest-ext-store-orm
-ghcr.io/llm-d/llm-d-inference-sim
-ghcr.io/llm-d/llm-d-model-service
-ghcr.io/llm-d/llm-d-router-disagg-sidecar
-ghcr.io/llm-d/llm-d-router-endpoint-picker
-ghcr.io/llm-d/llm-d-uds-tokenizer
-ghcr.io/loft-sh/kubernetes
-ghcr.io/logseq/logseq-webapp
-ghcr.io/luckjiawei/podux
-ghcr.io/luskits/**
-ghcr.io/mastodon/mastodon
-ghcr.io/matrixhub-ai/**
-ghcr.io/maybe-finance/**
-ghcr.io/megacloudcontainer/cluster-resource-override-admission
-ghcr.io/megacloudcontainer/cluster-resource-override-admission-operator
-ghcr.io/megacloudcontainer/kube-hunter
-ghcr.io/megacloudcontainer/kubeaudit
-ghcr.io/mendableai/firecrawl
-ghcr.io/metatool-ai/metamcp
-ghcr.io/metatube-community/metatube-server
-ghcr.io/microsoft/garnet
-ghcr.io/microsoft/garnet-alpine
-ghcr.io/mlflow/*
-ghcr.io/modelcontextprotocol/inspector
-ghcr.io/mosn/**
-ghcr.io/nextcloud-releases/aio-apache
-ghcr.io/nextcloud-releases/aio-nextcloud
-ghcr.io/nextcloud-releases/aio-notify-push
-ghcr.io/nextcloud-releases/aio-postgresql
-ghcr.io/nextcloud-releases/aio-redis
-ghcr.io/nextcloud-releases/all-in-one
-ghcr.io/nicholas-fedor/watchtower
-ghcr.io/open-telemetry/opentelemetry-operator/*
-ghcr.io/open-webui/mcpo
-ghcr.io/open-webui/oikb
-ghcr.io/openai/**
-ghcr.io/opencidn/**
-ghcr.io/openfaas/classic-watchdog
-ghcr.io/openfaas/faas-cli
-ghcr.io/openfaas/of-watchdog
-ghcr.io/openhands/openhands
-ghcr.io/openinsight-proj/elastic-alert
-ghcr.io/openinsight-proj/jaeger
-ghcr.io/openinsight-proj/openinsight
-ghcr.io/openlistteam/openlist-git
-ghcr.io/ot-container-kit/**
-ghcr.io/parkervcp/yolks
-ghcr.io/php/pie
-ghcr.io/project-hami/hami-dra
-ghcr.io/project-hami/hami-dra-monitor
-ghcr.io/project-hami/hami-dra-webhook
-ghcr.io/project-hami/hami-webui
-ghcr.io/project-hami/hami-webui-be-oss
-ghcr.io/project-hami/hami-webui-fe-oss
-ghcr.io/project-zot/zot
-ghcr.io/project-zot/zot-linux-amd64
-ghcr.io/project-zot/zot-linux-arm64
-ghcr.io/project-zot/zot-minimal
-ghcr.io/projectcontour/**
-ghcr.io/prometheus-community/charts/*
-ghcr.io/pterodactyl/installers
-ghcr.io/pterodactyl/panel
-ghcr.io/pterodactyl/wings
-ghcr.io/rails/**
-ghcr.io/rancher/aks-operator
-ghcr.io/rancher/eks-operator
-ghcr.io/rancher/fleet
-ghcr.io/rancher/fleet-agent
-ghcr.io/rancher/gke-operator
-ghcr.io/rancher/local-path-provisioner
-ghcr.io/rjmalagon/ollama-linux-amd-apu
-ghcr.io/rtsp/**
-ghcr.io/run-ai/chat-ui
-ghcr.io/run-ai/fake-gpu-operator/*
-ghcr.io/run-ai/karta/*
-ghcr.io/seriousm4x/upsnap
-ghcr.io/shipwright-io/**
-ghcr.io/siderolabs/imager
-ghcr.io/siderolabs/installer
-ghcr.io/siderolabs/kubelet
-ghcr.io/siderolabs/talos
-ghcr.io/siderolabs/talosctl
-ghcr.io/siemens/continuous-clearing
-ghcr.io/siemens/ghostwire
-ghcr.io/siemens/kas/*
-ghcr.io/siemens/packetflix
-ghcr.io/siemens/sw360
-ghcr.io/siemens/sw360-frontend
-ghcr.io/siemens/wfx
-ghcr.io/sillytavern/sillytavern
-ghcr.io/songquanpeng/one-api
-ghcr.io/spidernet-io/egressgateway-agent
-ghcr.io/spidernet-io/egressgateway-controller
-ghcr.io/spidernet-io/spiderpool/*
-ghcr.io/spiffe/**
-ghcr.io/spring-ai-alibaba/lynxe
-ghcr.io/sumologic/**
-ghcr.io/suwayomi/suwayomi-server
-ghcr.io/suwayomi/tachidesk
-ghcr.io/systemed/tilemaker
-ghcr.io/tangly1024/notionnext
-ghcr.io/tektoncd/chains/*
-ghcr.io/tektoncd/results/*
-ghcr.io/tektoncd/triggers/*
-ghcr.io/telepresenceio/*
-ghcr.io/thomiceli/opengist
-ghcr.io/timeplus-io/proton
-ghcr.io/tiryoh/ros2-desktop-vnc
-ghcr.io/unifabric-io/**
-ghcr.io/universaloj/**
-ghcr.io/vectordotdev/helm-charts/*
-ghcr.io/victoriametrics/helm-charts/*
-ghcr.io/vllm-project/guidellm
-ghcr.io/vllm-project/semantic-router/dashboard
-ghcr.io/voidzero-dev/vite-plus
-ghcr.io/volcengine/openviking
-ghcr.io/we-promise/sure
-ghcr.io/webassembly/*
-ghcr.io/wei-shaw/sub2api
-ghcr.io/wg-easy/wg-easy
-ghcr.io/wzshiming/anyproxy/*
-ghcr.io/wzshiming/bridge/*
-ghcr.io/wzshiming/easiest/*
-ghcr.io/wzshiming/echoserver/*
-ghcr.io/wzshiming/fake-kubelet/*
-ghcr.io/wzshiming/httpproxy/*
-ghcr.io/wzshiming/kwok/*
-ghcr.io/wzshiming/socks5/*
-ghcr.io/wzshiming/sss/*
-ghcr.io/yanyang-technology-group/ycomm-web
-ghcr.io/yeraze/meshmonitor
-ghcr.io/yetone/magpie
-ghcr.io/ylianst/meshcentral
-ghcr.io/zalando/**
-ghcr.io/zammad/zammad
-ghcr.io/zitadel/**
-k8s.gcr.io/coredns/*
-k8s.gcr.io/kube-apiserver
-k8s.gcr.io/kube-controller-manager
-k8s.gcr.io/kube-proxy
-k8s.gcr.io/kube-scheduler
-ollama.ai/library/all-minilm
-ollama.ai/library/gpt-oss
-ollama.ai/library/nomic-embed-text
-ollama.ai/library/olmo2
-ollama.ai/library/phi4
-ollama.ai/library/qwen3
-ollama.ai/library/smollm2
-public.ecr.aws/appmesh/appmesh-controller
-public.ecr.aws/cloudwatch-agent/**
-public.ecr.aws/eks-distro/**
-public.ecr.aws/karpenter/**
-public.ecr.aws/mackerel/**
-public.ecr.aws/mountpoint-s3-csi-driver/**
-public.ecr.aws/nginx/**
-public.ecr.aws/ubuntu/apache2
-public.ecr.aws/ubuntu/grafana
-public.ecr.aws/ubuntu/memcached
-public.ecr.aws/ubuntu/mysql
-public.ecr.aws/ubuntu/nginx
-public.ecr.aws/ubuntu/postgres
-public.ecr.aws/ubuntu/prometheus
-public.ecr.aws/ubuntu/redis
-public.ecr.aws/ubuntu/squid
-public.ecr.aws/ubuntu/ubuntu
-quay.io/aipipeline/*
-quay.io/argoproj/argo-events
-quay.io/argoproj/argo-rollouts
-quay.io/argoproj/argo-workflows-crdinstaller
-quay.io/argoproj/argocd
-quay.io/argoproj/argocd-applicationset
-quay.io/argoproj/argocli
-quay.io/argoproj/eventbus-controller
-quay.io/argoproj/events-webhook
-quay.io/argoproj/eventsource
-quay.io/argoproj/eventsource-controller
-quay.io/argoproj/kubectl-argo-rollouts
-quay.io/argoproj/sensor
-quay.io/argoproj/sensor-controller
-quay.io/argoproj/workflow-controller
-quay.io/argoprojlabs/*
-quay.io/ascend/*
-quay.io/brancz/kube-rbac-proxy
-quay.io/buildah/*
-quay.io/calico/apiserver
-quay.io/calico/bird
-quay.io/calico/calico
-quay.io/calico/cni
-quay.io/calico/confd
-quay.io/calico/csi
-quay.io/calico/ctl
-quay.io/calico/dikastes
-quay.io/calico/dind
-quay.io/calico/envoy-gateway
-quay.io/calico/envoy-proxy
-quay.io/calico/envoy-ratelimit
-quay.io/calico/felix
-quay.io/calico/flannel-migration-controller
-quay.io/calico/gobgpd
-quay.io/calico/goldmane
-quay.io/calico/guardian
-quay.io/calico/istio-install-cni
-quay.io/calico/istio-pilot
-quay.io/calico/istio-proxyv2
-quay.io/calico/istio-ztunnel
-quay.io/calico/k8s-policy-agent
-quay.io/calico/key-cert-provisioner
-quay.io/calico/kube-controllers
-quay.io/calico/kube-policy-controller
-quay.io/calico/leader-elector
-quay.io/calico/libnetwork-plugin
-quay.io/calico/mock-node
-quay.io/calico/node
-quay.io/calico/node-driver-registrar
-quay.io/calico/node-libnetwork
-quay.io/calico/operator
-quay.io/calico/pilot-webhook
-quay.io/calico/pod2daemon-flexvol
-quay.io/calico/routereflector
-quay.io/calico/test-signer
-quay.io/calico/third-party-cni-plugins
-quay.io/calico/typha
-quay.io/calico/upgrade
-quay.io/calico/webhooks
-quay.io/calico/whisker
-quay.io/calico/whisker-backend
-quay.io/calico/yaobank-customer
-quay.io/calico/yaobank-database
-quay.io/calico/yaobank-summary
-quay.io/ceph/ceph
-quay.io/ceph/cosi
-quay.io/cephcsi/cephcsi
-quay.io/cilium/*
-quay.io/coreos/butane
-quay.io/coreos/coreos-installer
-quay.io/coreos/etcd
-quay.io/coreos/fcct
-quay.io/coreos/flannel
-quay.io/coreos/ignition-validate
-quay.io/csiaddons/k8s-sidecar
-quay.io/external_storage/cephfs-provisioner
-quay.io/external_storage/digitalocean-flexplugin
-quay.io/external_storage/digitalocean-provisioner
-quay.io/external_storage/efs-provisioner
-quay.io/external_storage/flex-provisioner
-quay.io/external_storage/glusterblock-provisioner
-quay.io/external_storage/glusterfile-provisioner
-quay.io/external_storage/glusterfs-simple-provisioner
-quay.io/external_storage/iscsi-controller
-quay.io/external_storage/local-volume-provisioner-amd64
-quay.io/external_storage/local-volume-provisioner-arm
-quay.io/external_storage/local-volume-provisioner-arm64
-quay.io/external_storage/local-volume-provisioner-bootstrap
-quay.io/external_storage/local-volume-provisioner-ppc64le
-quay.io/external_storage/local-volume-provisioner-s390x
-quay.io/external_storage/local-volume-update-pv-to-beta
-quay.io/external_storage/nfs-client-provisioner
-quay.io/external_storage/nfs-client-provisioner-arm
-quay.io/external_storage/openebs-provisioner
-quay.io/external_storage/rbd-provisioner
-quay.io/frrouting/frr
-quay.io/go-skynet/local-ai-addons
-quay.io/goswagger/*
-quay.io/grafana-operator/*
-quay.io/ibm-spectrum-scale/*
-quay.io/jaegertracing/*
-quay.io/jetstack/base-static
-quay.io/jetstack/base-static-csi
-quay.io/jetstack/cert-manager-acmesolver
-quay.io/jetstack/cert-manager-acmesolver-amd64
-quay.io/jetstack/cert-manager-acmesolver-arm
-quay.io/jetstack/cert-manager-acmesolver-arm64
-quay.io/jetstack/cert-manager-acmesolver-ppc64le
-quay.io/jetstack/cert-manager-acmesolver-s390x
-quay.io/jetstack/cert-manager-approver-policy
-quay.io/jetstack/cert-manager-cainjector
-quay.io/jetstack/cert-manager-cainjector-amd64
-quay.io/jetstack/cert-manager-cainjector-arm
-quay.io/jetstack/cert-manager-cainjector-arm64
-quay.io/jetstack/cert-manager-cainjector-ppc64le
-quay.io/jetstack/cert-manager-cainjector-s390x
-quay.io/jetstack/cert-manager-controller
-quay.io/jetstack/cert-manager-controller-amd64
-quay.io/jetstack/cert-manager-controller-arm
-quay.io/jetstack/cert-manager-controller-arm64
-quay.io/jetstack/cert-manager-controller-ppc64le
-quay.io/jetstack/cert-manager-controller-s390x
-quay.io/jetstack/cert-manager-csi-driver
-quay.io/jetstack/cert-manager-csi-driver-spiffe
-quay.io/jetstack/cert-manager-csi-driver-spiffe-approver
-quay.io/jetstack/cert-manager-ctl
-quay.io/jetstack/cert-manager-ctl-amd64
-quay.io/jetstack/cert-manager-ctl-arm
-quay.io/jetstack/cert-manager-ctl-arm64
-quay.io/jetstack/cert-manager-ctl-ppc64le
-quay.io/jetstack/cert-manager-ctl-s390x
-quay.io/jetstack/cert-manager-google-cas-issuer
-quay.io/jetstack/cert-manager-ingress-shim
-quay.io/jetstack/cert-manager-istio-agent
-quay.io/jetstack/cert-manager-istio-csr
-quay.io/jetstack/cert-manager-package-debian
-quay.io/jetstack/cert-manager-startupapicheck
-quay.io/jetstack/cert-manager-startupapicheck-amd64
-quay.io/jetstack/cert-manager-startupapicheck-arm
-quay.io/jetstack/cert-manager-startupapicheck-arm64
-quay.io/jetstack/cert-manager-startupapicheck-ppc64le
-quay.io/jetstack/cert-manager-startupapicheck-s390x
-quay.io/jetstack/cert-manager-trust
-quay.io/jetstack/cert-manager-webhook
-quay.io/jetstack/cert-manager-webhook-amd64
-quay.io/jetstack/cert-manager-webhook-arm
-quay.io/jetstack/cert-manager-webhook-arm64
-quay.io/jetstack/cert-manager-webhook-ppc64le
-quay.io/jetstack/cert-manager-webhook-s390x
-quay.io/jetstack/charts/*
-quay.io/jetstack/cmctl
-quay.io/jetstack/kube-oidc-proxy
-quay.io/jetstack/metrics-server-amd64
-quay.io/jetstack/navigator-apiserver
-quay.io/jetstack/navigator-controller
-quay.io/jetstack/navigator-pilot-cassandra
-quay.io/jetstack/navigator-pilot-elasticsearch
-quay.io/jetstack/policy-approver
-quay.io/jetstack/trust-manager
-quay.io/jetstack/trust-pkg-debian-bookworm
-quay.io/jetstack/trust-pkg-debian-trixie
-quay.io/jetstack/ubuntu-nsenter
-quay.io/jetstack/vault-helper
-quay.io/jetstack/vault-issuer
-quay.io/jetstack/vault-unsealer
-quay.io/jetstack/version-checker
-quay.io/jupyter/all-spark-notebook
-quay.io/jupyter/base-notebook
-quay.io/jupyter/datascience-notebook
-quay.io/jupyter/docker-stacks-foundation
-quay.io/jupyter/julia-notebook
-quay.io/jupyter/minimal-notebook
-quay.io/jupyter/pyspark-notebook
-quay.io/jupyter/r-notebook
-quay.io/jupyter/scipy-notebook
-quay.io/jupyter/tmpnb
-quay.io/jupyterhub/*
-quay.io/k0sproject/bootloose-alpine3.18
-quay.io/k0sproject/bootloose-alpine3.19
-quay.io/k0sproject/bootloose-alpine3.22
-quay.io/k0sproject/bootloose-alpine3.23
-quay.io/k0sproject/bootloose-amazonlinux2023
-quay.io/k0sproject/bootloose-debian10
-quay.io/k0sproject/bootloose-debian12
-quay.io/k0sproject/bootloose-debian13
-quay.io/k0sproject/bootloose-fedora38
-quay.io/k0sproject/bootloose-fedora42
-quay.io/k0sproject/bootloose-rockylinux9
-quay.io/k0sproject/bootloose-ubuntu18.04
-quay.io/k0sproject/bootloose-ubuntu20.04
-quay.io/k0sproject/bootloose-ubuntu22.04
-quay.io/k0sproject/bootloose-ubuntu24.04
-quay.io/k0sproject/bootloose-ubuntu26.04
-quay.io/k0sproject/calico-cni
-quay.io/k0sproject/calico-kube-controllers
-quay.io/k0sproject/calico-node
-quay.io/k0sproject/cni-node
-quay.io/k0sproject/coredns
-quay.io/k0sproject/envoy-distroless
-quay.io/k0sproject/etcd
-quay.io/k0sproject/k0s
-quay.io/k0sproject/k0s-distroless
-quay.io/k0sproject/k0s-gvisor-plugin
-quay.io/k0sproject/k0s-wasm-plugin
-quay.io/k0sproject/k0smotron
-quay.io/k0sproject/kube-proxy
-quay.io/k0sproject/kube-router
-quay.io/k0sproject/metrics-server
-quay.io/k0sproject/prometheus
-quay.io/k0sproject/pushgateway-ttl
-quay.io/k8scsi/*
-quay.io/kata-containers/kata-debug
-quay.io/kata-containers/kata-monitor
-quay.io/kata-containers/kata-monitor-ci
-quay.io/kata-containers/kata-webhook-example
-quay.io/kata-containers/kubectl
-quay.io/kata-containers/numa
-quay.io/keycloak/keycloak
-quay.io/kiali/*
-quay.io/kiwigrid/*
-quay.io/kuberay/*
-quay.io/kubernetes-ingress-controller/*
-quay.io/kubernetes-sigs/*
-quay.io/kubespray/kubespray
-quay.io/kubespray/vagrant
-quay.io/kubevirt/*
-quay.io/libpod/skopeo_cidev
-quay.io/martinhelmich/kube-mail
-quay.io/martinhelmich/prometheus-nginxlog-exporter
-quay.io/martinhelmich/spacicon
-quay.io/metallb/*
-quay.io/minio/directpv
-quay.io/minio/kes
-quay.io/minio/operator
-quay.io/minio/warp
-quay.io/mittwald/kubernetes-replicator
-quay.io/nmstate/*
-quay.io/nuclio/auth-proxy
-quay.io/nuclio/autoscaler
-quay.io/nuclio/controller
-quay.io/nuclio/dashboard
-quay.io/nuclio/dlx
-quay.io/nuclio/handler-builder-dotnetcore-onbuild
-quay.io/nuclio/handler-builder-golang-onbuild
-quay.io/nuclio/handler-builder-java-onbuild
-quay.io/nuclio/handler-builder-nodejs-onbuild
-quay.io/nuclio/handler-builder-python-onbuild
-quay.io/nuclio/handler-builder-ruby-onbuild
-quay.io/nuclio/nuclio-base
-quay.io/nuclio/nuclio-base-alpine
-quay.io/nuclio/nuclio-builder
-quay.io/nuclio/processor
-quay.io/nuclio/scaler
-quay.io/nuclio/uhttpc
-quay.io/openstack.kolla/*
-quay.io/operator-framework/*
-quay.io/operatorhubio/minio-operator
-quay.io/opstree/k8s-vault-webhook
-quay.io/opstree/logging-operator
-quay.io/opstree/mongodb-operator
-quay.io/opstree/redis-operator
-quay.io/podman/*
-quay.io/prometheus-operator/*
-quay.io/prometheus/*
-quay.io/prometheuscommunity/*
-quay.io/pypa/*
-quay.io/quarkus/*
-quay.io/redhat-developer/code-quarkus
-quay.io/redhat-developer/devspaces-multicluster-redirector
-quay.io/redhat-developer/gitops-backend
-quay.io/redhat-developer/gitops-commit-status
-quay.io/redhat-developer/openshift-jenkins-operator
-quay.io/sameersbn/squid
-quay.io/skopeo/*
-quay.io/soketi/soketi
-quay.io/spotahome/redis-operator
-quay.io/spotahome/service-level-operator
-quay.io/strimzi/*
-quay.io/submariner/*
-quay.io/tigera/operator
-registry.gitlab.com/purelb/purelb/purelb
-registry.heroiclabs.com/heroiclabs/nakama
-registry.k8s.io/autoscaling/*
-registry.k8s.io/coredns/*
-registry.k8s.io/dns/*
-registry.k8s.io/ingress-nginx/*
-registry.k8s.io/kube-apiserver
-registry.k8s.io/kube-controller-manager
-registry.k8s.io/kube-proxy
-registry.k8s.io/kube-scheduler
-registry.k8s.io/kube-state-metrics/*
-registry.k8s.io/metrics-server/*
-registry.librechat.ai/danny-avila/librechat-dev
-registry.librechat.ai/danny-avila/librechat-dev-api
-registry.librechat.ai/danny-avila/librechat-rag-api-dev-lite
-registry.librechat.ai/librechat-ai/librechat-admin-panel
-registry.librechat.ai/librechat-ai/librechat-dev
-registry.librechat.ai/librechat-ai/librechat-dev-api
-registry.librechat.ai/librechat-ai/librechat-rag-api-dev-lite
-registry.opensource.zalan.do/acid/logical-backup
-registry.opensource.zalan.do/acid/pgbouncer
-registry.opensource.zalan.do/acid/postgres-operator
-us-central1-docker.pkg.dev/keephq/keep/keep-ui
-us.gcr.io/k8s-artifacts-prod/autoscaling/*
-us.gcr.io/k8s-artifacts-prod/coredns/*
-us.gcr.io/k8s-artifacts-prod/dns/*
-us.gcr.io/k8s-artifacts-prod/ingress-nginx/*
-us.gcr.io/k8s-artifacts-prod/kube-apiserver
-us.gcr.io/k8s-artifacts-prod/kube-controller-manager
-us.gcr.io/k8s-artifacts-prod/kube-proxy
-us.gcr.io/k8s-artifacts-prod/kube-scheduler
-us.gcr.io/k8s-artifacts-prod/kube-state-metrics/*
-us.gcr.io/k8s-artifacts-prod/metrics-server/*
+code.forgejo.org/forgejo/forgejo # GPL-3.0-or-later | https://code.forgejo.org/forgejo/forgejo/src/branch/v18.0/forgejo/LICENSE
+code.forgejo.org/forgejo/runner # GPL-3.0 | https://code.forgejo.org/forgejo/runner/src/branch/main/LICENSE
+codeberg.org/forgejo/forgejo # GPL-3.0-or-later | https://code.forgejo.org/forgejo/forgejo/src/branch/v18.0/forgejo/README.md
+cr.agentgateway.dev/** # Apache-2.0 | https://github.com/orgs/agentgateway/packages?visibility=public
+cr.kgateway.dev/kgateway-dev/* # Apache-2.0 | https://github.com/kgateway-dev/kgateway
+cr.l5d.io/** # Apache-2.0 | https://github.com/orgs/linkerd/packages?visibility=public
+docker.elastic.co/beats/filebeat-oss # Apache-2.0 | https://github.com/elastic/beats/blob/HEAD/LICENSE.txt
+docker.elastic.co/beats/metricbeat-oss # Apache-2.0 | https://github.com/elastic/beats/blob/HEAD/LICENSE.txt
+docker.elastic.co/elasticsearch/elasticsearch-oss # Apache-2.0 | https://github.com/elastic/elasticsearch/blob/v7.10.2/LICENSE.txt
+docker.elastic.co/kibana/kibana-oss # Apache-2.0 | https://github.com/elastic/kibana/blob/v7.10.2/LICENSE.txt
+docker.elastic.co/logstash/logstash-oss # Apache-2.0 | https://github.com/elastic/logstash/blob/HEAD/LICENSE.txt
+docker.osgeo.org/** # 各项目开源许可（核实记录未逐一列名） | https://docker.osgeo.org/v2/_catalog
+gcr.io/cadvisor/* # Apache-2.0 | https://github.com/google/cadvisor/blob/HEAD/LICENSE
+gcr.io/distroless/** # Apache-2.0 | https://github.com/GoogleContainerTools/distroless/blob/HEAD/LICENSE
+ghcr.io/9001/copyparty-ac # MIT / GPL | https://github.com/9001/copyparty/blob/HEAD/LICENSE
+ghcr.io/aas-ee/open-web-search # Apache-2.0 | https://github.com/Aas-ee/open-webSearch/blob/HEAD/LICENSE
+ghcr.io/actions/** # MIT / Apache-2.0 | https://github.com/orgs/actions/packages?visibility=public
+ghcr.io/advplyr/audiobookshelf # GPL-3.0 | https://github.com/advplyr/audiobookshelf/blob/HEAD/LICENSE
+ghcr.io/agent-substrate/** # Apache-2.0 | https://github.com/orgs/agent-substrate/packages?visibility=public
+ghcr.io/ajnart/homarr # MIT | https://github.com/ajnart/homarr/blob/v0.16.1/LICENSE
+ghcr.io/amamba-io/** # MIT | https://github.com/orgs/amamba-io/packages?visibility=public
+ghcr.io/anduin2017/how-to-cook # Unlicense / MIT | https://github.com/Anduin2017/HowToCook/blob/HEAD/LICENSE
+ghcr.io/anomalyco/opencode # MIT | https://github.com/anomalyco/opencode/blob/HEAD/LICENSE
+ghcr.io/ansible/awx # Apache-2.0 | https://github.com/ansible/awx/blob/HEAD/LICENSE.md
+ghcr.io/ansible/awx-ee # Apache-2.0 | https://github.com/ansible/awx-ee/blob/HEAD/LICENSE.md
+ghcr.io/ansible/awx-operator # Apache-2.0 | https://github.com/ansible/awx-operator/blob/HEAD/LICENSE
+ghcr.io/ansible/receptor # Apache-2.0 | https://github.com/ansible/receptor/blob/HEAD/LICENSE.md
+ghcr.io/apache/camel-karavan-operator # Apache-2.0 | https://github.com/apache/camel-karavan/blob/HEAD/LICENSE.txt
+ghcr.io/apache/flink-kubernetes-operator # Apache-2.0 | https://github.com/apache/flink-kubernetes-operator/blob/HEAD/LICENSE
+ghcr.io/apache/shardingsphere-proxy # Apache-2.0 | https://github.com/apache/shardingsphere/blob/HEAD/LICENSE
+ghcr.io/apple/** # Apache-2.0 | https://github.com/orgs/apple/packages?visibility=public
+ghcr.io/aquasecurity/node-collector # Apache-2.0 | https://github.com/aquasecurity/k8s-node-collector/blob/HEAD/LICENSE
+ghcr.io/aquasecurity/trivy # Apache-2.0 | https://github.com/aquasecurity/trivy/blob/HEAD/LICENSE
+ghcr.io/aquasecurity/trivy-checks # MIT | https://github.com/aquasecurity/trivy-checks/blob/HEAD/LICENSE
+ghcr.io/aquasecurity/trivy-db # Apache-2.0 | https://github.com/aquasecurity/trivy/blob/HEAD/docs/guide/advanced/self-hosting.md
+ghcr.io/aquasecurity/trivy-java-db # Apache-2.0 | https://github.com/aquasecurity/trivy/blob/HEAD/docs/guide/advanced/self-hosting.md
+ghcr.io/aquasecurity/trivy-operator # Apache-2.0 | https://github.com/aquasecurity/trivy-operator/blob/HEAD/LICENSE
+ghcr.io/argoproj/argo-helm/** # Apache-2.0 | https://github.com/argoproj/argo-helm
+ghcr.io/astral-sh/** # MIT / Apache-2.0 / MPL-2.0 | https://github.com/orgs/astral-sh/packages?visibility=public
+ghcr.io/authzed/spicedb # Apache-2.0 | https://github.com/authzed/spicedb/blob/HEAD/LICENSE
+ghcr.io/authzed/spicedb-operator # Apache-2.0 | https://github.com/authzed/spicedb-operator/blob/HEAD/LICENSE
+ghcr.io/axoflow/axosyslog # GPL / LGPL | https://github.com/axoflow/axosyslog/blob/HEAD/COPYING
+ghcr.io/axoflow/axosyslog-metrics-exporter # Apache-2.0 | https://github.com/axoflow/axosyslog-metrics-exporter/blob/HEAD/LICENSE
+ghcr.io/axoflow/openwec # GPL-3.0 | https://github.com/axoflow/openwec/blob/HEAD/LICENSE
+ghcr.io/baizeai/dataset-controller # Apache-2.0 | https://github.com/BaizeAI/dataset/blob/HEAD/LICENSE
+ghcr.io/baizeai/dataset-data-loader # Apache-2.0 | https://github.com/BaizeAI/dataset/blob/HEAD/LICENSE
+ghcr.io/baizeai/kcover-controller # Apache-2.0 | https://github.com/BaizeAI/kcover/blob/HEAD/LICENSE
+ghcr.io/baizeai/snapshot-controller # Apache-2.0 | https://github.com/BaizeAI/kube-snapshot/blob/HEAD/LICENSE
+ghcr.io/benc-uk/kubeview # MIT | https://github.com/benc-uk/kubeview/blob/HEAD/LICENSE
+ghcr.io/bigcode-project/evaluation-harness # Apache-2.0 | https://github.com/bigcode-project/bigcode-evaluation-harness/blob/HEAD/LICENSE
+ghcr.io/bigcode-project/evaluation-harness-multiple # Apache-2.0 / BSD-3 | https://github.com/nuprl/MultiPL-E/blob/HEAD/LICENSE
+ghcr.io/biliup/caution # MIT / GPL | https://github.com/biliup/biliup/blob/HEAD/Dockerfile
+ghcr.io/brenner-tobias/cloudflared/* # MIT / Apache-2.0 | https://github.com/brenner-tobias/addon-cloudflared
+ghcr.io/canner/wren-ai-service # AGPL-3.0 | https://github.com/Canner/WrenAI/blob/legacy/v1/LICENSE
+ghcr.io/canner/wren-bootstrap # AGPL-3.0 | https://github.com/Canner/WrenAI/blob/legacy/v1/LICENSE
+ghcr.io/canner/wren-engine # Apache-2.0 | https://github.com/Canner/wren-engine/blob/HEAD/LICENSE
+ghcr.io/canner/wren-ui # AGPL-3.0 | https://github.com/Canner/WrenAI/blob/legacy/v1/LICENSE
+ghcr.io/cdelivery-dev/cdelivery # Apache-2.0 | https://github.com/cdelivery-dev/cdelivery/blob/HEAD/LICENSE
+ghcr.io/cdelivery-dev/cdelivery-agent # Apache-2.0 | https://github.com/cdelivery-dev/cdelivery/blob/HEAD/LICENSE
+ghcr.io/cdelivery-dev/cdelivery-postgres # Apache-2.0 | https://github.com/cdelivery-dev/cdelivery/blob/HEAD/LICENSE
+ghcr.io/cdelivery-dev/hurl # Apache-2.0 | https://github.com/Orange-OpenSource/hurl/blob/HEAD/LICENSE
+ghcr.io/cdelivery-dev/insight # Apache-2.0 | https://github.com/cdelivery-dev/cdelivery/blob/HEAD/LICENSE
+ghcr.io/cdelivery-dev/insight-agent # Apache-2.0 | https://github.com/cdelivery-dev/cdelivery/blob/HEAD/LICENSE
+ghcr.io/cdelivery-dev/pingress # Apache-2.0 | https://github.com/cdelivery-dev/cdelivery/blob/HEAD/LICENSE
+ghcr.io/chaos-mesh/** # Apache-2.0 | https://github.com/orgs/chaos-mesh/packages?visibility=public
+ghcr.io/chaosblade-io/chaosblade-agent # Apache-2.0 | https://github.com/chaosblade-io/chaosblade-box-agent/blob/HEAD/LICENSE
+ghcr.io/chaosblade-io/chaosblade-box # Apache-2.0 | https://github.com/chaosblade-io/chaosblade-box/blob/HEAD/LICENSE
+ghcr.io/chaosblade-io/chaosblade-box-agent # Apache-2.0 | https://github.com/chaosblade-io/chaosblade-box-agent/blob/HEAD/LICENSE
+ghcr.io/chaosblade-io/chaosblade-operator # Apache-2.0 | https://github.com/chaosblade-io/chaosblade-operator/blob/HEAD/LICENSE
+ghcr.io/chaosblade-io/chaosblade-tool # Apache-2.0 | https://github.com/chaosblade-io/chaosblade/blob/HEAD/LICENSE
+ghcr.io/chroma-core/chroma # Apache-2.0 | https://github.com/chroma-core/chroma/blob/HEAD/LICENSE
+ghcr.io/cinnamon/kotaemon # Apache-2.0 | https://github.com/Cinnamon/kotaemon/blob/HEAD/LICENSE.txt
+ghcr.io/cloudnative-pg/** # Apache-2.0 | https://github.com/orgs/cloudnative-pg/packages?visibility=public
+ghcr.io/cloudtty/cloudshell # Apache-2.0 / MIT / GPL | https://github.com/cloudtty/cloudtty/blob/HEAD/LICENSE
+ghcr.io/clusterpedia-io/clusterpedia/apiserver # Apache-2.0 | https://github.com/clusterpedia-io/clusterpedia/blob/HEAD/LICENSE
+ghcr.io/clusterpedia-io/clusterpedia/binding-apiserver # Apache-2.0 | https://github.com/clusterpedia-io/clusterpedia/blob/HEAD/LICENSE
+ghcr.io/clusterpedia-io/clusterpedia/builder # Apache-2.0 | https://github.com/clusterpedia-io/clusterpedia/blob/HEAD/LICENSE
+ghcr.io/clusterpedia-io/clusterpedia/clustersynchro-manager # Apache-2.0 | https://github.com/clusterpedia-io/clusterpedia/blob/HEAD/LICENSE
+ghcr.io/clusterpedia-io/clusterpedia/controller-manager # Apache-2.0 | https://github.com/clusterpedia-io/clusterpedia/blob/HEAD/LICENSE
+ghcr.io/coder/code-marketplace # AGPL-3.0 | https://github.com/coder/code-marketplace/blob/HEAD/LICENSE
+ghcr.io/coder/code-server # MIT | https://github.com/coder/code-server/blob/HEAD/LICENSE
+ghcr.io/coder/envbuilder # Apache-2.0 | https://github.com/coder/envbuilder/blob/HEAD/LICENSE
+ghcr.io/codex-team/codex.docs # Apache-2.0 | https://github.com/codex-team/codex.docs/blob/HEAD/LICENSE
+ghcr.io/containerd/nerdctl # Apache-2.0 | https://github.com/containerd/nerdctl/blob/HEAD/LICENSE
+ghcr.io/containerd/nydus-snapshotter # Apache-2.0 | https://github.com/containerd/nydus-snapshotter/blob/HEAD/LICENSE
+ghcr.io/containerd/stargz-snapshotter # Apache-2.0 | https://github.com/containerd/stargz-snapshotter/blob/HEAD/LICENSE
+ghcr.io/controlplaneio-fluxcd/charts/flux-operator # AGPL-3.0 | https://github.com/controlplaneio-fluxcd/charts/blob/HEAD/LICENSE
+ghcr.io/controlplaneio-fluxcd/flux-operator # AGPL-3.0 | https://github.com/controlplaneio-fluxcd/flux-operator/blob/HEAD/LICENSE
+ghcr.io/controlplaneio-fluxcd/flux-operator-manifests # AGPL-3.0 | https://github.com/controlplaneio-fluxcd/flux-operator/blob/HEAD/LICENSE
+ghcr.io/coollabsio/coolify-helper # Apache-2.0 / MIT / AGPL-3.0 | https://github.com/coollabsio/coolify-helper/blob/HEAD/LICENSE
+ghcr.io/corentinth/it-tools # GPL-3.0 | https://github.com/CorentinTh/it-tools/blob/HEAD/LICENSE
+ghcr.io/cowboysysop/pytest # MIT | https://github.com/cowboysysop/docker-pytest/blob/HEAD/LICENSE
+ghcr.io/crazy-max/fail2ban # MIT | https://github.com/crazy-max/docker-fail2ban/blob/HEAD/LICENSE
+ghcr.io/danny-avila/librechat-dev # MIT / Apache-2.0 | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
+ghcr.io/dbt-labs/dbt-core # Apache-2.0 | https://github.com/dbt-labs/dbt-core/blob/HEAD/LICENSE
+ghcr.io/devmachine-fr/cert-manager-alidns-webhook # Apache-2.0 | https://github.com/DEVmachine-fr/cert-manager-alidns-webhook/blob/HEAD/LICENSE
+ghcr.io/dexidp/** # Apache-2.0 | https://github.com/orgs/dexidp/packages?visibility=public
+ghcr.io/dgtlmoon/changedetection.io # Apache-2.0 / OFL | https://github.com/dgtlmoon/changedetection.io/blob/HEAD/LICENSE
+ghcr.io/ding113/claude-code-hub # MIT | https://github.com/ding113/claude-code-hub/blob/HEAD/LICENSE
+ghcr.io/docling-project/* # MIT | https://github.com/orgs/docling-project/packages?visibility=public
+ghcr.io/dtzar/** # MIT | https://github.com/dtzar?tab=packages
+ghcr.io/dynamia-ai/kube-image-watch # Apache-2.0 | https://github.com/dynamia-ai/kube-image-watch/blob/HEAD/LICENSE
+ghcr.io/easytier/easytier # LGPL-3.0 | https://github.com/EasyTier/EasyTier/blob/HEAD/LICENSE
+ghcr.io/edgestorage/* # Apache-2.0 | https://github.com/edgestorage?tab=packages
+ghcr.io/emqx/emqx-operator # Apache-2.0 | https://github.com/emqx/emqx-operator#license
+ghcr.io/esphome/esphome # MIT / GPL-3.0 / Apache-2.0 | https://github.com/esphome/esphome/blob/HEAD/LICENSE
+ghcr.io/estrellaxd/auto_bangumi # MIT | https://github.com/EstrellaXD/Auto_Bangumi/blob/HEAD/LICENSE
+ghcr.io/eunomia-bpf/libbpf-template # MIT | https://github.com/eunomia-bpf/libbpf-starter-template/blob/HEAD/LICENSE
+ghcr.io/fatedier/frpc # Apache-2.0 | https://github.com/fatedier/frp/blob/HEAD/LICENSE
+ghcr.io/fief-dev/fief # Elastic-2.0 | https://github.com/fief-dev/fief/blob/HEAD/LICENSE.md
+ghcr.io/fish2018/pansou # MIT | https://github.com/fish2018/pansou/blob/HEAD/LICENSE
+ghcr.io/fission/** # Apache-2.0 | https://github.com/orgs/fission/packages?visibility=public
+ghcr.io/flannel-io/* # Apache-2.0 | https://github.com/orgs/flannel-io/packages?visibility=public
+ghcr.io/flexget/flexget # MIT | https://github.com/Flexget/Flexget/blob/HEAD/LICENSE
+ghcr.io/fluent/** # Apache-2.0 | https://github.com/orgs/fluent/packages?visibility=public
+ghcr.io/fluxcd/** # Apache-2.0 | https://github.com/orgs/fluxcd/packages?visibility=public
+ghcr.io/fullstorydev/grpcui # MIT | https://github.com/fullstorydev/grpcui/blob/HEAD/LICENSE
+ghcr.io/garethgeorge/backrest # GPL-3.0 | https://github.com/garethgeorge/backrest/blob/HEAD/LICENSE
+ghcr.io/gcwing/bitfun-relay-server # MIT | https://github.com/GCWing/BitFun/blob/HEAD/LICENSE
+ghcr.io/gethomepage/homepage # GPL-3.0 | https://github.com/gethomepage/homepage/blob/HEAD/LICENSE
+ghcr.io/getpaseo/hub # Apache-2.0 | https://github.com/getpaseo/hub/blob/HEAD/LICENSE
+ghcr.io/getpaseo/paseo-relay # Apache-2.0 | https://github.com/getpaseo/paseo-relay/blob/HEAD/LICENSE
+ghcr.io/getsentry/relay # FSL-1.1-Apache（仅限非竞争用途的再分发） | https://github.com/getsentry/relay/blob/HEAD/LICENSE.md
+ghcr.io/getsentry/sentry # FSL-1.1-Apache（仅限非竞争用途的再分发） | https://github.com/getsentry/sentry/blob/HEAD/LICENSE.md
+ghcr.io/getsentry/snuba # FSL-1.1-Apache（仅限非竞争用途的再分发） | https://github.com/getsentry/snuba/blob/HEAD/LICENSE.md
+ghcr.io/getsentry/symbolicator # FSL-1.1-MIT（仅限非竞争用途的再分发） | https://github.com/getsentry/symbolicator/blob/HEAD/LICENSE.md
+ghcr.io/getsentry/taskbroker # FSL-1.1-Apache（仅限非竞争用途的再分发） | https://github.com/getsentry/taskbroker/blob/HEAD/LICENSE.md
+ghcr.io/getsentry/vroom # FSL-1.1-Apache（仅限非竞争用途的再分发） | https://github.com/getsentry/vroom/blob/HEAD/LICENSE.md
+ghcr.io/github/github-mcp-server # MIT | https://github.com/github/github-mcp-server/blob/HEAD/LICENSE
+ghcr.io/go-rod/rod # MIT | https://github.com/go-rod/rod/blob/HEAD/LICENSE
+ghcr.io/gohugoio/hugo # Apache-2.0 | https://github.com/gohugoio/hugo/blob/HEAD/LICENSE
+ghcr.io/google/addlicense # Apache-2.0 | https://github.com/google/addlicense/blob/HEAD/LICENSE
+ghcr.io/google/cadvisor # Apache-2.0 | https://github.com/google/cadvisor/blob/HEAD/LICENSE
+ghcr.io/google/k8s-digester # Apache-2.0 | https://github.com/google/k8s-digester/blob/HEAD/LICENSE
+ghcr.io/google/kube-startup-cpu-boost # Apache-2.0 | https://github.com/google/kube-startup-cpu-boost/blob/HEAD/LICENSE
+ghcr.io/google/mtail # Apache-2.0 | https://github.com/google/mtail/blob/HEAD/LICENSE
+ghcr.io/google/osv-scanner # Apache-2.0 | https://github.com/google/osv-scanner/blob/HEAD/LICENSE
+ghcr.io/google/slo-generator # Apache-2.0 | https://github.com/google/slo-generator/blob/HEAD/LICENSE
+ghcr.io/google/yamlfmt # Apache-2.0 | https://github.com/google/yamlfmt/blob/HEAD/LICENSE
+ghcr.io/graalvm/* # GPL-2.0 with Classpath Exception | https://github.com/graalvm/container
+ghcr.io/grafana-operator/* # Apache-2.0 | https://github.com/grafana-operator/grafana-operator
+ghcr.io/grafana/alloy-operator # Apache-2.0 / AGPL-3.0 | https://github.com/grafana/alloy-operator/blob/HEAD/LICENSE
+ghcr.io/grafana/docker-otel-lgtm # Apache-2.0 / AGPL-3.0 | https://github.com/grafana/docker-otel-lgtm/blob/HEAD/LICENSE
+ghcr.io/grafana/grafana-image-renderer # Apache-2.0 / AGPL-3.0 | https://github.com/grafana/grafana-image-renderer/blob/HEAD/LICENSE
+ghcr.io/grafana/grafana-operator # Apache-2.0 / AGPL-3.0 | https://github.com/grafana/grafana-operator/blob/HEAD/LICENSE
+ghcr.io/grafana/helm-charts/* # Apache-2.0 / AGPL-3.0 | https://github.com/orgs/grafana/packages?visibility=public&q=helm-charts
+ghcr.io/grafana/k6 # AGPL-3.0 | https://github.com/grafana/k6/blob/HEAD/LICENSE.md
+ghcr.io/grafana/k6-operator # Apache-2.0 / AGPL-3.0 | https://github.com/grafana/k6-operator/blob/HEAD/LICENSE
+ghcr.io/headlamp-k8s/** # Apache-2.0 | https://github.com/orgs/headlamp-k8s/packages?visibility=public
+ghcr.io/helm/** # Apache-2.0 | https://github.com/orgs/helm/packages?visibility=public
+ghcr.io/hkuds/deeptutor # Apache-2.0 | https://github.com/HKUDS/DeepTutor/blob/HEAD/LICENSE
+ghcr.io/hkuds/lightrag # MIT | https://github.com/HKUDS/LightRAG/blob/HEAD/LICENSE
+ghcr.io/homarr-labs/homarr # Apache-2.0 / AGPL-3.0 | https://github.com/homarr-labs/homarr/blob/HEAD/LICENSE
+ghcr.io/home-assistant/aarch64-hassio-audio # Apache-2.0 | https://github.com/home-assistant/plugin-audio/blob/HEAD/LICENSE
+ghcr.io/home-assistant/aarch64-hassio-cli # GPL-3.0 | https://github.com/home-assistant/plugin-cli/blob/HEAD/LICENSE
+ghcr.io/home-assistant/aarch64-hassio-dns # Apache-2.0 | https://github.com/home-assistant/plugin-dns/blob/HEAD/LICENSE
+ghcr.io/home-assistant/aarch64-hassio-multicast # Apache-2.0 | https://github.com/home-assistant/plugin-multicast/blob/HEAD/LICENSE
+ghcr.io/home-assistant/aarch64-hassio-observer # Apache-2.0 | https://github.com/home-assistant/plugin-observer/blob/HEAD/LICENSE
+ghcr.io/home-assistant/aarch64-hassio-supervisor # Apache-2.0 | https://github.com/home-assistant/supervisor/blob/HEAD/LICENSE
+ghcr.io/home-assistant/amd64-hassio-audio # Apache-2.0 | https://github.com/home-assistant/plugin-audio/blob/HEAD/LICENSE
+ghcr.io/home-assistant/amd64-hassio-cli # GPL-3.0 | https://github.com/home-assistant/plugin-cli/blob/HEAD/LICENSE
+ghcr.io/home-assistant/amd64-hassio-dns # Apache-2.0 | https://github.com/home-assistant/plugin-dns/blob/HEAD/LICENSE
+ghcr.io/home-assistant/amd64-hassio-multicast # Apache-2.0 | https://github.com/home-assistant/plugin-multicast/blob/HEAD/LICENSE
+ghcr.io/home-assistant/amd64-hassio-observer # Apache-2.0 | https://github.com/home-assistant/plugin-observer/blob/HEAD/LICENSE
+ghcr.io/home-assistant/amd64-hassio-supervisor # Apache-2.0 | https://github.com/home-assistant/supervisor/blob/HEAD/LICENSE
+ghcr.io/home-assistant/home-assistant # Apache-2.0 | https://github.com/home-assistant/core/blob/HEAD/LICENSE.md
+ghcr.io/huggingface/chat-ui # Apache-2.0 | https://github.com/huggingface/chat-ui/blob/HEAD/LICENSE
+ghcr.io/huggingface/hf-csi-driver # Apache-2.0 | https://github.com/huggingface/hf-csi-driver/blob/HEAD/LICENSE
+ghcr.io/huggingface/hf-mount-fuse # Apache-2.0 | https://github.com/huggingface/hf-mount/blob/HEAD/LICENSE
+ghcr.io/hwameistor/admission # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
+ghcr.io/hwameistor/apiserver # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
+ghcr.io/hwameistor/exporter # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
+ghcr.io/hwameistor/local-disk-manager # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
+ghcr.io/hwameistor/local-storage # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
+ghcr.io/hwameistor/operator # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
+ghcr.io/hwameistor/scheduler # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
+ghcr.io/iflytek/** # Apache-2.0 | https://github.com/orgs/iflytek/packages?visibility=public
+ghcr.io/immich-app/postgres # AGPL-3.0 | https://github.com/immich-app/base-images/blob/HEAD/LICENSE
+ghcr.io/inspektor-gadget/gadget/* # Apache-2.0 | https://github.com/orgs/inspektor-gadget/packages?visibility=public
+ghcr.io/jd-opensource/charts/joylive-injector # Apache-2.0 | https://github.com/jd-opensource/joylive-injector/blob/HEAD/LICENSE
+ghcr.io/jd-opensource/joylive-agent # Apache-2.0 | https://github.com/jd-opensource/joylive-agent/blob/HEAD/LICENSE
+ghcr.io/jd-opensource/joylive-injector # Apache-2.0 | https://github.com/jd-opensource/joylive-injector/blob/HEAD/LICENSE
+ghcr.io/jimmidyson/configmap-reload # Apache-2.0 | https://github.com/jimmidyson/configmap-reload/blob/HEAD/LICENSE.txt
+ghcr.io/jkroepke/access-log-exporter # Apache-2.0 | https://github.com/jkroepke/access-log-exporter/blob/HEAD/LICENSE.txt
+ghcr.io/joeferner/redis-commander # MIT | https://github.com/joeferner/redis-commander/blob/HEAD/LICENSE
+ghcr.io/joernio/joern # Apache-2.0 | https://github.com/joernio/joern/blob/HEAD/LICENSE
+ghcr.io/k3d-io/** # MIT | https://github.com/orgs/k3d-io/packages?visibility=public
+ghcr.io/k3s-io/** # 各项目开源许可（核实记录未逐一列名） | https://github.com/orgs/k3s-io/packages?visibility=public
+ghcr.io/k8snetworkplumbingwg/** # Apache-2.0 | https://github.com/orgs/k8snetworkplumbingwg/packages?visibility=public
+ghcr.io/kagent-dev/kagent/controller # Apache-2.0 | https://github.com/kagent-dev/kagent/blob/HEAD/LICENSE
+ghcr.io/kagent-dev/kagent/golang-adk # Apache-2.0 | https://github.com/kagent-dev/kagent/blob/HEAD/LICENSE
+ghcr.io/kagent-dev/kagent/ui # Apache-2.0 | https://github.com/kagent-dev/kagent/blob/HEAD/LICENSE
+ghcr.io/karakeep-app/karakeep # AGPL-3.0 | https://github.com/karakeep-app/karakeep/blob/HEAD/LICENSE
+ghcr.io/kdoctor-io/** # Apache-2.0 | https://github.com/orgs/kdoctor-io/packages
+ghcr.io/kedacore/http-add-on-interceptor # Apache-2.0 | https://github.com/kedacore/http-add-on/blob/HEAD/LICENSE
+ghcr.io/kedacore/http-add-on-operator # Apache-2.0 | https://github.com/kedacore/http-add-on/blob/HEAD/LICENSE
+ghcr.io/kedacore/http-add-on-scaler # Apache-2.0 | https://github.com/kedacore/http-add-on/blob/HEAD/LICENSE
+ghcr.io/kedacore/keda # Apache-2.0 | https://github.com/kedacore/keda/blob/HEAD/LICENSE
+ghcr.io/kedacore/keda-admission-webhooks # Apache-2.0 | https://github.com/kedacore/keda/blob/HEAD/LICENSE
+ghcr.io/kedacore/keda-metrics-apiserver # Apache-2.0 | https://github.com/kedacore/keda/blob/HEAD/LICENSE
+ghcr.io/khoj-ai/** # AGPL-3.0 / MIT | https://github.com/orgs/khoj-ai/packages
+ghcr.io/kite-org/kite # Apache-2.0 | https://github.com/kite-org/kite/blob/HEAD/LICENSE
+ghcr.io/klts-io/** # Apache-2.0 | https://github.com/orgs/klts-io/packages
+ghcr.io/komari-monitor/komari # MIT | https://github.com/komari-monitor/komari/blob/HEAD/LICENSE
+ghcr.io/koordinator-sh/** # Apache-2.0 | https://github.com/orgs/koordinator-sh/packages
+ghcr.io/ksmartdata/mysql-operator # Apache-2.0 / GPL | https://github.com/ksmartdata/mysql-operator/blob/HEAD/LICENSE
+ghcr.io/ksmartdata/mysql-operator-orchestrator # Apache-2.0 / GPL | https://github.com/ksmartdata/mysql-operator/blob/HEAD/LICENSE
+ghcr.io/ksmartdata/mysql-operator-sidecar-8.0 # Apache-2.0 / GPL | https://github.com/ksmartdata/mysql-operator/blob/HEAD/LICENSE
+ghcr.io/kube-logging/** # Apache-2.0 / MIT | https://github.com/orgs/kube-logging/packages
+ghcr.io/kube-vip/** # Apache-2.0 | https://github.com/orgs/kube-vip/packages
+ghcr.io/kubean-io/** # Apache-2.0 | https://github.com/orgs/kubean-io/packages
+ghcr.io/kubeflow/katib/katib-controller # Apache-2.0 | https://github.com/kubeflow/katib/blob/HEAD/LICENSE
+ghcr.io/kubeflow/katib/katib-db-manager # Apache-2.0 | https://github.com/kubeflow/katib/blob/HEAD/LICENSE
+ghcr.io/kubeflow/kfp-api-server # Apache-2.0 | https://github.com/kubeflow/pipelines/blob/HEAD/LICENSE
+ghcr.io/kubeflow/kfp-driver # Apache-2.0 | https://github.com/kubeflow/pipelines/blob/HEAD/LICENSE
+ghcr.io/kubeflow/kfp-frontend # Apache-2.0 | https://github.com/kubeflow/pipelines/blob/HEAD/LICENSE
+ghcr.io/kubeflow/kfp-launcher # Apache-2.0 | https://github.com/kubeflow/pipelines/blob/HEAD/LICENSE
+ghcr.io/kubeflow/kfp-persistence-agent # Apache-2.0 | https://github.com/kubeflow/pipelines/blob/HEAD/LICENSE
+ghcr.io/kubeflow/kfp-scheduled-workflow-controller # Apache-2.0 | https://github.com/kubeflow/pipelines/blob/HEAD/LICENSE
+ghcr.io/kubeflow/trainer/trainer-controller-manager # Apache-2.0 | https://github.com/kubeflow/trainer/blob/HEAD/LICENSE
+ghcr.io/kyverno/** # Apache-2.0 | https://github.com/orgs/kyverno/packages
+ghcr.io/labring/calico # Apache-2.0 | https://github.com/labring-actions/cluster-image/blob/HEAD/LICENSE
+ghcr.io/labring/fastgpt-sandbox # FastGPT License（基于 Apache-2.0，附加条件不限制再分发） | https://github.com/labring/FastGPT/blob/v4.14.0/LICENSE
+ghcr.io/libredb/libredb-studio # MIT / EPL-2.0 | https://github.com/libredb/libredb-studio/blob/HEAD/LICENSE
+ghcr.io/librespeed/speedtest # LGPL-3.0 | https://github.com/librespeed/speedtest/blob/HEAD/LICENSE
+ghcr.io/limlll/codex-webui # AGPL-3.0 / Apache-2.0 / MIT | https://github.com/limlll/codex-webui/blob/HEAD/LICENSE
+ghcr.io/linuxsuren/api-testing # Apache-2.0 | https://github.com/LinuxSuRen/api-testing/blob/HEAD/LICENSE
+ghcr.io/linuxsuren/atest-ext-store-orm # Apache-2.0 | https://github.com/LinuxSuRen/atest-ext-store-orm/blob/HEAD/LICENSE
+ghcr.io/llm-d/llm-d-inference-sim # Apache-2.0 | https://github.com/llm-d/llm-d-inference-sim/blob/HEAD/LICENSE
+ghcr.io/llm-d/llm-d-model-service # Apache-2.0 | https://github.com/llm-d/llm-d-model-service/blob/HEAD/LICENSE
+ghcr.io/llm-d/llm-d-router-disagg-sidecar # Apache-2.0 | https://github.com/llm-d/llm-d-router/blob/HEAD/LICENSE
+ghcr.io/llm-d/llm-d-router-endpoint-picker # Apache-2.0 | https://github.com/llm-d/llm-d-router/blob/HEAD/LICENSE
+ghcr.io/llm-d/llm-d-uds-tokenizer # Apache-2.0 | https://github.com/llm-d/llm-d-kv-cache/blob/HEAD/LICENSE
+ghcr.io/loft-sh/kubernetes # Apache-2.0 | https://github.com/loft-sh/kubernetes/blob/HEAD/LICENSE
+ghcr.io/logseq/logseq-webapp # AGPL-3.0 | https://github.com/logseq/logseq/blob/HEAD/LICENSE.md
+ghcr.io/luckjiawei/podux # Apache-2.0 | https://github.com/luckjiawei/podux/blob/HEAD/LICENSE
+ghcr.io/luskits/** # Apache-2.0 / GPL | https://github.com/orgs/luskits/packages
+ghcr.io/mastodon/mastodon # AGPL-3.0 | https://github.com/mastodon/mastodon/blob/HEAD/LICENSE
+ghcr.io/matrixhub-ai/** # Apache-2.0 | https://github.com/orgs/matrixhub-ai/packages
+ghcr.io/maybe-finance/** # AGPL-3.0 | https://github.com/orgs/maybe-finance/packages
+ghcr.io/megacloudcontainer/cluster-resource-override-admission # Apache-2.0 | https://github.com/MegaCloudContainer/cluster-resource-override-admission/blob/HEAD/LICENSE
+ghcr.io/megacloudcontainer/cluster-resource-override-admission-operator # Apache-2.0 | https://github.com/MegaCloudContainer/cluster-resource-override-admission-operator/blob/HEAD/LICENSE
+ghcr.io/megacloudcontainer/kube-hunter # Apache-2.0 | https://github.com/MegaCloudContainer/kube-hunter/blob/HEAD/LICENSE
+ghcr.io/megacloudcontainer/kubeaudit # MIT | https://github.com/MegaCloudContainer/kubeaudit/blob/HEAD/LICENSE
+ghcr.io/mendableai/firecrawl # AGPL-3.0 / MIT | https://github.com/firecrawl/firecrawl/blob/HEAD/LICENSE
+ghcr.io/metatool-ai/metamcp # MIT | https://github.com/metatool-ai/metamcp/blob/HEAD/LICENSE
+ghcr.io/metatube-community/metatube-server # Apache-2.0 | https://github.com/metatube-community/metatube-sdk-go/blob/HEAD/LICENSE
+ghcr.io/microsoft/garnet # MIT | https://github.com/microsoft/garnet/blob/HEAD/LICENSE
+ghcr.io/microsoft/garnet-alpine # MIT | https://github.com/microsoft/garnet/blob/HEAD/LICENSE
+ghcr.io/mlflow/* # Apache-2.0 | https://github.com/orgs/mlflow/packages
+ghcr.io/modelcontextprotocol/inspector # Apache-2.0 / MIT | https://github.com/modelcontextprotocol/inspector/blob/HEAD/LICENSE
+ghcr.io/mosn/** # Apache-2.0 | https://github.com/orgs/mosn/packages
+ghcr.io/nextcloud-releases/aio-apache # AGPL-3.0 | https://github.com/nextcloud/all-in-one/blob/HEAD/LICENSE
+ghcr.io/nextcloud-releases/aio-nextcloud # AGPL-3.0 | https://github.com/nextcloud/all-in-one/blob/HEAD/LICENSE
+ghcr.io/nextcloud-releases/aio-notify-push # AGPL-3.0 / GPL | https://github.com/nextcloud/all-in-one/blob/main/LICENSE
+ghcr.io/nextcloud-releases/aio-postgresql # AGPL-3.0 / GPL | https://github.com/nextcloud/all-in-one/blob/main/LICENSE
+ghcr.io/nextcloud-releases/aio-redis # AGPL-3.0 / GPL | https://github.com/nextcloud/all-in-one/blob/main/LICENSE
+ghcr.io/nextcloud-releases/all-in-one # AGPL-3.0 / GPL | https://github.com/nextcloud/all-in-one/blob/main/LICENSE
+ghcr.io/nicholas-fedor/watchtower # Apache-2.0 | https://github.com/nicholas-fedor/watchtower/blob/HEAD/LICENSE.md
+ghcr.io/open-telemetry/opentelemetry-operator/* # Apache-2.0 | https://github.com/open-telemetry/opentelemetry-operator/blob/main/LICENSE
+ghcr.io/open-webui/mcpo # MIT | https://github.com/open-webui/mcpo/blob/main/LICENSE
+ghcr.io/open-webui/oikb # MIT | https://github.com/open-webui/oikb/blob/main/LICENSE
+ghcr.io/openai/** # Apache-2.0 / MIT | https://github.com/orgs/openai/packages
+ghcr.io/opencidn/** # Apache-2.0 / MIT | https://github.com/orgs/opencidn/packages
+ghcr.io/openfaas/classic-watchdog # MIT | https://github.com/openfaas/classic-watchdog/blob/master/LICENSE
+ghcr.io/openfaas/faas-cli # MIT | https://github.com/openfaas/faas-cli/blob/master/LICENSE
+ghcr.io/openfaas/of-watchdog # MIT | https://github.com/openfaas/of-watchdog/blob/master/LICENSE
+ghcr.io/openhands/openhands # MIT | https://github.com/OpenHands/OpenHands/blob/f4bfa7f9498110d3f193d9eea4f954305fdc70ac/LICENSE
+ghcr.io/openinsight-proj/elastic-alert # Apache-2.0 | https://github.com/openinsight-proj/elastic-alert/blob/main/LICENSE
+ghcr.io/openinsight-proj/jaeger # Apache-2.0 | https://github.com/openinsight-proj/jaeger/blob/insight-main/LICENSE
+ghcr.io/openinsight-proj/openinsight # Apache-2.0 | https://github.com/openinsight-proj/openinsight/blob/main/LICENSE
+ghcr.io/openlistteam/openlist-git # AGPL-3.0 | https://github.com/OpenListTeam/OpenList/blob/HEAD/LICENSE
+ghcr.io/ot-container-kit/** # Apache-2.0 | https://github.com/orgs/ot-container-kit/packages
+ghcr.io/parkervcp/yolks # MIT | https://github.com/pelican-eggs/yolks/blob/HEAD/LICENSE.md
+ghcr.io/php/pie # BSD-3-Clause | https://github.com/php/pie/blob/HEAD/LICENSE.md
+ghcr.io/project-hami/hami-dra # Apache-2.0 | https://github.com/Project-HAMi/HAMi-DRA/blob/main/LICENSE
+ghcr.io/project-hami/hami-dra-monitor # Apache-2.0 | https://github.com/Project-HAMi/HAMi-DRA/blob/main/LICENSE
+ghcr.io/project-hami/hami-dra-webhook # Apache-2.0 | https://github.com/Project-HAMi/HAMi-DRA/blob/main/LICENSE
+ghcr.io/project-hami/hami-webui # Apache-2.0 | https://github.com/Project-HAMi/HAMi-WebUI/blob/main/LICENSE
+ghcr.io/project-hami/hami-webui-be-oss # Apache-2.0 | https://github.com/Project-HAMi/HAMi-WebUI/blob/main/LICENSE
+ghcr.io/project-hami/hami-webui-fe-oss # Apache-2.0 | https://github.com/Project-HAMi/HAMi-WebUI/blob/main/LICENSE
+ghcr.io/project-zot/zot # Apache-2.0 | https://github.com/project-zot/zot/blob/main/LICENSE
+ghcr.io/project-zot/zot-linux-amd64 # Apache-2.0 | https://github.com/project-zot/zot/blob/main/LICENSE
+ghcr.io/project-zot/zot-linux-arm64 # Apache-2.0 | https://github.com/project-zot/zot/blob/main/LICENSE
+ghcr.io/project-zot/zot-minimal # Apache-2.0 | https://github.com/project-zot/zot/blob/main/LICENSE
+ghcr.io/projectcontour/** # Apache-2.0 | https://github.com/orgs/projectcontour/packages
+ghcr.io/prometheus-community/charts/* # Apache-2.0 | https://github.com/prometheus-community/helm-charts/blob/HEAD/LICENSE
+ghcr.io/pterodactyl/installers # MIT | https://github.com/pterodactyl/yolks/blob/master/LICENSE.md
+ghcr.io/pterodactyl/panel # MIT | https://github.com/pterodactyl/panel/blob/2.0-develop/LICENSE.md
+ghcr.io/pterodactyl/wings # MIT | https://github.com/pterodactyl/wings/blob/develop/LICENSE
+ghcr.io/rails/** # MIT | https://github.com/orgs/rails/packages
+ghcr.io/rancher/aks-operator # Apache-2.0 | https://github.com/rancher/aks-operator/blob/main/License
+ghcr.io/rancher/eks-operator # Apache-2.0 | https://github.com/rancher/eks-operator/blob/main/License
+ghcr.io/rancher/fleet # Apache-2.0 | https://github.com/rancher/fleet/blob/main/LICENSE
+ghcr.io/rancher/fleet-agent # Apache-2.0 | https://github.com/rancher/fleet/blob/main/LICENSE
+ghcr.io/rancher/gke-operator # Apache-2.0 | https://github.com/rancher/gke-operator/blob/main/License
+ghcr.io/rancher/local-path-provisioner # Apache-2.0 | https://github.com/rancher/local-path-provisioner/blob/master/LICENSE
+ghcr.io/rjmalagon/ollama-linux-amd-apu # MIT | https://github.com/rjmalagon/ollama-linux-amd-apu/blob/HEAD/LICENSE
+ghcr.io/rtsp/** # Apache-2.0 | https://github.com/users/rtsp/packages
+ghcr.io/run-ai/chat-ui # Apache-2.0 | https://github.com/run-ai/chat-ui/blob/main/LICENSE
+ghcr.io/run-ai/fake-gpu-operator/* # MIT / BSD-3 | https://github.com/run-ai/fake-gpu-operator/blob/main/LICENSE
+ghcr.io/run-ai/karta/* # Apache-2.0 | https://github.com/run-ai/karta/blob/main/LICENSE
+ghcr.io/seriousm4x/upsnap # MIT | https://github.com/seriousm4x/UpSnap/blob/HEAD/LICENSE
+ghcr.io/shipwright-io/** # Apache-2.0 | https://github.com/orgs/shipwright-io/packages
+ghcr.io/siderolabs/imager # MPL-2.0 / GPL | https://github.com/siderolabs/talos/blob/main/LICENSE
+ghcr.io/siderolabs/installer # MPL-2.0 / GPL | https://github.com/siderolabs/talos/blob/main/LICENSE
+ghcr.io/siderolabs/kubelet # Apache-2.0 | https://github.com/siderolabs/kubelet/blob/main/LICENSE
+ghcr.io/siderolabs/talos # MPL-2.0 / GPL | https://github.com/siderolabs/talos/blob/main/LICENSE
+ghcr.io/siderolabs/talosctl # MPL-2.0 / GPL | https://github.com/siderolabs/talos/blob/main/LICENSE
+ghcr.io/siemens/continuous-clearing # MIT | https://github.com/siemens/continuous-clearing/blob/main/LICENSE
+ghcr.io/siemens/ghostwire # MIT | https://github.com/siemens/ghostwire/blob/main/LICENSE
+ghcr.io/siemens/kas/* # MIT | https://github.com/siemens/kas/blob/master/LICENSE
+ghcr.io/siemens/packetflix # MIT | https://github.com/siemens/packetflix/blob/main/LICENSE
+ghcr.io/siemens/sw360 # EPL-2.0 | https://github.com/siemens/sw360/blob/master/LICENSE
+ghcr.io/siemens/sw360-frontend # EPL-2.0 | https://github.com/siemens/sw360-frontend/blob/main/LICENSE
+ghcr.io/siemens/wfx # Apache-2.0 | https://github.com/siemens/wfx/blob/main/LICENSE
+ghcr.io/sillytavern/sillytavern # AGPL-3.0 | https://github.com/SillyTavern/SillyTavern/blob/HEAD/LICENSE
+ghcr.io/songquanpeng/one-api # MIT | https://github.com/songquanpeng/one-api/blob/HEAD/LICENSE
+ghcr.io/spidernet-io/egressgateway-agent # Apache-2.0 | https://github.com/spidernet-io/egressgateway/blob/main/LICENSE
+ghcr.io/spidernet-io/egressgateway-controller # Apache-2.0 | https://github.com/spidernet-io/egressgateway/blob/main/LICENSE
+ghcr.io/spidernet-io/spiderpool/* # Apache-2.0 | https://github.com/spidernet-io/spiderpool/blob/main/LICENSE
+ghcr.io/spiffe/** # Apache-2.0 | https://github.com/orgs/spiffe/packages
+ghcr.io/spring-ai-alibaba/lynxe # Apache-2.0 | https://github.com/spring-ai-alibaba/Lynxe/blob/HEAD/LICENSE
+ghcr.io/sumologic/** # Apache-2.0 | https://github.com/orgs/sumologic/packages
+ghcr.io/suwayomi/suwayomi-server # MPL-2.0 | https://github.com/Suwayomi/Suwayomi-Server/blob/HEAD/LICENSE
+ghcr.io/suwayomi/tachidesk # MPL-2.0 | https://github.com/Suwayomi/Suwayomi-Server/blob/HEAD/LICENSE
+ghcr.io/systemed/tilemaker # FTWPL | https://github.com/systemed/tilemaker/blob/HEAD/LICENCE.txt
+ghcr.io/tangly1024/notionnext # MIT | https://github.com/tangly1024/NotionNext/blob/HEAD/LICENSE
+ghcr.io/tektoncd/chains/* # Apache-2.0 | https://github.com/tektoncd/chains/blob/main/LICENSE
+ghcr.io/tektoncd/results/* # Apache-2.0 | https://github.com/tektoncd/results/blob/main/LICENSE
+ghcr.io/tektoncd/triggers/* # Apache-2.0 | https://github.com/tektoncd/triggers/blob/main/LICENSE
+ghcr.io/telepresenceio/* # Apache-2.0 | https://github.com/orgs/telepresenceio/packages
+ghcr.io/thomiceli/opengist # AGPL-3.0 | https://github.com/thomiceli/opengist/blob/HEAD/LICENSE
+ghcr.io/timeplus-io/proton # Apache-2.0 | https://github.com/timeplus-io/proton/blob/develop/LICENSE
+ghcr.io/tiryoh/ros2-desktop-vnc # Apache-2.0 | https://github.com/Tiryoh/docker-ros2-desktop-vnc/blob/HEAD/jazzy/Dockerfile
+ghcr.io/unifabric-io/** # Apache-2.0 / AGPL-3.0 | https://github.com/orgs/unifabric-io/packages
+ghcr.io/universaloj/** # MIT | https://github.com/orgs/universaloj/packages
+ghcr.io/vectordotdev/helm-charts/* # MPL-2.0 | https://github.com/orgs/vectordotdev/packages
+ghcr.io/victoriametrics/helm-charts/* # Apache-2.0 | https://github.com/orgs/victoriametrics/packages
+ghcr.io/vllm-project/guidellm # Apache-2.0 | https://github.com/vllm-project/guidellm/blob/main/LICENSE
+ghcr.io/vllm-project/semantic-router/dashboard # Apache-2.0 | https://github.com/vllm-project/semantic-router/blob/main/LICENSE
+ghcr.io/voidzero-dev/vite-plus # MIT | https://github.com/voidzero-dev/vite-plus/blob/HEAD/docker/Dockerfile
+ghcr.io/volcengine/openviking # AGPL-3.0 / Apache-2.0 / MIT / BSD | https://github.com/volcengine/OpenViking/blob/HEAD/LICENSING.md
+ghcr.io/we-promise/sure # AGPL-3.0 | https://github.com/we-promise/sure/blob/HEAD/LICENSE
+ghcr.io/webassembly/* # Apache-2.0 | https://github.com/orgs/webassembly/packages
+ghcr.io/wei-shaw/sub2api # LGPL-3.0 | https://github.com/Wei-Shaw/sub2api/blob/HEAD/LICENSE
+ghcr.io/wg-easy/wg-easy # AGPL-3.0 | https://github.com/wg-easy/wg-easy/blob/HEAD/LICENSE
+ghcr.io/wzshiming/anyproxy/* # MIT | https://github.com/wzshiming/anyproxy/blob/master/LICENSE
+ghcr.io/wzshiming/bridge/* # MIT | https://github.com/wzshiming/bridge/blob/master/LICENSE
+ghcr.io/wzshiming/easiest/* # MIT | https://github.com/wzshiming/easiest/blob/master/LICENSE
+ghcr.io/wzshiming/echoserver/* # MIT | https://github.com/wzshiming/echoserver/blob/master/LICENSE
+ghcr.io/wzshiming/fake-kubelet/* # MIT | https://github.com/wzshiming/fake-kubelet/blob/master/LICENSE
+ghcr.io/wzshiming/httpproxy/* # MIT | https://github.com/wzshiming/httpproxy/blob/master/LICENSE
+ghcr.io/wzshiming/kwok/* # Apache-2.0 | https://github.com/wzshiming/kwok/blob/main/LICENSE
+ghcr.io/wzshiming/socks5/* # MIT | https://github.com/wzshiming/socks5/blob/master/LICENSE
+ghcr.io/wzshiming/sss/* # MIT | https://github.com/wzshiming/sss/blob/master/LICENSE
+ghcr.io/yanyang-technology-group/ycomm-web # AGPL-3.0-or-later / GPL | https://ghcr.io/v2/yanyang-technology-group/ycomm-web/manifests/latest
+ghcr.io/yeraze/meshmonitor # BSD-3-Clause / CC BY 4.0 / MIT | https://github.com/Yeraze/meshmonitor/blob/HEAD/THIRD_PARTY_DATA.md
+ghcr.io/yetone/magpie # MIT | https://github.com/yetone/magpie/blob/HEAD/LICENSE
+ghcr.io/ylianst/meshcentral # Apache-2.0 | https://github.com/Ylianst/MeshCentral/blob/HEAD/docker/Dockerfile
+ghcr.io/zalando/** # Apache-2.0 / MIT | https://github.com/orgs/zalando/packages
+ghcr.io/zammad/zammad # AGPL-3.0 | https://github.com/zammad/zammad/blob/HEAD/LICENSE
+ghcr.io/zitadel/** # AGPL-3.0 / Apache-2.0 / MIT | https://github.com/orgs/zitadel/packages
+k8s.gcr.io/coredns/* # Apache-2.0 | https://github.com/coredns/coredns/blob/master/LICENSE
+k8s.gcr.io/kube-apiserver # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/master/LICENSE
+k8s.gcr.io/kube-controller-manager # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/master/LICENSE
+k8s.gcr.io/kube-proxy # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/master/LICENSE
+k8s.gcr.io/kube-scheduler # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/master/LICENSE
+ollama.ai/library/all-minilm # Apache-2.0 | https://registry.ollama.ai/v2/library/all-minilm/manifests/latest
+ollama.ai/library/gpt-oss # Apache-2.0 | https://registry.ollama.ai/v2/library/gpt-oss/manifests/latest
+ollama.ai/library/nomic-embed-text # Apache-2.0 | https://registry.ollama.ai/v2/library/nomic-embed-text/manifests/latest
+ollama.ai/library/olmo2 # Apache-2.0 | https://registry.ollama.ai/v2/library/olmo2/manifests/latest
+ollama.ai/library/phi4 # MIT | https://registry.ollama.ai/v2/library/phi4/manifests/latest
+ollama.ai/library/qwen3 # Apache-2.0 | https://registry.ollama.ai/v2/library/qwen3/manifests/latest
+ollama.ai/library/smollm2 # Apache-2.0 | https://registry.ollama.ai/v2/library/smollm2/manifests/latest
+public.ecr.aws/appmesh/appmesh-controller # Apache-2.0 | https://github.com/aws/aws-app-mesh-controller-for-k8s/blob/master/LICENSE
+public.ecr.aws/cloudwatch-agent/** # MIT / Apache-2.0 | https://github.com/aws/amazon-cloudwatch-agent/blob/HEAD/LICENSE
+public.ecr.aws/eks-distro/** # Apache-2.0 | https://raw.githubusercontent.com/aws/eks-distro/main/LICENSE
+public.ecr.aws/karpenter/** # Apache-2.0 | https://raw.githubusercontent.com/aws/karpenter-provider-aws/main/LICENSE
+public.ecr.aws/mackerel/** # Apache-2.0 | https://raw.githubusercontent.com/mackerelio/mackerel-agent/master/LICENSE
+public.ecr.aws/mountpoint-s3-csi-driver/** # Apache-2.0 | https://raw.githubusercontent.com/awslabs/mountpoint-s3-csi-driver/main/LICENSE
+public.ecr.aws/nginx/** # BSD / Apache-2.0 | https://raw.githubusercontent.com/nginx/nginx/master/LICENSE
+public.ecr.aws/ubuntu/apache2 # Canonical IP policy | https://canonical.com/legal/intellectual-property-policy
+public.ecr.aws/ubuntu/grafana # Canonical IP policy | https://canonical.com/legal/intellectual-property-policy
+public.ecr.aws/ubuntu/memcached # Canonical IP policy | https://canonical.com/legal/intellectual-property-policy
+public.ecr.aws/ubuntu/mysql # Canonical IP policy | https://canonical.com/legal/intellectual-property-policy
+public.ecr.aws/ubuntu/nginx # Canonical IP policy | https://canonical.com/legal/intellectual-property-policy
+public.ecr.aws/ubuntu/postgres # Canonical IP policy | https://canonical.com/legal/intellectual-property-policy
+public.ecr.aws/ubuntu/prometheus # Canonical IP policy | https://canonical.com/legal/intellectual-property-policy
+public.ecr.aws/ubuntu/redis # Canonical IP policy | https://canonical.com/legal/intellectual-property-policy
+public.ecr.aws/ubuntu/squid # Canonical IP policy | https://canonical.com/legal/intellectual-property-policy
+public.ecr.aws/ubuntu/ubuntu # Canonical IP policy | https://canonical.com/legal/intellectual-property-policy
+quay.io/aipipeline/* # Apache-2.0 | https://raw.githubusercontent.com/kubeflow/kfp-tekton/master/LICENSE
+quay.io/argoproj/argo-events # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
+quay.io/argoproj/argo-rollouts # Apache-2.0 | https://github.com/argoproj/argo-rollouts/blob/master/LICENSE
+quay.io/argoproj/argo-workflows-crdinstaller # Apache-2.0 | https://github.com/argoproj/argo-workflows/blob/main/LICENSE
+quay.io/argoproj/argocd # Apache-2.0 | https://github.com/argoproj/argo-cd/blob/master/LICENSE
+quay.io/argoproj/argocd-applicationset # Apache-2.0 | https://github.com/argoproj-labs/applicationset/blob/master/LICENSE
+quay.io/argoproj/argocli # Apache-2.0 | https://github.com/argoproj/argo-workflows/blob/main/LICENSE
+quay.io/argoproj/eventbus-controller # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
+quay.io/argoproj/events-webhook # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
+quay.io/argoproj/eventsource # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
+quay.io/argoproj/eventsource-controller # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
+quay.io/argoproj/kubectl-argo-rollouts # Apache-2.0 | https://github.com/argoproj/argo-rollouts/blob/master/LICENSE
+quay.io/argoproj/sensor # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
+quay.io/argoproj/sensor-controller # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
+quay.io/argoproj/workflow-controller # Apache-2.0 | https://github.com/argoproj/argo-workflows/blob/main/LICENSE
+quay.io/argoprojlabs/* # Apache-2.0 | https://raw.githubusercontent.com/argoproj-labs/argocd-operator/master/LICENSE
+quay.io/ascend/* # 未核实，按维护者决定保留 | https://www.hiascend.com/en/legal/softlicense
+quay.io/brancz/kube-rbac-proxy # Apache-2.0 | https://github.com/brancz/kube-rbac-proxy/blob/master/LICENSE
+quay.io/buildah/* # Apache-2.0 | https://raw.githubusercontent.com/containers/buildah/main/LICENSE
+quay.io/calico/apiserver # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/bird # GPL-2.0 | https://github.com/projectcalico/bird/blob/feature-ipinip/BIRD-README
+quay.io/calico/calico # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/cni # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/confd # MIT | https://github.com/projectcalico/confd/blob/v3.1.7/LICENSE
+quay.io/calico/csi # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/ctl # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/dikastes # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/dind # Apache-2.0 | https://github.com/projectcalico/dind/blob/master/LICENSE
+quay.io/calico/envoy-gateway # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/envoy-proxy # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/envoy-ratelimit # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/felix # Apache-2.0 | https://github.com/projectcalico/felix/blob/v3.2.1/LICENSE
+quay.io/calico/flannel-migration-controller # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/gobgpd # Apache-2.0 | https://github.com/projectcalico/calico-bgp-daemon/blob/master/LICENSE
+quay.io/calico/goldmane # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/guardian # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/istio-install-cni # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/istio-pilot # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/istio-proxyv2 # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/istio-ztunnel # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/k8s-policy-agent # Apache-2.0 | https://github.com/projectcalico/k8s-policy/blob/v0.1.4/LICENSE
+quay.io/calico/key-cert-provisioner # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/kube-controllers # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/kube-policy-controller # Apache-2.0 | https://github.com/projectcalico/k8s-policy/blob/801e858/LICENSE
+quay.io/calico/leader-elector # Apache-2.0 | https://github.com/kubernetes-retired/contrib/blob/master/LICENSE
+quay.io/calico/libnetwork-plugin # Apache-2.0 | https://github.com/projectcalico/libnetwork-plugin/blob/HEAD/LICENSE
+quay.io/calico/mock-node # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/node # Apache-2.0 / GPL | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/node-driver-registrar # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/node-libnetwork # Apache-2.0 | https://github.com/projectcalico/libnetwork-plugin/blob/0acf7fb/LICENSE
+quay.io/calico/operator # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/pilot-webhook # Apache-2.0 | https://github.com/projectcalico/pilot-webhook/blob/HEAD/LICENSE
+quay.io/calico/pod2daemon-flexvol # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/routereflector # Apache-2.0 | https://github.com/projectcalico/routereflector/blob/HEAD/LICENSE
+quay.io/calico/test-signer # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/third-party-cni-plugins # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/typha # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/upgrade # Apache-2.0 | https://github.com/projectcalico/calico-upgrade/blob/HEAD/LICENSE
+quay.io/calico/webhooks # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/whisker # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/whisker-backend # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
+quay.io/calico/yaobank-customer # Apache-2.0 | https://github.com/projectcalico/yaobank/blob/HEAD/LICENSE
+quay.io/calico/yaobank-database # Apache-2.0 | https://github.com/projectcalico/yaobank/blob/HEAD/LICENSE
+quay.io/calico/yaobank-summary # Apache-2.0 | https://github.com/projectcalico/yaobank/blob/HEAD/LICENSE
+quay.io/ceph/ceph # LGPL-2.1 / GPL | https://github.com/ceph/ceph/blob/HEAD/container/Containerfile
+quay.io/ceph/cosi # Apache-2.0 | https://github.com/ceph/ceph-cosi/blob/HEAD/Dockerfile
+quay.io/cephcsi/cephcsi # Apache-2.0 | https://github.com/ceph/ceph-csi/blob/HEAD/deploy/cephcsi/image/Dockerfile
+quay.io/cilium/* # Apache-2.0 | https://raw.githubusercontent.com/cilium/cilium/main/LICENSE
+quay.io/coreos/butane # Apache-2.0 | https://github.com/coreos/butane/blob/HEAD/LICENSE
+quay.io/coreos/coreos-installer # Apache-2.0 | https://github.com/coreos/coreos-installer/blob/HEAD/LICENSE
+quay.io/coreos/etcd # Apache-2.0 | https://github.com/etcd-io/etcd/blob/HEAD/LICENSE
+quay.io/coreos/fcct # Apache-2.0 | https://github.com/coreos/butane/blob/HEAD/LICENSE
+quay.io/coreos/flannel # Apache-2.0 | https://github.com/flannel-io/flannel/blob/HEAD/LICENSE
+quay.io/coreos/ignition-validate # Apache-2.0 | https://github.com/coreos/ignition/blob/HEAD/LICENSE
+quay.io/csiaddons/k8s-sidecar # Apache-2.0 | https://github.com/csi-addons/kubernetes-csi-addons/blob/HEAD/build/Containerfile.sidecar
+quay.io/external_storage/cephfs-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/digitalocean-flexplugin # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/digitalocean-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/efs-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/flex-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/glusterblock-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/glusterfile-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/glusterfs-simple-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/iscsi-controller # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/local-volume-provisioner-amd64 # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/local-volume-provisioner-arm # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/local-volume-provisioner-arm64 # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/local-volume-provisioner-bootstrap # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/local-volume-provisioner-ppc64le # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/local-volume-provisioner-s390x # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/local-volume-update-pv-to-beta # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/nfs-client-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/nfs-client-provisioner-arm # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/openebs-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/rbd-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/frrouting/frr # GPL-2.0 | https://github.com/FRRouting/frr/blob/HEAD/docker/alpine/Dockerfile
+quay.io/go-skynet/local-ai-addons # MIT | https://github.com/mudler/LocalAI/blob/HEAD/docs/content/addons/contract-reference/first-party-packages.md
+quay.io/goswagger/* # Apache-2.0 | https://raw.githubusercontent.com/go-swagger/go-swagger/master/LICENSE
+quay.io/grafana-operator/* # Apache-2.0 | https://raw.githubusercontent.com/grafana/grafana-operator/master/LICENSE
+quay.io/ibm-spectrum-scale/* # Apache-2.0 | https://raw.githubusercontent.com/IBM/ibm-spectrum-scale-csi/master/LICENSE
+quay.io/jaegertracing/* # Apache-2.0 | https://raw.githubusercontent.com/jaegertracing/jaeger/main/LICENSE
+quay.io/jetstack/base-static # Apache-2.0 | https://github.com/cert-manager/base-images/blob/HEAD/LICENSE
+quay.io/jetstack/base-static-csi # Apache-2.0 | https://github.com/cert-manager/base-images/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-acmesolver # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-acmesolver-amd64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-acmesolver-arm # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-acmesolver-arm64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-acmesolver-ppc64le # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-acmesolver-s390x # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-approver-policy # Apache-2.0 | https://github.com/cert-manager/approver-policy/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-cainjector # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-cainjector-amd64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-cainjector-arm # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-cainjector-arm64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-cainjector-ppc64le # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-cainjector-s390x # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-controller # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-controller-amd64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-controller-arm # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-controller-arm64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-controller-ppc64le # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-controller-s390x # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-csi-driver # Apache-2.0 | https://github.com/cert-manager/csi-driver/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-csi-driver-spiffe # Apache-2.0 | https://github.com/cert-manager/csi-driver-spiffe/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-csi-driver-spiffe-approver # Apache-2.0 | https://github.com/cert-manager/csi-driver-spiffe/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-ctl # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-ctl-amd64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-ctl-arm # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-ctl-arm64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-ctl-ppc64le # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-ctl-s390x # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-google-cas-issuer # Apache-2.0 | https://github.com/cert-manager/google-cas-issuer/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-ingress-shim # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-istio-agent # Apache-2.0 | https://github.com/cert-manager/istio-csr/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-istio-csr # Apache-2.0 | https://github.com/cert-manager/istio-csr/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-package-debian # Apache-2.0 | https://github.com/cert-manager/trust-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-startupapicheck # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-startupapicheck-amd64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-startupapicheck-arm # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-startupapicheck-arm64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-startupapicheck-ppc64le # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-startupapicheck-s390x # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-trust # Apache-2.0 | https://github.com/cert-manager/trust-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-webhook # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-webhook-amd64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-webhook-arm # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-webhook-arm64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-webhook-ppc64le # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/cert-manager-webhook-s390x # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/charts/* # Apache-2.0 | https://raw.githubusercontent.com/cert-manager/cert-manager/master/LICENSE
+quay.io/jetstack/cmctl # Apache-2.0 | https://github.com/cert-manager/cmctl/blob/HEAD/LICENSE
+quay.io/jetstack/kube-oidc-proxy # Apache-2.0 | https://github.com/jetstack/kube-oidc-proxy/blob/HEAD/LICENSE
+quay.io/jetstack/metrics-server-amd64 # Apache-2.0 | https://github.com/jetstack/metrics-server/blob/HEAD/LICENSE
+quay.io/jetstack/navigator-apiserver # Apache-2.0 | https://github.com/jetstack/navigator/blob/HEAD/LICENSE
+quay.io/jetstack/navigator-controller # Apache-2.0 | https://github.com/jetstack/navigator/blob/HEAD/LICENSE
+quay.io/jetstack/navigator-pilot-cassandra # Apache-2.0 | https://github.com/jetstack/navigator/blob/HEAD/LICENSE
+quay.io/jetstack/navigator-pilot-elasticsearch # Apache-2.0 | https://github.com/jetstack/navigator/blob/HEAD/LICENSE
+quay.io/jetstack/policy-approver # Apache-2.0 | https://github.com/cert-manager/approver-policy/blob/HEAD/LICENSE
+quay.io/jetstack/trust-manager # Apache-2.0 | https://github.com/cert-manager/trust-manager/blob/HEAD/LICENSE
+quay.io/jetstack/trust-pkg-debian-bookworm # Apache-2.0 | https://github.com/cert-manager/trust-manager/blob/HEAD/LICENSE
+quay.io/jetstack/trust-pkg-debian-trixie # Apache-2.0 | https://github.com/cert-manager/trust-manager/blob/HEAD/LICENSE
+quay.io/jetstack/ubuntu-nsenter # MIT / GPL | https://github.com/jetstack/ubuntu-nsenter/blob/HEAD/LICENSE
+quay.io/jetstack/vault-helper # Apache-2.0 / MPL-2.0 | https://github.com/jetstack/vault-helper/blob/HEAD/LICENSE
+quay.io/jetstack/vault-issuer # Apache-2.0 | https://github.com/cert-manager/vault-issuer/blob/HEAD/LICENSE
+quay.io/jetstack/vault-unsealer # Apache-2.0 | https://github.com/jetstack/vault-unsealer/blob/HEAD/LICENSE
+quay.io/jetstack/version-checker # Apache-2.0 | https://github.com/jetstack/version-checker/blob/HEAD/LICENSE
+quay.io/jupyter/all-spark-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
+quay.io/jupyter/base-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
+quay.io/jupyter/datascience-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
+quay.io/jupyter/docker-stacks-foundation # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
+quay.io/jupyter/julia-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
+quay.io/jupyter/minimal-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
+quay.io/jupyter/pyspark-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
+quay.io/jupyter/r-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
+quay.io/jupyter/scipy-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
+quay.io/jupyter/tmpnb # BSD-3-Clause | https://github.com/jupyter/tmpnb/blob/HEAD/LICENSE
+quay.io/jupyterhub/* # BSD-3 | https://raw.githubusercontent.com/jupyterhub/zero-to-jupyterhub-k8s/main/LICENSE
+quay.io/k0sproject/bootloose-alpine3.18 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-alpine3.19 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-alpine3.22 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-alpine3.23 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-amazonlinux2023 # Apache-2.0 / GPL-2.0 | https://github.com/amazonlinux/container-images/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-debian10 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-debian12 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-debian13 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-fedora38 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-fedora42 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-rockylinux9 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-ubuntu18.04 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-ubuntu20.04 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-ubuntu22.04 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-ubuntu24.04 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/bootloose-ubuntu26.04 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
+quay.io/k0sproject/calico-cni # Apache-2.0 | https://github.com/projectcalico/calico/blob/HEAD/LICENSE.md
+quay.io/k0sproject/calico-kube-controllers # Apache-2.0 | https://github.com/projectcalico/calico/blob/HEAD/LICENSE.md
+quay.io/k0sproject/calico-node # Apache-2.0 | https://github.com/projectcalico/calico/blob/HEAD/LICENSE.md
+quay.io/k0sproject/cni-node # Apache-2.0 | https://github.com/k0sproject/cni-node/blob/HEAD/LICENSE.md
+quay.io/k0sproject/coredns # Apache-2.0 | https://github.com/coredns/coredns/blob/HEAD/LICENSE
+quay.io/k0sproject/envoy-distroless # Apache-2.0 | https://github.com/envoyproxy/envoy/blob/HEAD/LICENSE
+quay.io/k0sproject/etcd # Apache-2.0 | https://github.com/etcd-io/etcd/blob/HEAD/LICENSE
+quay.io/k0sproject/k0s # Apache-2.0 | https://github.com/k0sproject/k0s/blob/HEAD/LICENSE
+quay.io/k0sproject/k0s-distroless # Apache-2.0 | https://github.com/k0sproject/image-builder/blob/HEAD/LICENSE
+quay.io/k0sproject/k0s-gvisor-plugin # Apache-2.0 | https://github.com/k0sproject/gvisor-plugin/blob/HEAD/LICENSE
+quay.io/k0sproject/k0s-wasm-plugin # Apache-2.0 | https://github.com/k0sproject/wasm-enabler/blob/HEAD/LICENSE
+quay.io/k0sproject/k0smotron # Apache-2.0 | https://github.com/k0sproject/k0smotron/blob/HEAD/LICENSE
+quay.io/k0sproject/kube-proxy # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+quay.io/k0sproject/kube-router # Apache-2.0 | https://github.com/cloudnativelabs/kube-router/blob/HEAD/LICENSE
+quay.io/k0sproject/metrics-server # Apache-2.0 | https://github.com/kubernetes-sigs/metrics-server/blob/HEAD/LICENSE
+quay.io/k0sproject/prometheus # Apache-2.0 | https://github.com/prometheus/prometheus/blob/HEAD/LICENSE
+quay.io/k0sproject/pushgateway-ttl # Apache-2.0 | https://github.com/dinumathai/pushgateway/blob/HEAD/LICENSE
+quay.io/k8scsi/* # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/livenessprobe/master/LICENSE
+quay.io/kata-containers/kata-debug # Apache-2.0 | https://github.com/kata-containers/kata-containers/blob/main/tools/packaging/kata-debug/Dockerfile
+quay.io/kata-containers/kata-monitor # Apache-2.0 | https://github.com/kata-containers/kata-containers/blob/main/tools/packaging/kata-monitor/Dockerfile
+quay.io/kata-containers/kata-monitor-ci # Apache-2.0 | https://github.com/kata-containers/kata-containers/blob/main/tools/packaging/kata-monitor/Dockerfile
+quay.io/kata-containers/kata-webhook-example # Apache-2.0 | https://github.com/kata-containers/kata-containers/blob/main/tools/testing/kata-webhook/Dockerfile
+quay.io/kata-containers/kubectl # Apache-2.0 | https://github.com/kata-containers/kata-containers/blob/main/tools/packaging/kubectl/Dockerfile
+quay.io/kata-containers/numa # Apache-2.0 | https://github.com/kata-containers/kata-containers/blob/main/tests/integration/kubernetes/runtimeclass_workloads/numa/Dockerfile
+quay.io/keycloak/keycloak # Apache-2.0 | https://www.redhat.com/licenses/EULA_Red_Hat_Universal_Base_Image_English_20190422.pdf
+quay.io/kiali/* # Apache-2.0 | https://raw.githubusercontent.com/kiali/kiali/master/LICENSE
+quay.io/kiwigrid/* # MIT | https://raw.githubusercontent.com/kiwigrid/k8s-sidecar/master/LICENSE
+quay.io/kuberay/* # Apache-2.0 | https://raw.githubusercontent.com/ray-project/kuberay/master/LICENSE
+quay.io/kubernetes-ingress-controller/* # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/ingress-nginx/main/LICENSE
+quay.io/kubernetes-sigs/* # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/application/master/LICENSE
+quay.io/kubespray/kubespray # Apache-2.0 | https://github.com/kubernetes-sigs/kubespray/blob/HEAD/Dockerfile
+quay.io/kubespray/vagrant # Apache-2.0 / MIT | https://github.com/kubernetes-sigs/kubespray/blob/v2.32.0/test-infra/vagrant-docker/Dockerfile
+quay.io/kubevirt/* # Apache-2.0 / BSD-3 | https://raw.githubusercontent.com/kubevirt/kubevirt/main/LICENSE
+quay.io/libpod/skopeo_cidev # Apache-2.0 | https://github.com/containers/automation_images/blob/HEAD/skopeo_cidev/Containerfile
+quay.io/martinhelmich/kube-mail # Apache-2.0 | https://github.com/martin-helmich/kube-mail/blob/HEAD/LICENSE
+quay.io/martinhelmich/prometheus-nginxlog-exporter # Apache-2.0 | https://github.com/martin-helmich/prometheus-nginxlog-exporter/blob/HEAD/LICENSE
+quay.io/martinhelmich/spacicon # MIT | https://github.com/martin-helmich/spacicon/blob/HEAD/LICENSE.txt
+quay.io/metallb/* # Apache-2.0 / GPL | https://raw.githubusercontent.com/metallb/metallb/main/LICENSE
+quay.io/minio/directpv # AGPL-3.0 | https://github.com/minio/directpv/blob/HEAD/LICENSE
+quay.io/minio/kes # AGPL-3.0 | https://github.com/minio/kes/blob/HEAD/LICENSE
+quay.io/minio/operator # AGPL-3.0 | https://github.com/minio/operator/blob/HEAD/LICENSE
+quay.io/minio/warp # AGPL-3.0 | https://github.com/minio/warp/blob/HEAD/LICENSE
+quay.io/mittwald/kubernetes-replicator # Apache-2.0 | https://github.com/mittwald/kubernetes-replicator/blob/HEAD/Dockerfile
+quay.io/nmstate/* # Apache-2.0 | https://raw.githubusercontent.com/nmstate/kubernetes-nmstate/main/LICENSE
+quay.io/nuclio/auth-proxy # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/autoscaler # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/controller # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/dashboard # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/dlx # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/handler-builder-dotnetcore-onbuild # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/handler-builder-golang-onbuild # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/handler-builder-java-onbuild # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/handler-builder-nodejs-onbuild # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/handler-builder-python-onbuild # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/handler-builder-ruby-onbuild # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/nuclio-base # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/nuclio-base-alpine # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/nuclio-builder # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/processor # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/scaler # Apache-2.0 | https://github.com/nuclio/nuclio/blob/HEAD/LICENSE
+quay.io/nuclio/uhttpc # Apache-2.0 | https://github.com/nuclio/uhttpc/blob/HEAD/LICENSE
+quay.io/openstack.kolla/* # Apache-2.0 | https://raw.githubusercontent.com/openstack/kolla/master/LICENSE
+quay.io/operator-framework/* # Apache-2.0 | https://raw.githubusercontent.com/operator-framework/operator-sdk/master/LICENSE
+quay.io/operatorhubio/minio-operator # Apache-2.0 / AGPL-3.0 | https://quay.io/repository/operatorhubio/minio-operator
+quay.io/opstree/k8s-vault-webhook # Apache-2.0 | https://github.com/OT-CONTAINER-KIT/k8s-vault-webhook/blob/HEAD/LICENSE
+quay.io/opstree/logging-operator # Apache-2.0 | https://github.com/OT-CONTAINER-KIT/logging-operator/blob/HEAD/LICENSE
+quay.io/opstree/mongodb-operator # Apache-2.0 | https://github.com/OT-CONTAINER-KIT/mongodb-operator/blob/HEAD/LICENSE
+quay.io/opstree/redis-operator # Apache-2.0 | https://github.com/OT-CONTAINER-KIT/redis-operator/blob/HEAD/LICENSE
+quay.io/podman/* # Apache-2.0 | https://raw.githubusercontent.com/containers/podman/main/LICENSE
+quay.io/prometheus-operator/* # Apache-2.0 | https://raw.githubusercontent.com/prometheus-operator/prometheus-operator/main/LICENSE
+quay.io/prometheus/* # Apache-2.0 | https://raw.githubusercontent.com/prometheus/prometheus/main/LICENSE
+quay.io/prometheuscommunity/* # Apache-2.0 / MIT / GPL | https://raw.githubusercontent.com/prometheus-community/postgres_exporter/master/LICENSE
+quay.io/pypa/* # MIT | https://raw.githubusercontent.com/pypa/manylinux/main/LICENSE
+quay.io/quarkus/* # Apache-2.0 | https://raw.githubusercontent.com/quarkusio/quarkus-images/main/LICENSE
+quay.io/redhat-developer/code-quarkus # Apache-2.0 | https://github.com/redhat-developer/code.quarkus.redhat.com/blob/HEAD/LICENSE
+quay.io/redhat-developer/devspaces-multicluster-redirector # EPL-2.0 | https://github.com/redhat-developer/devspaces-multicluster-redirector/blob/HEAD/LICENSE
+quay.io/redhat-developer/gitops-backend # Apache-2.0 | https://github.com/redhat-developer/gitops-backend/blob/HEAD/LICENSE
+quay.io/redhat-developer/gitops-commit-status # Apache-2.0 | https://github.com/redhat-developer/gitops-commit-status/blob/HEAD/LICENSE
+quay.io/redhat-developer/openshift-jenkins-operator # Apache-2.0 | https://github.com/redhat-developer/jenkins-operator/blob/HEAD/LICENSE
+quay.io/sameersbn/squid # MIT / GPL | https://github.com/sameersbn/docker-squid/blob/HEAD/Dockerfile
+quay.io/skopeo/* # Apache-2.0 | https://raw.githubusercontent.com/containers/skopeo/main/LICENSE
+quay.io/soketi/soketi # AGPL-3.0 | https://github.com/soketi/soketi/blob/HEAD/LICENSE
+quay.io/spotahome/redis-operator # Apache-2.0 | https://github.com/spotahome/redis-operator/blob/HEAD/LICENSE
+quay.io/spotahome/service-level-operator # Apache-2.0 | https://github.com/spotahome/service-level-operator/blob/HEAD/LICENSE
+quay.io/strimzi/* # Apache-2.0 | https://raw.githubusercontent.com/strimzi/strimzi-kafka-operator/main/LICENSE
+quay.io/submariner/* # Apache-2.0 | https://raw.githubusercontent.com/submariner-io/submariner/master/LICENSE
+quay.io/tigera/operator # Apache-2.0 | https://github.com/tigera/operator/blob/HEAD/LICENSE
+registry.gitlab.com/purelb/purelb/purelb # Apache-2.0 | https://gitlab.com/purelb/purelb/-/blob/HEAD/LICENSE
+registry.heroiclabs.com/heroiclabs/nakama # Apache-2.0 | https://github.com/heroiclabs/nakama/blob/HEAD/LICENSE
+registry.k8s.io/autoscaling/* # Apache-2.0 | https://github.com/kubernetes/autoscaler/blob/HEAD/LICENSE
+registry.k8s.io/coredns/* # Apache-2.0 | https://github.com/coredns/coredns/blob/HEAD/LICENSE
+registry.k8s.io/dns/* # Apache-2.0 | https://github.com/kubernetes/dns/blob/HEAD/LICENSE
+registry.k8s.io/ingress-nginx/* # Apache-2.0 | https://github.com/kubernetes/ingress-nginx/blob/HEAD/LICENSE
+registry.k8s.io/kube-apiserver # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+registry.k8s.io/kube-controller-manager # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+registry.k8s.io/kube-proxy # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+registry.k8s.io/kube-scheduler # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+registry.k8s.io/kube-state-metrics/* # Apache-2.0 | https://github.com/kubernetes/kube-state-metrics/blob/HEAD/LICENSE
+registry.k8s.io/metrics-server/* # Apache-2.0 | https://github.com/kubernetes-sigs/metrics-server/blob/HEAD/LICENSE
+registry.librechat.ai/danny-avila/librechat-dev # MIT | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
+registry.librechat.ai/danny-avila/librechat-dev-api # MIT | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
+registry.librechat.ai/danny-avila/librechat-rag-api-dev-lite # MIT | https://github.com/danny-avila/rag_api/blob/HEAD/LICENSE
+registry.librechat.ai/librechat-ai/librechat-admin-panel # AGPL-3.0 | https://github.com/LibreChat-AI/admin-panel/blob/HEAD/LICENSE
+registry.librechat.ai/librechat-ai/librechat-dev # MIT | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
+registry.librechat.ai/librechat-ai/librechat-dev-api # MIT | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
+registry.librechat.ai/librechat-ai/librechat-rag-api-dev-lite # MIT | https://github.com/danny-avila/rag_api/blob/HEAD/LICENSE
+registry.opensource.zalan.do/acid/logical-backup # MIT | https://github.com/zalando/postgres-operator/blob/HEAD/LICENSE
+registry.opensource.zalan.do/acid/pgbouncer # MIT | https://github.com/zalando/postgres-operator/blob/HEAD/LICENSE
+registry.opensource.zalan.do/acid/postgres-operator # MIT | https://github.com/zalando/postgres-operator/blob/HEAD/LICENSE
+us-central1-docker.pkg.dev/keephq/keep/keep-ui # MIT | https://github.com/keephq/keep/blob/HEAD/LICENSE
+us.gcr.io/k8s-artifacts-prod/autoscaling/* # Apache-2.0 | https://github.com/kubernetes/autoscaler/blob/HEAD/LICENSE
+us.gcr.io/k8s-artifacts-prod/coredns/* # Apache-2.0 | https://github.com/coredns/coredns/blob/HEAD/LICENSE
+us.gcr.io/k8s-artifacts-prod/dns/* # Apache-2.0 | https://github.com/kubernetes/dns/blob/HEAD/LICENSE
+us.gcr.io/k8s-artifacts-prod/ingress-nginx/* # Apache-2.0 | https://github.com/kubernetes/ingress-nginx/blob/HEAD/LICENSE
+us.gcr.io/k8s-artifacts-prod/kube-apiserver # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+us.gcr.io/k8s-artifacts-prod/kube-controller-manager # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+us.gcr.io/k8s-artifacts-prod/kube-proxy # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+us.gcr.io/k8s-artifacts-prod/kube-scheduler # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+us.gcr.io/k8s-artifacts-prod/kube-state-metrics/* # Apache-2.0 | https://github.com/kubernetes/kube-state-metrics/blob/HEAD/LICENSE
+us.gcr.io/k8s-artifacts-prod/metrics-server/* # Apache-2.0 | https://github.com/kubernetes-sigs/metrics-server/blob/HEAD/LICENSE

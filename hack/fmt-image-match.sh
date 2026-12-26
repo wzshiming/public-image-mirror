@@ -56,11 +56,13 @@ function format() {
 export LC_ALL=C
 file=$1
 
-# A line with a trailing comment records a reason, so keep it even when a
-# wildcard covers it.
+# blocks.txt records a reason on each line, so keep every entry there even when
+# a wildcard covers it.
 {
     format "${file}"
-    grep -v '^#' "${file}" | grep '#' | awk '{ print $1 }'
+    if [[ "$(basename "${file}")" == blocks.txt* ]]; then
+        grep -v '^#' "${file}" | awk '{ print $1 }'
+    fi
 } |
     sort -u |
     grep -v '^$' >$1.tmp
