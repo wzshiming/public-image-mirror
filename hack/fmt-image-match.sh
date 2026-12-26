@@ -58,6 +58,9 @@ file=$1
 format "${file}" |
     sort -u |
     grep -v '^$' >$1.tmp
-# Keep comment lines, in their original order, after the entries.
-grep '^#' "${file}" >>$1.tmp
+# Merge comment lines back: "# <entry> # <reason>" stays at the place of <entry>.
+{
+    awk '{ print $0 "\t" $0 }' $1.tmp
+    grep '^#' "${file}" | awk '{ print $2 "\t" $0 }'
+} | sort -s -t "$(printf '\t')" -k1,1 | cut -f2- >$1.merged && mv $1.merged $1.tmp
 mv $1.tmp $1
