@@ -36,7 +36,7 @@ function check_match_more() {
 
 function format() {
     local file=$1
-    local lines="$(cat "${file}")"
+    local lines="$(grep -v '^#' "${file}")"
     for line in ${lines}; do
         if [[ "${line}" != *"*" ]]; then
             check_match  "${line}" "${lines}"
@@ -57,4 +57,7 @@ file=$1
 
 format "${file}" |
     sort -u |
-    grep -v '^$' >$1.tmp && mv $1.tmp $1
+    grep -v '^$' >$1.tmp
+# Keep comment lines, in their original order, after the entries.
+grep '^#' "${file}" >>$1.tmp
+mv $1.tmp $1
