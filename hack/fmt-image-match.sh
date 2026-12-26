@@ -56,7 +56,12 @@ function format() {
 export LC_ALL=C
 file=$1
 
-format "${file}" |
+# A line with a trailing comment records a reason, so keep it even when a
+# wildcard covers it.
+{
+    format "${file}"
+    grep -v '^#' "${file}" | grep '#' | awk '{ print $1 }'
+} |
     sort -u |
     grep -v '^$' >$1.tmp
 # Restore comments. A trailing comment stays on its entry, and a comment line

@@ -9,29 +9,18 @@ docker.elastic.co/beats/metricbeat-oss
 docker.elastic.co/elasticsearch/elasticsearch-oss
 docker.elastic.co/kibana/kibana-oss
 docker.elastic.co/logstash/logstash-oss
-# docker.getcollate.io/openmetadata/postgresql # 构建来源或许可未能确认 | https://github.com/open-metadata/OpenMetadata/blob/HEAD/LICENSE
-# docker.getcollate.io/openmetadata/server # 含专有或非开源许可组件 | https://github.com/open-metadata/OpenMetadata/blob/HEAD/openmetadata-ui/LICENSE
 docker.osgeo.org/**
-# gcr.io/** # 无法判断：多租户仓库，任何 GCP 项目都可发布，无法枚举（已改为下方白名单中的具体仓库） | https://gcr.io/v2/deeplearning-platform-release/tags/list
 gcr.io/cadvisor/*
 gcr.io/distroless/**
-# gcr.io/kaniko-project/* # 构建来源或许可未能确认 | https://github.com/GoogleContainerTools/kaniko/blob/HEAD/LICENSE
-# ghcr.io/666ghj/bettafish # 无法判断：仓库代码和历史因侵权函件删除，匿名拉取被拒 | https://github.com/666ghj/BettaFish/blob/announcement/README.md
 ghcr.io/9001/copyparty-ac
 ghcr.io/aas-ee/open-web-search
-# ghcr.io/abhigyanpatwari/gitnexus # 仅限非商业目的（PolyForm Noncommercial） | https://github.com/abhigyanpatwari/GitNexus/blob/main/LICENSE
-# ghcr.io/abhigyanpatwari/gitnexus-web # 仅限非商业目的（PolyForm Noncommercial） | https://github.com/abhigyanpatwari/GitNexus/blob/main/LICENSE
 ghcr.io/actions/**
 ghcr.io/advplyr/audiobookshelf
-# ghcr.io/agent-infra/** # 无法判断：Dockerfile 未公开，内置来源不明的浏览器内核 | https://ghcr.io/v2/agent-infra/sandbox/tags/list
 ghcr.io/agent-substrate/**
-# ghcr.io/ai-dynamo/grove/* # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/ai-dynamo/grove/blob/HEAD/LICENSE
 ghcr.io/ajnart/homarr
 ghcr.io/amamba-io/**
-# ghcr.io/analogj/scrutiny # 无法判断：Web 界面基于专有的 Envato 模板，第三方再分发权无法确认 | https://github.com/AnalogJ/scrutiny/blob/HEAD/webapp/frontend/LICENSE.md
 ghcr.io/anduin2017/how-to-cook
 ghcr.io/anomalyco/opencode
-# ghcr.io/ansible/** # 无法判断：内置模型等许可未确认（已改为下方白名单中的具体仓库） | https://github.com/orgs/ansible/packages?visibility=public
 ghcr.io/ansible/awx
 ghcr.io/ansible/awx-ee
 ghcr.io/ansible/awx-operator
@@ -39,29 +28,20 @@ ghcr.io/ansible/receptor
 ghcr.io/apache/camel-karavan-operator
 ghcr.io/apache/flink-kubernetes-operator
 ghcr.io/apache/shardingsphere-proxy
-# ghcr.io/apache/skywalking-banyandb # 部分 tag 含 Windows 基础层，微软不允许第三方单独再分发 | https://github.com/apache/skywalking-banyandb/blob/HEAD/bydbctl/Dockerfile
-# ghcr.io/apache/skywalking/* # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/apache/skywalking/blob/HEAD/LICENSE
 ghcr.io/apple/**
-# ghcr.io/aquasecurity/** # 无法判断：测试镜像转存第三方镜像，条款不明（已改为下方白名单中的具体仓库） | https://github.com/aquasecurity/trivy-test-images
 ghcr.io/aquasecurity/node-collector
 ghcr.io/aquasecurity/trivy
 ghcr.io/aquasecurity/trivy-checks
 ghcr.io/aquasecurity/trivy-db
 ghcr.io/aquasecurity/trivy-java-db
 ghcr.io/aquasecurity/trivy-operator
-# ghcr.io/arcreel/arcreel # 有条件：旧 tag 含专有的 Claude Code 二进制 | https://ghcr.io/arcreel/arcreel:0.40.0 ; https://github.com/anthropics/claude-code/blob/main/LICENSE.md
 ghcr.io/argoproj/argo-helm/**
-# ghcr.io/armbian/** # 无法判断：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
 ghcr.io/astral-sh/**
 ghcr.io/authzed/spicedb
 ghcr.io/authzed/spicedb-operator
-# ghcr.io/autowarefoundation/autoware # 有条件：-cuda tag 装有 NVIDIA CUDA/TensorRT | https://github.com/autowarefoundation/autoware/blob/HEAD/ansible/roles/cuda/README.md ; https://docs.nvidia.com/cuda/eula/index.html
-# ghcr.io/axoflow/** # 无法判断：部分镜像来自非公开仓库（已改为下方白名单中的具体仓库） | https://github.com/orgs/axoflow/packages?visibility=public
-# ghcr.io/axoflow/axoflow-otel-collector/* # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/axoflow/axoflow-otel-collector-releases/blob/HEAD/LICENSE
 ghcr.io/axoflow/axosyslog
 ghcr.io/axoflow/axosyslog-metrics-exporter
 ghcr.io/axoflow/openwec
-# ghcr.io/baizeai/** # 无法判断：含无许可说明的厂商工具（已改为下方白名单中的具体仓库） | https://github.com/baizeai/kcover
 ghcr.io/baizeai/dataset-controller
 ghcr.io/baizeai/dataset-data-loader
 ghcr.io/baizeai/kcover-controller
@@ -71,14 +51,10 @@ ghcr.io/bigcode-project/evaluation-harness
 ghcr.io/bigcode-project/evaluation-harness-multiple
 ghcr.io/biliup/caution
 ghcr.io/brenner-tobias/cloudflared/*
-# ghcr.io/browserless/chromium # 无法判断：内置 Google Chrome for Testing，未找到再分发授权 | https://github.com/browserless/browserless/blob/HEAD/docker/chromium/Dockerfile ; https://unpkg.com/playwright-core@1.66.1/browsers.json
-# ghcr.io/canner/* # 无法判断：部分镜像无源码或许可（已改为下方白名单中的具体仓库） | https://github.com/orgs/canner/packages?visibility=public
 ghcr.io/canner/wren-ai-service
 ghcr.io/canner/wren-bootstrap
 ghcr.io/canner/wren-engine
-# ghcr.io/canner/wren-engine-ibis # 含专有或非开源许可组件 | https://github.com/Canner/wren-engine/blob/HEAD/ibis-server/Dockerfile
 ghcr.io/canner/wren-ui
-# ghcr.io/cdelivery-dev/* # 无法判断：部分镜像无源码或许可（已改为下方白名单中的具体仓库） | https://github.com/orgs/cdelivery-dev/packages?visibility=public
 ghcr.io/cdelivery-dev/cdelivery
 ghcr.io/cdelivery-dev/cdelivery-agent
 ghcr.io/cdelivery-dev/cdelivery-postgres
@@ -87,7 +63,6 @@ ghcr.io/cdelivery-dev/insight
 ghcr.io/cdelivery-dev/insight-agent
 ghcr.io/cdelivery-dev/pingress
 ghcr.io/chaos-mesh/**
-# ghcr.io/chaosblade-io/** # 无法判断：部分镜像无源码或许可（已改为下方白名单中的具体仓库） | https://github.com/orgs/chaosblade-io/packages?visibility=public
 ghcr.io/chaosblade-io/chaosblade-agent
 ghcr.io/chaosblade-io/chaosblade-box
 ghcr.io/chaosblade-io/chaosblade-box-agent
@@ -97,46 +72,36 @@ ghcr.io/chroma-core/chroma
 ghcr.io/cinnamon/kotaemon
 ghcr.io/cloudnative-pg/**
 ghcr.io/cloudtty/cloudshell
-# ghcr.io/clusterpedia-io/clusterpedia/* # 无法判断：sample-storage 源仓库无许可证（已改为下方白名单中的具体仓库） | https://github.com/clusterpedia-io/sample-storage
 ghcr.io/clusterpedia-io/clusterpedia/apiserver
 ghcr.io/clusterpedia-io/clusterpedia/binding-apiserver
 ghcr.io/clusterpedia-io/clusterpedia/builder
 ghcr.io/clusterpedia-io/clusterpedia/clustersynchro-manager
 ghcr.io/clusterpedia-io/clusterpedia/controller-manager
-# ghcr.io/coder/** # 无法判断：部分包无源码或许可（已改为下方白名单中的具体仓库） | https://github.com/orgs/coder/packages?visibility=public
 ghcr.io/coder/code-marketplace
 ghcr.io/coder/code-server
-# ghcr.io/coder/coder # 含专有或非开源许可组件 | https://github.com/coder/coder/blob/HEAD/LICENSE.enterprise
 ghcr.io/coder/envbuilder
 ghcr.io/codex-team/codex.docs
 ghcr.io/containerd/nerdctl
-# ghcr.io/containerd/nri/plugins/* # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/containerd/nri/blob/HEAD/LICENSE
 ghcr.io/containerd/nydus-snapshotter
 ghcr.io/containerd/stargz-snapshotter
 ghcr.io/controlplaneio-fluxcd/charts/flux-operator
 ghcr.io/controlplaneio-fluxcd/flux-operator
 ghcr.io/controlplaneio-fluxcd/flux-operator-manifests
 ghcr.io/coollabsio/coolify-helper
-# ghcr.io/coqui-ai/tts # 有条件：基于 NVIDIA CUDA 镜像，只允许作为增值衍生容器分发 | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf ; https://github.com/coqui-ai/TTS/blob/HEAD/LICENSE.txt ; https://github.com/coqui-ai/TTS/blob/HEAD/Dockerfile
 ghcr.io/corentinth/it-tools
 ghcr.io/cowboysysop/pytest
 ghcr.io/crazy-max/fail2ban
 ghcr.io/danny-avila/librechat-dev
-# ghcr.io/daocloud/** # 无法判断：许多包没有关联源码 | https://github.com/orgs/daocloud/packages?visibility=public
-# ghcr.io/daocloud/dao-2048 # 构建来源或许可未能确认 | https://github.com/DaoCloud/dao-2048/blob/HEAD/Dockerfile.nginx
 ghcr.io/dbt-labs/dbt-core
-# ghcr.io/decohererk/decotv # 仅限非商业目的（CC BY-NC-SA 4.0） | https://github.com/MoonTechLab/LunaTV/blob/main/LICENSE
 ghcr.io/devmachine-fr/cert-manager-alidns-webhook
 ghcr.io/dexidp/**
 ghcr.io/dgtlmoon/changedetection.io
 ghcr.io/ding113/claude-code-hub
 ghcr.io/docling-project/*
 ghcr.io/dtzar/**
-# ghcr.io/dynamia-ai/** # 无法判断：部分包无公开源码或许可（已改为下方白名单中的具体仓库） | https://github.com/orgs/dynamia-ai/packages?visibility=public
 ghcr.io/dynamia-ai/kube-image-watch
 ghcr.io/easytier/easytier
 ghcr.io/edgestorage/*
-# ghcr.io/elf-io/* # 无法判断：无法枚举 | https://github.com/elf-io?tab=packages
 ghcr.io/emqx/emqx-operator
 ghcr.io/esphome/esphome
 ghcr.io/estrellaxd/auto_bangumi
@@ -144,7 +109,6 @@ ghcr.io/eunomia-bpf/libbpf-template
 ghcr.io/fatedier/frpc
 ghcr.io/fief-dev/fief
 ghcr.io/fish2018/pansou
-# ghcr.io/fish2018/pansou-web # 无法判断：前端仓库没有许可证 | https://github.com/fish2018/pansou-web ; https://ghcr.io/v2/fish2018/pansou-web/manifests/latest
 ghcr.io/fission/**
 ghcr.io/flannel-io/*
 ghcr.io/flexget/flexget
@@ -153,7 +117,6 @@ ghcr.io/fluxcd/**
 ghcr.io/fullstorydev/grpcui
 ghcr.io/garethgeorge/backrest
 ghcr.io/gcwing/bitfun-relay-server
-# ghcr.io/germondai/trawl # 有条件：内置 GeoLite2 数据库，分发有附带条件 | https://www.maxmind.com/en/geolite2/eula ; https://github.com/daijro/geoip-all-in-one#licenses ; https://github.com/germondai/trawl/blob/HEAD/apps/api/Dockerfile
 ghcr.io/gethomepage/homepage
 ghcr.io/getpaseo/hub
 ghcr.io/getpaseo/paseo-relay
@@ -163,8 +126,6 @@ ghcr.io/getsentry/snuba
 ghcr.io/getsentry/symbolicator
 ghcr.io/getsentry/taskbroker
 ghcr.io/getsentry/vroom
-# ghcr.io/ggerganov/llama.cpp # 有条件：CUDA tag 受 NVIDIA 容器许可限制 | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf ; https://github.com/ggml-org/llama.cpp/blob/HEAD/LICENSE ; https://ghcr.io/v2/ggerganov/llama.cpp/manifests/server-cuda-b4719
-# ghcr.io/ggml-org/llama.cpp # 有条件：tag 含 CUDA、oneAPI 等厂商 SDK | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf ; https://www.intel.com/content/www/us/en/developer/articles/license/end-user-license-agreement.html ; https://github.com/ggml-org/llama.cpp/blob/HEAD/.github/workflows/docker.yml
 ghcr.io/github/github-mcp-server
 ghcr.io/go-rod/rod
 ghcr.io/gohugoio/hugo
@@ -178,7 +139,6 @@ ghcr.io/google/slo-generator
 ghcr.io/google/yamlfmt
 ghcr.io/graalvm/*
 ghcr.io/grafana-operator/*
-# ghcr.io/grafana/* # 无法判断：许多包无源码或许可（已改为下方白名单中的具体仓库） | https://github.com/orgs/grafana/packages?visibility=public
 ghcr.io/grafana/alloy-operator
 ghcr.io/grafana/docker-otel-lgtm
 ghcr.io/grafana/grafana-image-renderer
@@ -191,7 +151,6 @@ ghcr.io/helm/**
 ghcr.io/hkuds/deeptutor
 ghcr.io/hkuds/lightrag
 ghcr.io/homarr-labs/homarr
-# ghcr.io/home-assistant/** # 无法判断：部分 demo 镜像无许可证（已改为下方白名单中的具体仓库） | https://github.com/orgs/home-assistant/packages?visibility=public
 ghcr.io/home-assistant/aarch64-hassio-audio
 ghcr.io/home-assistant/aarch64-hassio-cli
 ghcr.io/home-assistant/aarch64-hassio-dns
@@ -205,13 +164,9 @@ ghcr.io/home-assistant/amd64-hassio-multicast
 ghcr.io/home-assistant/amd64-hassio-observer
 ghcr.io/home-assistant/amd64-hassio-supervisor
 ghcr.io/home-assistant/home-assistant
-# ghcr.io/huaweiclouddeveloper/** # 无法判断：无法枚举 | https://github.com/huaweiclouddeveloper?tab=packages
-# ghcr.io/huggingface/* # 无法判断：部分包无源码或许可，厂商 SDK 条款未核（已改为下方白名单中的具体仓库） | https://github.com/orgs/huggingface/packages?visibility=public
 ghcr.io/huggingface/chat-ui
 ghcr.io/huggingface/hf-csi-driver
 ghcr.io/huggingface/hf-mount-fuse
-# ghcr.io/huggingface/text-embeddings-inference # 含 NVIDIA CUDA 组件，不允许单独分发 | https://github.com/huggingface/text-embeddings-inference/blob/HEAD/Dockerfile-cuda
-# ghcr.io/hwameistor/** # 无法判断：部分包没有关联源码（已改为下方白名单中的具体仓库） | https://github.com/orgs/hwameistor/packages?visibility=public
 ghcr.io/hwameistor/admission
 ghcr.io/hwameistor/apiserver
 ghcr.io/hwameistor/exporter
@@ -220,10 +175,7 @@ ghcr.io/hwameistor/local-storage
 ghcr.io/hwameistor/operator
 ghcr.io/hwameistor/scheduler
 ghcr.io/iflytek/**
-# ghcr.io/imagegenius/immich # 有条件：含仅限非商业分发的 restic-proxy，另有 CUDA 库 | https://github.com/futo-org/backups/blob/HEAD/LICENSE ; https://github.com/imagegenius/docker-immich/blob/HEAD/Dockerfile ; https://github.com/futo-org/backups/blob/HEAD/packages/restic-proxy/Dockerfile ; https://docs.nvidia.com/cuda/eula/index.html
 ghcr.io/immich-app/postgres
-# ghcr.io/imputnet/cobalt # 有条件：镜像带入 CC BY-NC-SA 的 web/ 内容 | https://github.com/imputnet/cobalt/blob/HEAD/Dockerfile ; https://github.com/imputnet/cobalt/blob/HEAD/web/README.md ; https://github.com/imputnet/cobalt/blob/HEAD/web/LICENSE
-# ghcr.io/infrastructure-io/** # 无法判断：topohub 无许可证 | https://github.com/infrastructure-io/topohub
 ghcr.io/inspektor-gadget/gadget/*
 ghcr.io/jd-opensource/charts/joylive-injector
 ghcr.io/jd-opensource/joylive-agent
@@ -238,12 +190,8 @@ ghcr.io/k8snetworkplumbingwg/**
 ghcr.io/kagent-dev/kagent/controller
 ghcr.io/kagent-dev/kagent/golang-adk
 ghcr.io/kagent-dev/kagent/ui
-# ghcr.io/kagent-dev/khook/** # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/kagent-dev/khook/blob/HEAD/LICENSE
-# ghcr.io/kagent-dev/kmcp/** # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/kagent-dev/kmcp/blob/HEAD/LICENSE
-# ghcr.io/kagenti/** # 无法判断：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
 ghcr.io/karakeep-app/karakeep
 ghcr.io/kdoctor-io/**
-# ghcr.io/kedacore/* # 无法判断：测试镜像含 IBM MQ 客户端，条款不明（已改为下方白名单中的具体仓库） | https://raw.githubusercontent.com/kedacore/test-tools/HEAD/e2e/images/ibmmq/Dockerfile
 ghcr.io/kedacore/http-add-on-interceptor
 ghcr.io/kedacore/http-add-on-operator
 ghcr.io/kedacore/http-add-on-scaler
@@ -254,7 +202,6 @@ ghcr.io/khoj-ai/**
 ghcr.io/kite-org/kite
 ghcr.io/klts-io/**
 ghcr.io/komari-monitor/komari
-# ghcr.io/koodo-reader/koodo-reader # 无法判断：含无许可头、无源码的压缩代码 | https://github.com/koodo-reader/koodo-reader/blob/HEAD/LICENSE ; https://github.com/koodo-reader/koodo-reader/blob/HEAD/.gitignore ; https://github.com/koodo-reader/koodo-reader/tree/HEAD/src/assets/lib
 ghcr.io/koordinator-sh/**
 ghcr.io/ksmartdata/mysql-operator
 ghcr.io/ksmartdata/mysql-operator-orchestrator
@@ -262,7 +209,6 @@ ghcr.io/ksmartdata/mysql-operator-sidecar-8.0
 ghcr.io/kube-logging/**
 ghcr.io/kube-vip/**
 ghcr.io/kubean-io/**
-# ghcr.io/kubeflow/** # 无法判断：CUDA/Gaudi notebook 的厂商 SDK 条款未核（已改为下方白名单中的具体仓库） | https://github.com/orgs/kubeflow/packages?page=4
 ghcr.io/kubeflow/katib/katib-controller
 ghcr.io/kubeflow/katib/katib-db-manager
 ghcr.io/kubeflow/kfp-api-server
@@ -271,19 +217,15 @@ ghcr.io/kubeflow/kfp-frontend
 ghcr.io/kubeflow/kfp-launcher
 ghcr.io/kubeflow/kfp-persistence-agent
 ghcr.io/kubeflow/kfp-scheduled-workflow-controller
-# ghcr.io/kubeflow/spark-operator/* # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/kubeflow/spark-operator/blob/HEAD/LICENSE
 ghcr.io/kubeflow/trainer/trainer-controller-manager
 ghcr.io/kyverno/**
 ghcr.io/labring/calico
-# ghcr.io/labring/fastgpt # 有条件：内置 MaxMind GeoLite2，EULA 限制向第三方披露 | https://github.com/labring/FastGPT/blob/HEAD/projects/app/Dockerfile ; https://github.com/labring/FastGPT/blob/HEAD/LICENSE ; https://www.maxmind.com/en/geolite2/eula
 ghcr.io/labring/fastgpt-sandbox
-# ghcr.io/labring/lvscare # 有条件：Sealos 许可仅允许非商业免费分发 | https://github.com/labring/sealos/blob/HEAD/LICENSE.md ; https://github.com/labring/sealos/blob/HEAD/lifecycle/docker/lvscare/Dockerfile.release
 ghcr.io/libredb/libredb-studio
 ghcr.io/librespeed/speedtest
 ghcr.io/limlll/codex-webui
 ghcr.io/linuxsuren/api-testing
 ghcr.io/linuxsuren/atest-ext-store-orm
-# ghcr.io/llm-d/** # 无法判断：部分运行时镜像的厂商 SDK 条款未核（已改为下方白名单中的具体仓库） | https://github.com/orgs/llm-d/packages?page=2
 ghcr.io/llm-d/llm-d-inference-sim
 ghcr.io/llm-d/llm-d-model-service
 ghcr.io/llm-d/llm-d-router-disagg-sidecar
@@ -292,36 +234,22 @@ ghcr.io/llm-d/llm-d-uds-tokenizer
 ghcr.io/loft-sh/kubernetes
 ghcr.io/logseq/logseq-webapp
 ghcr.io/luckjiawei/podux
-# ghcr.io/lunatechlab/moontv # 无法判断：匿名拉取被拒，找不到源仓库和许可
 ghcr.io/luskits/**
-# ghcr.io/macbre/nginx-http3 # 无法判断：打包仓库没有许可证 | https://github.com/macbre/docker-nginx-http3 ; https://github.com/macbre/docker-nginx-http3/blob/HEAD/Dockerfile
 ghcr.io/mastodon/mastodon
 ghcr.io/matrixhub-ai/**
 ghcr.io/maybe-finance/**
-# ghcr.io/megacloudcontainer/** # 无法判断：部分镜像无源码或许可（已改为下方白名单中的具体仓库） | https://github.com/orgs/megacloudcontainer/packages
 ghcr.io/megacloudcontainer/cluster-resource-override-admission
 ghcr.io/megacloudcontainer/cluster-resource-override-admission-operator
 ghcr.io/megacloudcontainer/kube-hunter
 ghcr.io/megacloudcontainer/kubeaudit
-# ghcr.io/mellanox/** # 无法判断：部分镜像基于 NVIDIA DOCA，条款不明 | https://www.nvidia.com/en-us/drivers/nvidia-license/networking.md
-# ghcr.io/mellanox/ib-kubernetes # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://catalog.ngc.nvidia.com/orgs/nvidia/distroless/containers/go/-
-# ghcr.io/mellanox/ipoib-cni # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://catalog.ngc.nvidia.com/orgs/nvidia/distroless/containers/go/-
-# ghcr.io/mellanox/k8s-rdma-shared-dev-plugin # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://catalog.ngc.nvidia.com/orgs/nvidia/distroless/containers/go/-
-# ghcr.io/mellanox/maintenance-operator # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://catalog.ngc.nvidia.com/orgs/nvidia/distroless/containers/go/-
-# ghcr.io/mellanox/nvidia-k8s-ipam # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://catalog.ngc.nvidia.com/orgs/nvidia/distroless/containers/go/-
 ghcr.io/mendableai/firecrawl
 ghcr.io/metatool-ai/metamcp
 ghcr.io/metatube-community/metatube-server
-# ghcr.io/microsoft/** # 无法判断：包数量过多未核全，部分含 CUDA/Windows 工具链（已改为下方白名单中的具体仓库） | https://github.com/orgs/microsoft/packages
 ghcr.io/microsoft/garnet
 ghcr.io/microsoft/garnet-alpine
-# ghcr.io/microsoft/retina/* # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/microsoft/retina/blob/HEAD/LICENSE
 ghcr.io/mlflow/*
 ghcr.io/modelcontextprotocol/inspector
 ghcr.io/mosn/**
-# ghcr.io/mostlygeek/llama-swap # 有条件：CUDA tag 受 NVIDIA 容器许可限制 | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf ; https://github.com/mostlygeek/llama-swap/blob/HEAD/LICENSE.md
-# ghcr.io/neptunehub/audiomuse-ai # 有条件：-nvidia tag 受 NVIDIA 容器许可限制 | https://github.com/neptunehub/AudioMuse-AI/blob/HEAD/.github/workflows/build-nvidia.yml ; https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf
-# ghcr.io/nextcloud-releases/* # 无法判断：部分镜像无源码，内容未核（已改为下方白名单中的具体仓库） | https://github.com/orgs/nextcloud-releases/packages
 ghcr.io/nextcloud-releases/aio-apache
 ghcr.io/nextcloud-releases/aio-nextcloud
 ghcr.io/nextcloud-releases/aio-notify-push
@@ -329,29 +257,15 @@ ghcr.io/nextcloud-releases/aio-postgresql
 ghcr.io/nextcloud-releases/aio-redis
 ghcr.io/nextcloud-releases/all-in-one
 ghcr.io/nicholas-fedor/watchtower
-# ghcr.io/nousresearch/* # 无法判断：看不到包列表 | https://github.com/orgs/NousResearch/packages
-# ghcr.io/nvidia-ai-iot/vllm # 有条件：NVIDIA 容器许可禁止单独分发 | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf ; https://ghcr.io/v2/nvidia-ai-iot/vllm/manifests/latest-jetson-thor
-# ghcr.io/nvidia/** # 无法判断：含 NVIDIA 专有许可的驱动和 CUDA 镜像，未能全部核实 | https://www.nvidia.com/en-us/drivers/nvidia-license/
-# ghcr.io/nvidia/gpu-operator # 含 NVIDIA CUDA 组件，不允许单独分发 | https://ghcr.io/v2/nvidia/gpu-operator (config history)
-# ghcr.io/nvidia/k8s-device-plugin # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://ghcr.io/v2/nvidia/k8s-device-plugin (config labels)
-# ghcr.io/nvidia/k8s-nim-operator # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://ghcr.io/v2/nvidia/k8s-device-plugin (config labels)
-# ghcr.io/nvidia/kai-scheduler/* # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://github.com/orgs/NVIDIA/packages?q=kai-scheduler%2F
-# ghcr.io/open-telemetry/opentelemetry-collector-releases/* # 部分 tag 含 Windows 基础层，微软不允许第三方单独再分发 | https://ghcr.io/v2/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-contrib/manifests/latest-windows-2022-amd64
 ghcr.io/open-telemetry/opentelemetry-operator/*
 ghcr.io/open-webui/mcpo
 ghcr.io/open-webui/oikb
-# ghcr.io/open-webui/open-terminal # 含 NVIDIA CUDA 组件，不允许单独分发 | https://github.com/open-webui/open-terminal/blob/main/Dockerfile
-# ghcr.io/open-webui/open-webui # 含 NVIDIA CUDA 组件，不允许单独分发 | https://github.com/open-webui/open-webui/blob/main/LICENSE
-# ghcr.io/open-webui/pipelines # 含 NVIDIA CUDA 组件，不允许单独分发 | https://github.com/open-webui/pipelines/blob/main/Dockerfile
 ghcr.io/openai/**
 ghcr.io/opencidn/**
-# ghcr.io/openclaw/openclaw # 有条件：-browser tag 含 Google Chrome | https://github.com/openclaw/openclaw/blob/HEAD/LICENSE ; https://ghcr.io/v2/openclaw/openclaw/manifests/2026.12.20-browser
 ghcr.io/openfaas/classic-watchdog
 ghcr.io/openfaas/faas-cli
 ghcr.io/openfaas/of-watchdog
 ghcr.io/openhands/openhands
-# ghcr.io/openinsight-proj/** # 无法判断：部分包无许可证或源码（已改为下方白名单中的具体仓库） | https://github.com/orgs/openinsight-proj/packages
-# ghcr.io/openinsight-proj/demo # 构建来源或许可未能确认 | https://github.com/openinsight-proj/demo
 ghcr.io/openinsight-proj/elastic-alert
 ghcr.io/openinsight-proj/jaeger
 ghcr.io/openinsight-proj/openinsight
@@ -359,35 +273,22 @@ ghcr.io/openlistteam/openlist-git
 ghcr.io/ot-container-kit/**
 ghcr.io/parkervcp/yolks
 ghcr.io/php/pie
-# ghcr.io/plankanban/planka # 有条件：PLANKA 社区许可带附加限制 | https://github.com/plankanban/planka/blob/master/LICENSE.md
-# ghcr.io/presenton/presenton # 无法判断：内置组件没有许可证 | https://github.com/presenton/presenton/blob/HEAD/Dockerfile ; https://github.com/presenton/presenton-export
-# ghcr.io/project-hami/** # 无法判断：vllm-metax 无关联源码（已改为下方白名单中的具体仓库） | https://github.com/orgs/project-hami/packages
-# ghcr.io/project-hami/amd-device-plugin # 含 AMD ROCm 厂商组件 | https://github.com/Project-HAMi/amd-device-plugin/blob/main/Dockerfile
-# ghcr.io/project-hami/amd-dra-driver # 含 AMD ROCm 厂商组件 | https://github.com/Project-HAMi/amd-dra-driver/blob/main/third_party/amd_smi/README.md
 ghcr.io/project-hami/hami-dra
 ghcr.io/project-hami/hami-dra-monitor
 ghcr.io/project-hami/hami-dra-webhook
 ghcr.io/project-hami/hami-webui
 ghcr.io/project-hami/hami-webui-be-oss
 ghcr.io/project-hami/hami-webui-fe-oss
-# ghcr.io/project-hami/k8s-dra-driver # 含 NVIDIA CUDA 组件，不允许单独分发 | https://github.com/Project-HAMi/k8s-dra-driver/blob/main/deploy/container/Dockerfile
-# ghcr.io/project-zot/** # 无法判断：test-images/ci-images 转存第三方软件，未核（已改为下方白名单中的具体仓库） | https://github.com/orgs/project-zot/packages?page=2
 ghcr.io/project-zot/zot
 ghcr.io/project-zot/zot-linux-amd64
 ghcr.io/project-zot/zot-linux-arm64
 ghcr.io/project-zot/zot-minimal
 ghcr.io/projectcontour/**
-# ghcr.io/projecthami/** # 无法判断：没有找到任何包 | https://github.com/orgs/projecthami/packages
 ghcr.io/prometheus-community/charts/*
-# ghcr.io/ptbsare/home-assistant-addons/aarch64-addon-sherpa-onnx-tts-stt # 无法判断：仓库无许可证，内置模型的数据集仅限非商业 | https://huggingface.co/csukuangfj/matcha-icefall-zh-baker/blob/main/README.md ; https://github.com/ptbsare/home-assistant-addons
-# ghcr.io/pterodactyl/* # 无法判断：部分镜像无源码（已改为下方白名单中的具体仓库） | https://github.com/orgs/pterodactyl/packages
-# ghcr.io/pterodactyl/games # 含专有或非开源许可组件 | https://ghcr.io/v2/pterodactyl/games/tags/list
 ghcr.io/pterodactyl/installers
 ghcr.io/pterodactyl/panel
 ghcr.io/pterodactyl/wings
-# ghcr.io/pterodactyl/yolks # 含专有或非开源许可组件 | https://ghcr.io/v2/pterodactyl/yolks/tags/list
 ghcr.io/rails/**
-# ghcr.io/rancher/** # 无法判断：部分包许可未确认（已改为下方白名单中的具体仓库） | https://github.com/orgs/rancher/packages
 ghcr.io/rancher/aks-operator
 ghcr.io/rancher/eks-operator
 ghcr.io/rancher/fleet
@@ -396,14 +297,11 @@ ghcr.io/rancher/gke-operator
 ghcr.io/rancher/local-path-provisioner
 ghcr.io/rjmalagon/ollama-linux-amd-apu
 ghcr.io/rtsp/**
-# ghcr.io/run-ai/** # 无法判断：devcontainer 含 CUDA 头文件（已改为下方白名单中的具体仓库） | https://github.com/orgs/run-ai/packages
 ghcr.io/run-ai/chat-ui
 ghcr.io/run-ai/fake-gpu-operator/*
 ghcr.io/run-ai/karta/*
-# ghcr.io/selvakn/gsm-sip-bridge # 有条件：免责声明禁止商业部署 | https://github.com/selvakn/gsm-sip-bridge/blob/HEAD/DISCLAIMER.md
 ghcr.io/seriousm4x/upsnap
 ghcr.io/shipwright-io/**
-# ghcr.io/siderolabs/* # 无法判断：含 NVIDIA 专有扩展，再分发权未确认（已改为下方白名单中的具体仓库） | https://github.com/orgs/siderolabs/packages?q=nvidia
 ghcr.io/siderolabs/imager
 ghcr.io/siderolabs/installer
 ghcr.io/siderolabs/kubelet
@@ -418,46 +316,35 @@ ghcr.io/siemens/sw360-frontend
 ghcr.io/siemens/wfx
 ghcr.io/sillytavern/sillytavern
 ghcr.io/songquanpeng/one-api
-# ghcr.io/speaches-ai/speaches # 有条件：CUDA tag 受 NVIDIA 容器许可限制 | https://github.com/speaches-ai/speaches/blob/HEAD/Dockerfile ; https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf
 ghcr.io/spidernet-io/egressgateway-agent
 ghcr.io/spidernet-io/egressgateway-controller
 ghcr.io/spidernet-io/spiderpool/*
 ghcr.io/spiffe/**
 ghcr.io/spring-ai-alibaba/lynxe
-# ghcr.io/sugarforever/peanut-shell # 有条件：含 NVIDIA 专有 CUDA 库 | https://github.com/sugarforever/peanut-shell/blob/HEAD/LICENSE ; https://ghcr.io/v2/sugarforever/peanut-shell/manifests/latest
 ghcr.io/sumologic/**
 ghcr.io/suwayomi/suwayomi-server
 ghcr.io/suwayomi/tachidesk
 ghcr.io/systemed/tilemaker
-# ghcr.io/szemeng76/lunatv # 仅限非商业目的（CC BY-NC-SA 4.0） | https://github.com/MoonTechLab/LunaTV/blob/main/LICENSE
 ghcr.io/tangly1024/notionnext
-# ghcr.io/tektoncd/** # 无法判断：部分工具镜像未核（已改为下方白名单中的具体仓库） | https://github.com/orgs/tektoncd/packages?page=4
 ghcr.io/tektoncd/chains/*
-# ghcr.io/tektoncd/pipeline/* # 部分 tag 含 Windows 基础层，微软不允许第三方单独再分发 | https://github.com/orgs/tektoncd/packages?q=pipeline%2F
 ghcr.io/tektoncd/results/*
 ghcr.io/tektoncd/triggers/*
 ghcr.io/telepresenceio/*
 ghcr.io/thomiceli/opengist
 ghcr.io/timeplus-io/proton
 ghcr.io/tiryoh/ros2-desktop-vnc
-# ghcr.io/toeverything/affine-graphql # 无法判断：匿名拉取被拒；后端 EE 许可禁止分发，镜像内容归属不明 | https://github.com/toeverything/AFFiNE/blob/canary/packages/backend/server/LICENSE
-# ghcr.io/umami-software/umami # 有条件：内置 GeoLite2 数据库，须署名并限期删除旧版本 | https://www.maxmind.com/en/geolite2/eula
 ghcr.io/unifabric-io/**
 ghcr.io/universaloj/**
 ghcr.io/vectordotdev/helm-charts/*
 ghcr.io/victoriametrics/helm-charts/*
-# ghcr.io/vllm-project/** # 无法判断：CANN/CUDA/ROCm 镜像的厂商条款未核（已改为下方白名单中的具体仓库） | https://github.com/orgs/vllm-project/packages
 ghcr.io/vllm-project/guidellm
-# ghcr.io/vllm-project/production-stack/* # 含 NVIDIA CUDA 组件，不允许单独分发 | https://ghcr.io/v2/vllm-project/production-stack/router (layer contents)
 ghcr.io/vllm-project/semantic-router/dashboard
-# ghcr.io/vllm-project/semantic-router/extproc # 构建来源或许可未能确认 | https://ghcr.io/v2/vllm-project/semantic-router/extproc/manifests/v0.4.0
 ghcr.io/voidzero-dev/vite-plus
 ghcr.io/volcengine/openviking
 ghcr.io/we-promise/sure
 ghcr.io/webassembly/*
 ghcr.io/wei-shaw/sub2api
 ghcr.io/wg-easy/wg-easy
-# ghcr.io/wzshiming/** # 无法判断：部分包无关联源码，未全部列出（已改为下方白名单中的具体仓库） | https://github.com/users/wzshiming/packages?tab=packages
 ghcr.io/wzshiming/anyproxy/*
 ghcr.io/wzshiming/bridge/*
 ghcr.io/wzshiming/easiest/*
@@ -474,14 +361,11 @@ ghcr.io/ylianst/meshcentral
 ghcr.io/zalando/**
 ghcr.io/zammad/zammad
 ghcr.io/zitadel/**
-# k8s.gcr.io/** # 无法判断：顶层名称数百个，逐镜像许可未确认（已改为下方白名单中的具体仓库） | https://registry.k8s.io/v2/tags/list
 k8s.gcr.io/coredns/*
-# k8s.gcr.io/etcd # 部分 tag 含 Windows 基础层，微软不允许第三方单独再分发 | https://registry.k8s.io/v2/etcd/manifests/3.5.21-0
 k8s.gcr.io/kube-apiserver
 k8s.gcr.io/kube-controller-manager
 k8s.gcr.io/kube-proxy
 k8s.gcr.io/kube-scheduler
-# k8s.gcr.io/pause # 部分 tag 含 Windows 基础层，微软不允许第三方单独再分发 | https://registry.k8s.io/v2/pause/manifests/3.10
 ollama.ai/library/all-minilm
 ollama.ai/library/gpt-oss
 ollama.ai/library/nomic-embed-text
@@ -489,27 +373,10 @@ ollama.ai/library/olmo2
 ollama.ai/library/phi4
 ollama.ai/library/qwen3
 ollama.ai/library/smollm2
-# public.ecr.aws/amazonlinux/** # 无法判断：未找到再分发声明 | https://api.us-east-1.gallery.ecr.aws/getRepositoryCatalogData
-# public.ecr.aws/appmesh/** # 无法判断：AWS 构建的 Envoy 镜像条款不明（已改为下方白名单中的具体仓库） | https://api.us-east-1.gallery.ecr.aws/describeRepositoryCatalogData
 public.ecr.aws/appmesh/appmesh-controller
-# public.ecr.aws/bitnami/* # 无法判断：目录下没有任何仓库 | https://api.us-east-1.gallery.ecr.aws/describeRepositoryCatalogData
 public.ecr.aws/cloudwatch-agent/**
-# public.ecr.aws/datadog/agent # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/DataDog/datadog-agent/blob/main/LICENSE
-# public.ecr.aws/datadog/cluster-agent # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/DataDog/datadog-agent/blob/main/LICENSE
-# public.ecr.aws/datadog/dogstatsd # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/DataDog/datadog-agent/blob/main/LICENSE
-# public.ecr.aws/datadog/operator # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/DataDog/datadog-operator/blob/main/LICENSE
-# public.ecr.aws/dynatrace/dynatrace-bindplane-otel-collector # 仓库没有任何 tag，无法核实 | https://public.ecr.aws/v2/dynatrace/dynatrace-bindplane-otel-collector/tags/list
-# public.ecr.aws/dynatrace/dynatrace-operator # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/Dynatrace/dynatrace-operator/blob/main/LICENSE
-# public.ecr.aws/dynatrace/dynatrace-otel-collector # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/Dynatrace/dynatrace-otel-collector/blob/main/LICENSE
 public.ecr.aws/eks-distro/**
 public.ecr.aws/karpenter/**
-# public.ecr.aws/lambda/dotnet # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
-# public.ecr.aws/lambda/go # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
-# public.ecr.aws/lambda/java # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
-# public.ecr.aws/lambda/nodejs # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
-# public.ecr.aws/lambda/provided # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
-# public.ecr.aws/lambda/python # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
-# public.ecr.aws/lambda/ruby # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
 public.ecr.aws/mackerel/**
 public.ecr.aws/mountpoint-s3-csi-driver/**
 public.ecr.aws/nginx/**
@@ -524,16 +391,11 @@ public.ecr.aws/ubuntu/redis
 public.ecr.aws/ubuntu/squid
 public.ecr.aws/ubuntu/ubuntu
 quay.io/aipipeline/*
-# quay.io/argoproj/* # 无法判断：部分 tag 含 Windows 基础层（已改为下方白名单中的具体仓库） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/faq
-# quay.io/argoproj/argo-eventbus # 构建来源或许可未能确认 | https://quay.io/repository/argoproj/argo-eventbus
 quay.io/argoproj/argo-events
 quay.io/argoproj/argo-rollouts
 quay.io/argoproj/argo-workflows-crdinstaller
-# quay.io/argoproj/argo-workflows-devcontainer # 构建来源或许可未能确认 | https://github.com/argoproj/argo-workflows/blob/main/.github/workflows/devcontainer.yaml
 quay.io/argoproj/argocd
 quay.io/argoproj/argocd-applicationset
-# quay.io/argoproj/argocd-extn-installer # 构建来源或许可未能确认 | https://github.com/argoproj-labs/argocd-extension-installer/blob/main/.github/workflows/publish-image.yml
-# quay.io/argoproj/argocd-metrics-server # 构建来源或许可未能确认 | https://github.com/argoproj-labs/argocd-extension-metrics/blob/main/.goreleaser.yaml
 quay.io/argoproj/argocli
 quay.io/argoproj/eventbus-controller
 quay.io/argoproj/events-webhook
@@ -545,14 +407,10 @@ quay.io/argoproj/sensor-controller
 quay.io/argoproj/workflow-controller
 quay.io/argoprojlabs/*
 quay.io/ascend/*
-# quay.io/brancz/* # 无法判断：个人测试仓库，许可未确认（已改为下方白名单中的具体仓库） | https://quay.io/api/v1/repository?namespace=brancz&public=true
 quay.io/brancz/kube-rbac-proxy
 quay.io/buildah/*
-# quay.io/calico/* # 无法判断：部分镜像含 Windows 基础层（已改为下方白名单中的具体仓库） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/faq
 quay.io/calico/apiserver
 quay.io/calico/bird
-# quay.io/calico/bpftool # 构建来源或许可未能确认 | https://github.com/projectcalico/bpftool
-# quay.io/calico/build # 构建来源或许可未能确认 | https://quay.io/repository/calico/build
 quay.io/calico/calico
 quay.io/calico/cni
 quay.io/calico/confd
@@ -560,33 +418,18 @@ quay.io/calico/csi
 quay.io/calico/ctl
 quay.io/calico/dikastes
 quay.io/calico/dind
-# quay.io/calico/envoy # 构建来源或许可未能确认 | https://quay.io/repository/calico/envoy
-# quay.io/calico/envoy-debug # 构建来源或许可未能确认 | https://quay.io/repository/calico/envoy-debug
 quay.io/calico/envoy-gateway
 quay.io/calico/envoy-proxy
 quay.io/calico/envoy-ratelimit
 quay.io/calico/felix
 quay.io/calico/flannel-migration-controller
-# quay.io/calico/go-build # 构建来源或许可未能确认 | https://github.com/projectcalico/go-build
 quay.io/calico/gobgpd
 quay.io/calico/goldmane
 quay.io/calico/guardian
-# quay.io/calico/htmlproofer # 构建来源或许可未能确认 | https://quay.io/repository/calico/htmlproofer
-# quay.io/calico/hyperkube # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/calico/hyperkube
-# quay.io/calico/istio-ca # 构建来源或许可未能确认 | https://quay.io/repository/calico/istio-ca
 quay.io/calico/istio-install-cni
 quay.io/calico/istio-pilot
-# quay.io/calico/istio-proxy # 构建来源或许可未能确认 | https://quay.io/repository/calico/istio-proxy
-# quay.io/calico/istio-proxy_debug # 构建来源或许可未能确认 | https://quay.io/repository/calico/istio-proxy_debug
-# quay.io/calico/istio-proxy_init # 构建来源或许可未能确认 | https://quay.io/repository/calico/istio-proxy_init
 quay.io/calico/istio-proxyv2
-# quay.io/calico/istio-sidecar_initializer # 构建来源或许可未能确认 | https://quay.io/repository/calico/istio-sidecar_initializer
 quay.io/calico/istio-ztunnel
-# quay.io/calico/k8s-e2e-alpine # 构建来源或许可未能确认 | https://github.com/projectcalico/calico/tree/master/e2e
-# quay.io/calico/k8s-e2e-dataplane-server # 构建来源或许可未能确认 | https://github.com/projectcalico/calico/tree/master/e2e
-# quay.io/calico/k8s-e2e-idp # 构建来源或许可未能确认 | https://github.com/projectcalico/calico/tree/master/e2e
-# quay.io/calico/k8s-e2e-netutils # 构建来源或许可未能确认 | https://github.com/projectcalico/calico/tree/master/e2e
-# quay.io/calico/k8s-e2e-packetcapture-client # 构建来源或许可未能确认 | https://github.com/projectcalico/calico/tree/master/e2e
 quay.io/calico/k8s-policy-agent
 quay.io/calico/key-cert-provisioner
 quay.io/calico/kube-controllers
@@ -615,7 +458,6 @@ quay.io/ceph/ceph
 quay.io/ceph/cosi
 quay.io/cephcsi/cephcsi
 quay.io/cilium/*
-# quay.io/coreos/* # 无法判断：含商业产品 Tectonic 镜像，未找到许可（已改为下方白名单中的具体仓库） | https://quay.io/api/v1/repository?namespace=coreos&public=true
 quay.io/coreos/butane
 quay.io/coreos/coreos-installer
 quay.io/coreos/etcd
@@ -623,7 +465,6 @@ quay.io/coreos/fcct
 quay.io/coreos/flannel
 quay.io/coreos/ignition-validate
 quay.io/csiaddons/k8s-sidecar
-# quay.io/external_storage/* # 无法判断：部分 tag 含 Windows 基础层（已改为下方白名单中的具体仓库） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/faq
 quay.io/external_storage/cephfs-provisioner
 quay.io/external_storage/digitalocean-flexplugin
 quay.io/external_storage/digitalocean-provisioner
@@ -644,16 +485,12 @@ quay.io/external_storage/nfs-client-provisioner
 quay.io/external_storage/nfs-client-provisioner-arm
 quay.io/external_storage/openebs-provisioner
 quay.io/external_storage/rbd-provisioner
-# quay.io/external_storage/snapshot # 仓库没有任何 tag，无法核实 | https://quay.io/repository/external_storage/snapshot
 quay.io/frrouting/frr
-# quay.io/go-skynet/local-ai # 有条件：GPU tag 含 CUDA 工具链或 oneAPI | https://docs.nvidia.com/cuda/eula/index.html
 quay.io/go-skynet/local-ai-addons
-# quay.io/go-skynet/local-ai-backends # 有条件：GPU tag 含厂商专有库 | https://docs.nvidia.com/cuda/eula/index.html
 quay.io/goswagger/*
 quay.io/grafana-operator/*
 quay.io/ibm-spectrum-scale/*
 quay.io/jaegertracing/*
-# quay.io/jetstack/* # 无法判断：部分镜像含 Windows 基础层（已改为下方白名单中的具体仓库） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/faq
 quay.io/jetstack/base-static
 quay.io/jetstack/base-static-csi
 quay.io/jetstack/cert-manager-acmesolver
@@ -675,7 +512,6 @@ quay.io/jetstack/cert-manager-controller-arm
 quay.io/jetstack/cert-manager-controller-arm64
 quay.io/jetstack/cert-manager-controller-ppc64le
 quay.io/jetstack/cert-manager-controller-s390x
-# quay.io/jetstack/cert-manager-csi-amd64 # 仓库没有任何 tag，无法核实 | https://quay.io/repository/jetstack/cert-manager-csi-amd64
 quay.io/jetstack/cert-manager-csi-driver
 quay.io/jetstack/cert-manager-csi-driver-spiffe
 quay.io/jetstack/cert-manager-csi-driver-spiffe-approver
@@ -690,7 +526,6 @@ quay.io/jetstack/cert-manager-ingress-shim
 quay.io/jetstack/cert-manager-istio-agent
 quay.io/jetstack/cert-manager-istio-csr
 quay.io/jetstack/cert-manager-package-debian
-# quay.io/jetstack/cert-manager-policy-approver # 仓库没有任何 tag，无法核实 | https://quay.io/repository/jetstack/cert-manager-policy-approver
 quay.io/jetstack/cert-manager-startupapicheck
 quay.io/jetstack/cert-manager-startupapicheck-amd64
 quay.io/jetstack/cert-manager-startupapicheck-arm
@@ -706,54 +541,37 @@ quay.io/jetstack/cert-manager-webhook-ppc64le
 quay.io/jetstack/cert-manager-webhook-s390x
 quay.io/jetstack/charts/*
 quay.io/jetstack/cmctl
-# quay.io/jetstack/cyberark-disco-agent # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/jetstack/jetstack-secure/blob/HEAD/LICENSE
-# quay.io/jetstack/disco-agent # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/jetstack/jetstack-secure/blob/HEAD/LICENSE
-# quay.io/jetstack/discovery-agent # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/jetstack/jetstack-secure/blob/HEAD/LICENSE
 quay.io/jetstack/kube-oidc-proxy
 quay.io/jetstack/metrics-server-amd64
-# quay.io/jetstack/mongodb-install # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/jetstack/mongodb-install
 quay.io/jetstack/navigator-apiserver
 quay.io/jetstack/navigator-controller
 quay.io/jetstack/navigator-pilot-cassandra
 quay.io/jetstack/navigator-pilot-elasticsearch
-# quay.io/jetstack/nginx-autoreload # 构建来源或许可未能确认 | https://quay.io/repository/jetstack/nginx-autoreload
-# quay.io/jetstack/oauth2-proxy # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/jetstack/oauth2-proxy
-# quay.io/jetstack/php-fpm-autoreload # 构建来源或许可未能确认 | https://quay.io/repository/jetstack/php-fpm-autoreload
 quay.io/jetstack/policy-approver
-# quay.io/jetstack/preflight # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/jetstack/jetstack-secure/blob/HEAD/LICENSE
 quay.io/jetstack/trust-manager
 quay.io/jetstack/trust-pkg-debian-bookworm
 quay.io/jetstack/trust-pkg-debian-trixie
 quay.io/jetstack/ubuntu-nsenter
 quay.io/jetstack/vault-helper
 quay.io/jetstack/vault-issuer
-# quay.io/jetstack/vault-sidekick # 构建来源或许可未能确认 | https://quay.io/repository/jetstack/vault-sidekick
 quay.io/jetstack/vault-unsealer
-# quay.io/jetstack/venafi-agent # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/jetstack/jetstack-secure/blob/HEAD/LICENSE
 quay.io/jetstack/version-checker
-# quay.io/jupyter/* # 无法判断：cuda tag 含 NVIDIA 专有库（已改为下方白名单中的具体仓库） | https://raw.githubusercontent.com/jupyter/docker-stacks/main/images/pytorch-notebook/cuda12/Dockerfile
 quay.io/jupyter/all-spark-notebook
 quay.io/jupyter/base-notebook
 quay.io/jupyter/datascience-notebook
 quay.io/jupyter/docker-stacks-foundation
 quay.io/jupyter/julia-notebook
 quay.io/jupyter/minimal-notebook
-# quay.io/jupyter/nbviewer # 仓库没有任何 tag，无法核实 | https://quay.io/repository/jupyter/nbviewer
 quay.io/jupyter/pyspark-notebook
 quay.io/jupyter/r-notebook
 quay.io/jupyter/scipy-notebook
 quay.io/jupyter/tmpnb
 quay.io/jupyterhub/*
-# quay.io/k0sproject/* # 无法判断：部分镜像含 Windows 基础层（已改为下方白名单中的具体仓库） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/faq
-# quay.io/k0sproject/actions-runner # 构建来源或许可未能确认 | https://quay.io/repository/k0sproject/actions-runner
-# quay.io/k0sproject/autopilot # 构建来源或许可未能确认 | https://quay.io/repository/k0sproject/autopilot
 quay.io/k0sproject/bootloose-alpine3.18
 quay.io/k0sproject/bootloose-alpine3.19
 quay.io/k0sproject/bootloose-alpine3.22
 quay.io/k0sproject/bootloose-alpine3.23
-# quay.io/k0sproject/bootloose-amazonlinux2 # 构建来源或许可未能确认 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
 quay.io/k0sproject/bootloose-amazonlinux2023
-# quay.io/k0sproject/bootloose-clearlinux # 构建来源或许可未能确认 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
 quay.io/k0sproject/bootloose-debian10
 quay.io/k0sproject/bootloose-debian12
 quay.io/k0sproject/bootloose-debian13
@@ -772,73 +590,33 @@ quay.io/k0sproject/cni-node
 quay.io/k0sproject/coredns
 quay.io/k0sproject/envoy-distroless
 quay.io/k0sproject/etcd
-# quay.io/k0sproject/github-repo-link-test # 仓库没有任何 tag，无法核实 | https://quay.io/repository/k0sproject/github-repo-link-test
 quay.io/k0sproject/k0s
 quay.io/k0sproject/k0s-distroless
 quay.io/k0sproject/k0s-gvisor-plugin
-# quay.io/k0sproject/k0s-operator # 构建来源或许可未能确认 | https://quay.io/repository/k0sproject/k0s-operator
 quay.io/k0sproject/k0s-wasm-plugin
 quay.io/k0sproject/k0smotron
-# quay.io/k0sproject/k0smotron-chart # 仓库没有任何 tag，无法核实 | https://quay.io/repository/k0sproject/k0smotron-chart
 quay.io/k0sproject/kube-proxy
 quay.io/k0sproject/kube-router
 quay.io/k0sproject/metrics-server
 quay.io/k0sproject/prometheus
 quay.io/k0sproject/pushgateway-ttl
-# quay.io/k0sproject/traefik # 部分 tag 含 Windows 基础层，微软不允许第三方单独再分发 | https://github.com/k0sproject/image-builder/blob/HEAD/images/traefik
-# quay.io/k0sproject/update-server # 构建来源或许可未能确认 | https://quay.io/repository/k0sproject/update-server
 quay.io/k8scsi/*
-# quay.io/kata-containers/* # 无法判断：kata-deploy 含 NVIDIA 组件，条款未确认（已改为下方白名单中的具体仓库） | https://raw.githubusercontent.com/kata-containers/kata-containers/main/tools/osbuilder/rootfs-builder/nvidia/nvidia_chroot.sh
-# quay.io/kata-containers/alpine # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kata-containers/alpine
-# quay.io/kata-containers/alpine-bash-curl # 构建来源或许可未能确认 | https://quay.io/repository/kata-containers/alpine-bash-curl
-# quay.io/kata-containers/builders # 构建来源或许可未能确认 | https://quay.io/repository/kata-containers/builders
-# quay.io/kata-containers/busybox # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kata-containers/busybox
-# quay.io/kata-containers/cc-builders # 构建来源或许可未能确认 | https://quay.io/repository/kata-containers/cc-builders
-# quay.io/kata-containers/confidential-containers # 构建来源或许可未能确认 | https://quay.io/repository/kata-containers/confidential-containers
-# quay.io/kata-containers/encrypted-image-tests # 构建来源或许可未能确认 | https://quay.io/repository/kata-containers/encrypted-image-tests
-# quay.io/kata-containers/erofs-utils # 构建来源或许可未能确认 | https://quay.io/repository/kata-containers/erofs-utils
-# quay.io/kata-containers/fsnotify # 构建来源或许可未能确认 | https://quay.io/repository/kata-containers/fsnotify
-# quay.io/kata-containers/golang # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kata-containers/golang
-# quay.io/kata-containers/helm # 构建来源或许可未能确认 | https://quay.io/repository/kata-containers/helm
 quay.io/kata-containers/kata-debug
 quay.io/kata-containers/kata-monitor
 quay.io/kata-containers/kata-monitor-ci
-# quay.io/kata-containers/kata-monitor-job-dispatcher # 仓库没有任何 tag，无法核实 | https://quay.io/repository/kata-containers/kata-monitor-job-dispatcher
-# quay.io/kata-containers/kata-monitor-job-dispatcher-ci # 仓库没有任何 tag，无法核实 | https://quay.io/repository/kata-containers/kata-monitor-job-dispatcher-ci
 quay.io/kata-containers/kata-webhook-example
 quay.io/kata-containers/kubectl
-# quay.io/kata-containers/nginx # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kata-containers/nginx
 quay.io/kata-containers/numa
-# quay.io/kata-containers/sysbench-kata # 构建来源或许可未能确认 | https://quay.io/repository/kata-containers/sysbench-kata
-# quay.io/kata-containers/ubuntu # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kata-containers/ubuntu
-# quay.io/kata-containers/ubuntu-systemd # 构建来源或许可未能确认 | https://quay.io/repository/kata-containers/ubuntu-systemd
 quay.io/keycloak/keycloak
 quay.io/kiali/*
 quay.io/kiwigrid/*
 quay.io/kuberay/*
 quay.io/kubernetes-ingress-controller/*
 quay.io/kubernetes-sigs/*
-# quay.io/kubespray/cephfs-provisioner # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/cephfs-provisioner
-# quay.io/kubespray/e2e-conformance # 仓库没有任何 tag，无法核实 | https://quay.io/repository/kubespray/e2e-conformance
-# quay.io/kubespray/flannel # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/flannel
-# quay.io/kubespray/flannel-cni-plugin # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/flannel-cni-plugin
-# quay.io/kubespray/gitlab-kubevirt # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/gitlab-kubevirt
-# quay.io/kubespray/haproxy # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/haproxy
-# quay.io/kubespray/hello-world # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/hello-world
-# quay.io/kubespray/k8s-netchecker-agent # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/k8s-netchecker-agent
-# quay.io/kubespray/k8s-netchecker-server # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/k8s-netchecker-server
-# quay.io/kubespray/kpm # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm
-# quay.io/kubespray/kpm-api # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm-api
-# quay.io/kubespray/kpm-backend # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm-backend
-# quay.io/kubespray/kpm-ui # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm-ui
-# quay.io/kubespray/kubectl # 仓库没有任何 tag，无法核实 | https://quay.io/repository/kubespray/kubectl
-# quay.io/kubespray/kubernetes-dashboard # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/kubernetes-dashboard
 quay.io/kubespray/kubespray
-# quay.io/kubespray/nginx # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/nginx
 quay.io/kubespray/vagrant
 quay.io/kubevirt/*
 quay.io/libpod/skopeo_cidev
-# quay.io/martinhelmich/** # 无法判断：k8s-deployer 无许可证（已改为下方白名单中的具体仓库） | https://quay.io/api/v1/repository?namespace=martinhelmich&public=true
 quay.io/martinhelmich/kube-mail
 quay.io/martinhelmich/prometheus-nginxlog-exporter
 quay.io/martinhelmich/spacicon
@@ -863,18 +641,15 @@ quay.io/nuclio/handler-builder-ruby-onbuild
 quay.io/nuclio/nuclio-base
 quay.io/nuclio/nuclio-base-alpine
 quay.io/nuclio/nuclio-builder
-# quay.io/nuclio/prebaked-registry-nuclio # 转存或重打包的第三方镜像，条款不明 | https://github.com/nuclio/prebaked-registry/blob/HEAD/build.sh
 quay.io/nuclio/processor
 quay.io/nuclio/scaler
 quay.io/nuclio/uhttpc
 quay.io/openstack.kolla/*
 quay.io/operator-framework/*
 quay.io/operatorhubio/minio-operator
-# quay.io/opstree/* # 无法判断：含无许可的内部和测试镜像（已改为下方白名单中的具体仓库） | https://quay.io/api/v1/repository?namespace=opstree&public=true
 quay.io/opstree/k8s-vault-webhook
 quay.io/opstree/logging-operator
 quay.io/opstree/mongodb-operator
-# quay.io/opstree/redis # 含专有或非开源许可组件 | https://github.com/redis/redis/blob/7.4/LICENSE.txt
 quay.io/opstree/redis-operator
 quay.io/podman/*
 quay.io/prometheus-operator/*
@@ -882,22 +657,14 @@ quay.io/prometheus/*
 quay.io/prometheuscommunity/*
 quay.io/pypa/*
 quay.io/quarkus/*
-# quay.io/redhat-developer/* # 无法判断：部分镜像基于非 UBI 的红帽基础镜像（已改为下方白名单中的具体仓库） | https://quay.io/v2/redhat-developer/kam/manifests/latest
 quay.io/redhat-developer/code-quarkus
-# quay.io/redhat-developer/crw-multicluster-redirector # 构建来源或许可未能确认 | https://quay.io/repository/redhat-developer/crw-multicluster-redirector
-# quay.io/redhat-developer/devspaces-lightwell # 构建来源或许可未能确认 | https://quay.io/repository/redhat-developer/devspaces-lightwell
 quay.io/redhat-developer/devspaces-multicluster-redirector
-# quay.io/redhat-developer/devspaces-telemetry # 构建来源或许可未能确认 | https://quay.io/repository/redhat-developer/devspaces-telemetry
 quay.io/redhat-developer/gitops-backend
-# quay.io/redhat-developer/gitops-backend-operator # 构建来源或许可未能确认 | https://quay.io/repository/redhat-developer/gitops-backend-operator
 quay.io/redhat-developer/gitops-commit-status
-# quay.io/redhat-developer/gitops-console-plugin # 构建来源或许可未能确认 | https://quay.io/repository/redhat-developer/gitops-console-plugin
-# quay.io/redhat-developer/mapt # 构建来源或许可未能确认 | https://quay.io/repository/redhat-developer/mapt
 quay.io/redhat-developer/openshift-jenkins-operator
 quay.io/sameersbn/squid
 quay.io/skopeo/*
 quay.io/soketi/soketi
-# quay.io/spotahome/* # 无法判断：部分源仓库无许可证（已改为下方白名单中的具体仓库） | https://quay.io/api/v1/repository?namespace=spotahome&public=true
 quay.io/spotahome/redis-operator
 quay.io/spotahome/service-level-operator
 quay.io/strimzi/*
@@ -905,12 +672,9 @@ quay.io/submariner/*
 quay.io/tigera/operator
 registry.gitlab.com/purelb/purelb/purelb
 registry.heroiclabs.com/heroiclabs/nakama
-# registry.jujucharms.com/** # 无法判断：需认证无法枚举，任意发布者可发布 | https://registry.jujucharms.com/v2/_catalog
-# registry.k8s.io/** # 无法判断：部分镜像含 Windows 基础层（已改为下方白名单中的具体仓库） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/faq
 registry.k8s.io/autoscaling/*
 registry.k8s.io/coredns/*
 registry.k8s.io/dns/*
-# registry.k8s.io/etcd # 部分 tag 含 Windows 基础层，微软不允许第三方单独再分发 | https://registry.k8s.io/v2/etcd/tags/list
 registry.k8s.io/ingress-nginx/*
 registry.k8s.io/kube-apiserver
 registry.k8s.io/kube-controller-manager
@@ -925,18 +689,13 @@ registry.librechat.ai/librechat-ai/librechat-admin-panel
 registry.librechat.ai/librechat-ai/librechat-dev
 registry.librechat.ai/librechat-ai/librechat-dev-api
 registry.librechat.ai/librechat-ai/librechat-rag-api-dev-lite
-# registry.opensource.zalan.do/** # 无法判断：需认证无法枚举（已改为下方白名单中的具体仓库） | https://registry.opensource.zalan.do/v2/_catalog
 registry.opensource.zalan.do/acid/logical-backup
 registry.opensource.zalan.do/acid/pgbouncer
 registry.opensource.zalan.do/acid/postgres-operator
-# rocks.canonical.com/** # 无法判断：需认证无法核实，且据查已停用 | https://rocks.canonical.com/v2/
-# us-central1-docker.pkg.dev/k8s-staging-images/** # 无法判断：无法枚举的未发布构建 | https://raw.githubusercontent.com/kubernetes/k8s.io/main/registry.k8s.io/README.md
 us-central1-docker.pkg.dev/keephq/keep/keep-ui
-# us.gcr.io/k8s-artifacts-prod/** # 无法判断：部分镜像含 Windows 基础层（已改为下方白名单中的具体仓库） | https://us.gcr.io/v2/k8s-artifacts-prod/tags/list
 us.gcr.io/k8s-artifacts-prod/autoscaling/*
 us.gcr.io/k8s-artifacts-prod/coredns/*
 us.gcr.io/k8s-artifacts-prod/dns/*
-# us.gcr.io/k8s-artifacts-prod/etcd # 部分 tag 含 Windows 基础层，微软不允许第三方单独再分发 | https://us.gcr.io/v2/k8s-artifacts-prod/etcd/tags/list
 us.gcr.io/k8s-artifacts-prod/ingress-nginx/*
 us.gcr.io/k8s-artifacts-prod/kube-apiserver
 us.gcr.io/k8s-artifacts-prod/kube-controller-manager
