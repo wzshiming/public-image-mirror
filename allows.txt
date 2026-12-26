@@ -16,70 +16,40 @@ ghcr.io/9001/copyparty-ac # MIT / GPL | https://github.com/9001/copyparty/blob/H
 ghcr.io/aas-ee/open-web-search # Apache-2.0 | https://github.com/Aas-ee/open-webSearch/blob/HEAD/LICENSE
 ghcr.io/actions/** # MIT / Apache-2.0 | https://github.com/orgs/actions/packages?visibility=public
 ghcr.io/advplyr/audiobookshelf # GPL-3.0 | https://github.com/advplyr/audiobookshelf/blob/HEAD/LICENSE
+ghcr.io/agent-infra/** # 组织级放行，未逐一核实：Dockerfile 未公开，内置来源不明的浏览器内核 | https://ghcr.io/v2/agent-infra/sandbox/tags/list
 ghcr.io/agent-substrate/** # Apache-2.0 | https://github.com/orgs/agent-substrate/packages?visibility=public
 ghcr.io/ajnart/homarr # MIT | https://github.com/ajnart/homarr/blob/v0.16.1/LICENSE
 ghcr.io/amamba-io/** # MIT | https://github.com/orgs/amamba-io/packages?visibility=public
 ghcr.io/anduin2017/how-to-cook # Unlicense / MIT | https://github.com/Anduin2017/HowToCook/blob/HEAD/LICENSE
 ghcr.io/anomalyco/opencode # MIT | https://github.com/anomalyco/opencode/blob/HEAD/LICENSE
-ghcr.io/ansible/awx # Apache-2.0 | https://github.com/ansible/awx/blob/HEAD/LICENSE.md
-ghcr.io/ansible/awx-ee # Apache-2.0 | https://github.com/ansible/awx-ee/blob/HEAD/LICENSE.md
-ghcr.io/ansible/awx-operator # Apache-2.0 | https://github.com/ansible/awx-operator/blob/HEAD/LICENSE
-ghcr.io/ansible/receptor # Apache-2.0 | https://github.com/ansible/receptor/blob/HEAD/LICENSE.md
+ghcr.io/ansible/** # 组织级放行，未逐一核实：内置模型等许可未确认 | https://github.com/orgs/ansible/packages?visibility=public
 ghcr.io/apache/camel-karavan-operator # Apache-2.0 | https://github.com/apache/camel-karavan/blob/HEAD/LICENSE.txt
 ghcr.io/apache/flink-kubernetes-operator # Apache-2.0 | https://github.com/apache/flink-kubernetes-operator/blob/HEAD/LICENSE
 ghcr.io/apache/shardingsphere-proxy # Apache-2.0 | https://github.com/apache/shardingsphere/blob/HEAD/LICENSE
 ghcr.io/apple/** # Apache-2.0 | https://github.com/orgs/apple/packages?visibility=public
-ghcr.io/aquasecurity/node-collector # Apache-2.0 | https://github.com/aquasecurity/k8s-node-collector/blob/HEAD/LICENSE
-ghcr.io/aquasecurity/trivy # Apache-2.0 | https://github.com/aquasecurity/trivy/blob/HEAD/LICENSE
-ghcr.io/aquasecurity/trivy-checks # MIT | https://github.com/aquasecurity/trivy-checks/blob/HEAD/LICENSE
-ghcr.io/aquasecurity/trivy-db # Apache-2.0 | https://github.com/aquasecurity/trivy/blob/HEAD/docs/guide/advanced/self-hosting.md
-ghcr.io/aquasecurity/trivy-java-db # Apache-2.0 | https://github.com/aquasecurity/trivy/blob/HEAD/docs/guide/advanced/self-hosting.md
-ghcr.io/aquasecurity/trivy-operator # Apache-2.0 | https://github.com/aquasecurity/trivy-operator/blob/HEAD/LICENSE
+ghcr.io/aquasecurity/** # 组织级放行，未逐一核实：测试镜像转存第三方镜像，条款不明 | https://github.com/aquasecurity/trivy-test-images
 ghcr.io/argoproj/argo-helm/** # Apache-2.0 | https://github.com/argoproj/argo-helm
+ghcr.io/armbian/** # 组织级放行，未逐一核实：包数量过多，未能枚举核实 | https://github.com/orgs/armbian/packages?visibility=public
 ghcr.io/astral-sh/** # MIT / Apache-2.0 / MPL-2.0 | https://github.com/orgs/astral-sh/packages?visibility=public
 ghcr.io/authzed/spicedb # Apache-2.0 | https://github.com/authzed/spicedb/blob/HEAD/LICENSE
 ghcr.io/authzed/spicedb-operator # Apache-2.0 | https://github.com/authzed/spicedb-operator/blob/HEAD/LICENSE
-ghcr.io/axoflow/axosyslog # GPL / LGPL | https://github.com/axoflow/axosyslog/blob/HEAD/COPYING
-ghcr.io/axoflow/axosyslog-metrics-exporter # Apache-2.0 | https://github.com/axoflow/axosyslog-metrics-exporter/blob/HEAD/LICENSE
-ghcr.io/axoflow/openwec # GPL-3.0 | https://github.com/axoflow/openwec/blob/HEAD/LICENSE
-ghcr.io/baizeai/dataset-controller # Apache-2.0 | https://github.com/BaizeAI/dataset/blob/HEAD/LICENSE
-ghcr.io/baizeai/dataset-data-loader # Apache-2.0 | https://github.com/BaizeAI/dataset/blob/HEAD/LICENSE
-ghcr.io/baizeai/kcover-controller # Apache-2.0 | https://github.com/BaizeAI/kcover/blob/HEAD/LICENSE
-ghcr.io/baizeai/snapshot-controller # Apache-2.0 | https://github.com/BaizeAI/kube-snapshot/blob/HEAD/LICENSE
+ghcr.io/axoflow/** # 组织级放行，未逐一核实：部分镜像来自非公开仓库 | https://github.com/orgs/axoflow/packages?visibility=public
+ghcr.io/baizeai/** # 组织级放行，未逐一核实：含无许可说明的厂商工具 | https://github.com/baizeai/kcover
 ghcr.io/benc-uk/kubeview # MIT | https://github.com/benc-uk/kubeview/blob/HEAD/LICENSE
 ghcr.io/bigcode-project/evaluation-harness # Apache-2.0 | https://github.com/bigcode-project/bigcode-evaluation-harness/blob/HEAD/LICENSE
 ghcr.io/bigcode-project/evaluation-harness-multiple # Apache-2.0 / BSD-3 | https://github.com/nuprl/MultiPL-E/blob/HEAD/LICENSE
 ghcr.io/biliup/caution # MIT / GPL | https://github.com/biliup/biliup/blob/HEAD/Dockerfile
 ghcr.io/brenner-tobias/cloudflared/* # MIT / Apache-2.0 | https://github.com/brenner-tobias/addon-cloudflared
-ghcr.io/canner/wren-ai-service # AGPL-3.0 | https://github.com/Canner/WrenAI/blob/legacy/v1/LICENSE
-ghcr.io/canner/wren-bootstrap # AGPL-3.0 | https://github.com/Canner/WrenAI/blob/legacy/v1/LICENSE
-ghcr.io/canner/wren-engine # Apache-2.0 | https://github.com/Canner/wren-engine/blob/HEAD/LICENSE
-ghcr.io/canner/wren-ui # AGPL-3.0 | https://github.com/Canner/WrenAI/blob/legacy/v1/LICENSE
-ghcr.io/cdelivery-dev/cdelivery # Apache-2.0 | https://github.com/cdelivery-dev/cdelivery/blob/HEAD/LICENSE
-ghcr.io/cdelivery-dev/cdelivery-agent # Apache-2.0 | https://github.com/cdelivery-dev/cdelivery/blob/HEAD/LICENSE
-ghcr.io/cdelivery-dev/cdelivery-postgres # Apache-2.0 | https://github.com/cdelivery-dev/cdelivery/blob/HEAD/LICENSE
-ghcr.io/cdelivery-dev/hurl # Apache-2.0 | https://github.com/Orange-OpenSource/hurl/blob/HEAD/LICENSE
-ghcr.io/cdelivery-dev/insight # Apache-2.0 | https://github.com/cdelivery-dev/cdelivery/blob/HEAD/LICENSE
-ghcr.io/cdelivery-dev/insight-agent # Apache-2.0 | https://github.com/cdelivery-dev/cdelivery/blob/HEAD/LICENSE
-ghcr.io/cdelivery-dev/pingress # Apache-2.0 | https://github.com/cdelivery-dev/cdelivery/blob/HEAD/LICENSE
+ghcr.io/canner/* # 组织级放行，未逐一核实：部分镜像无源码或许可 | https://github.com/orgs/canner/packages?visibility=public
+ghcr.io/cdelivery-dev/* # 组织级放行，未逐一核实：部分镜像无源码或许可 | https://github.com/orgs/cdelivery-dev/packages?visibility=public
 ghcr.io/chaos-mesh/** # Apache-2.0 | https://github.com/orgs/chaos-mesh/packages?visibility=public
-ghcr.io/chaosblade-io/chaosblade-agent # Apache-2.0 | https://github.com/chaosblade-io/chaosblade-box-agent/blob/HEAD/LICENSE
-ghcr.io/chaosblade-io/chaosblade-box # Apache-2.0 | https://github.com/chaosblade-io/chaosblade-box/blob/HEAD/LICENSE
-ghcr.io/chaosblade-io/chaosblade-box-agent # Apache-2.0 | https://github.com/chaosblade-io/chaosblade-box-agent/blob/HEAD/LICENSE
-ghcr.io/chaosblade-io/chaosblade-operator # Apache-2.0 | https://github.com/chaosblade-io/chaosblade-operator/blob/HEAD/LICENSE
-ghcr.io/chaosblade-io/chaosblade-tool # Apache-2.0 | https://github.com/chaosblade-io/chaosblade/blob/HEAD/LICENSE
+ghcr.io/chaosblade-io/** # 组织级放行，未逐一核实：部分镜像无源码或许可 | https://github.com/orgs/chaosblade-io/packages?visibility=public
 ghcr.io/chroma-core/chroma # Apache-2.0 | https://github.com/chroma-core/chroma/blob/HEAD/LICENSE
 ghcr.io/cinnamon/kotaemon # Apache-2.0 | https://github.com/Cinnamon/kotaemon/blob/HEAD/LICENSE.txt
 ghcr.io/cloudnative-pg/** # Apache-2.0 | https://github.com/orgs/cloudnative-pg/packages?visibility=public
 ghcr.io/cloudtty/cloudshell # Apache-2.0 / MIT / GPL | https://github.com/cloudtty/cloudtty/blob/HEAD/LICENSE
-ghcr.io/clusterpedia-io/clusterpedia/apiserver # Apache-2.0 | https://github.com/clusterpedia-io/clusterpedia/blob/HEAD/LICENSE
-ghcr.io/clusterpedia-io/clusterpedia/binding-apiserver # Apache-2.0 | https://github.com/clusterpedia-io/clusterpedia/blob/HEAD/LICENSE
-ghcr.io/clusterpedia-io/clusterpedia/builder # Apache-2.0 | https://github.com/clusterpedia-io/clusterpedia/blob/HEAD/LICENSE
-ghcr.io/clusterpedia-io/clusterpedia/clustersynchro-manager # Apache-2.0 | https://github.com/clusterpedia-io/clusterpedia/blob/HEAD/LICENSE
-ghcr.io/clusterpedia-io/clusterpedia/controller-manager # Apache-2.0 | https://github.com/clusterpedia-io/clusterpedia/blob/HEAD/LICENSE
-ghcr.io/coder/code-marketplace # AGPL-3.0 | https://github.com/coder/code-marketplace/blob/HEAD/LICENSE
-ghcr.io/coder/code-server # MIT | https://github.com/coder/code-server/blob/HEAD/LICENSE
-ghcr.io/coder/envbuilder # Apache-2.0 | https://github.com/coder/envbuilder/blob/HEAD/LICENSE
+ghcr.io/clusterpedia-io/clusterpedia/* # 组织级放行，未逐一核实：sample-storage 源仓库无许可证 | https://github.com/clusterpedia-io/sample-storage
+ghcr.io/coder/** # 组织级放行，未逐一核实：部分包无源码或许可 | https://github.com/orgs/coder/packages?visibility=public
 ghcr.io/codex-team/codex.docs # Apache-2.0 | https://github.com/codex-team/codex.docs/blob/HEAD/LICENSE
 ghcr.io/containerd/nerdctl # Apache-2.0 | https://github.com/containerd/nerdctl/blob/HEAD/LICENSE
 ghcr.io/containerd/nydus-snapshotter # Apache-2.0 | https://github.com/containerd/nydus-snapshotter/blob/HEAD/LICENSE
@@ -92,6 +62,7 @@ ghcr.io/corentinth/it-tools # GPL-3.0 | https://github.com/CorentinTh/it-tools/b
 ghcr.io/cowboysysop/pytest # MIT | https://github.com/cowboysysop/docker-pytest/blob/HEAD/LICENSE
 ghcr.io/crazy-max/fail2ban # MIT | https://github.com/crazy-max/docker-fail2ban/blob/HEAD/LICENSE
 ghcr.io/danny-avila/librechat-dev # MIT / Apache-2.0 | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
+ghcr.io/daocloud/** # 组织级放行，未逐一核实：许多包没有关联源码 | https://github.com/orgs/daocloud/packages?visibility=public
 ghcr.io/dbt-labs/dbt-core # Apache-2.0 | https://github.com/dbt-labs/dbt-core/blob/HEAD/LICENSE
 ghcr.io/devmachine-fr/cert-manager-alidns-webhook # Apache-2.0 | https://github.com/DEVmachine-fr/cert-manager-alidns-webhook/blob/HEAD/LICENSE
 ghcr.io/dexidp/** # Apache-2.0 | https://github.com/orgs/dexidp/packages?visibility=public
@@ -99,9 +70,10 @@ ghcr.io/dgtlmoon/changedetection.io # Apache-2.0 / OFL | https://github.com/dgtl
 ghcr.io/ding113/claude-code-hub # MIT | https://github.com/ding113/claude-code-hub/blob/HEAD/LICENSE
 ghcr.io/docling-project/* # MIT | https://github.com/orgs/docling-project/packages?visibility=public
 ghcr.io/dtzar/** # MIT | https://github.com/dtzar?tab=packages
-ghcr.io/dynamia-ai/kube-image-watch # Apache-2.0 | https://github.com/dynamia-ai/kube-image-watch/blob/HEAD/LICENSE
+ghcr.io/dynamia-ai/** # 组织级放行，未逐一核实：部分包无公开源码或许可 | https://github.com/orgs/dynamia-ai/packages?visibility=public
 ghcr.io/easytier/easytier # LGPL-3.0 | https://github.com/EasyTier/EasyTier/blob/HEAD/LICENSE
 ghcr.io/edgestorage/* # Apache-2.0 | https://github.com/edgestorage?tab=packages
+ghcr.io/elf-io/* # 组织级放行，未逐一核实：无法枚举 | https://github.com/elf-io?tab=packages
 ghcr.io/emqx/emqx-operator # Apache-2.0 | https://github.com/emqx/emqx-operator#license
 ghcr.io/esphome/esphome # MIT / GPL-3.0 / Apache-2.0 | https://github.com/esphome/esphome/blob/HEAD/LICENSE
 ghcr.io/estrellaxd/auto_bangumi # MIT | https://github.com/EstrellaXD/Auto_Bangumi/blob/HEAD/LICENSE
@@ -139,43 +111,20 @@ ghcr.io/google/slo-generator # Apache-2.0 | https://github.com/google/slo-genera
 ghcr.io/google/yamlfmt # Apache-2.0 | https://github.com/google/yamlfmt/blob/HEAD/LICENSE
 ghcr.io/graalvm/* # GPL-2.0 with Classpath Exception | https://github.com/graalvm/container
 ghcr.io/grafana-operator/* # Apache-2.0 | https://github.com/grafana-operator/grafana-operator
-ghcr.io/grafana/alloy-operator # Apache-2.0 / AGPL-3.0 | https://github.com/grafana/alloy-operator/blob/HEAD/LICENSE
-ghcr.io/grafana/docker-otel-lgtm # Apache-2.0 / AGPL-3.0 | https://github.com/grafana/docker-otel-lgtm/blob/HEAD/LICENSE
-ghcr.io/grafana/grafana-image-renderer # Apache-2.0 / AGPL-3.0 | https://github.com/grafana/grafana-image-renderer/blob/HEAD/LICENSE
-ghcr.io/grafana/grafana-operator # Apache-2.0 / AGPL-3.0 | https://github.com/grafana/grafana-operator/blob/HEAD/LICENSE
+ghcr.io/grafana/* # 组织级放行，未逐一核实：许多包无源码或许可 | https://github.com/orgs/grafana/packages?visibility=public
 ghcr.io/grafana/helm-charts/* # Apache-2.0 / AGPL-3.0 | https://github.com/orgs/grafana/packages?visibility=public&q=helm-charts
-ghcr.io/grafana/k6 # AGPL-3.0 | https://github.com/grafana/k6/blob/HEAD/LICENSE.md
-ghcr.io/grafana/k6-operator # Apache-2.0 / AGPL-3.0 | https://github.com/grafana/k6-operator/blob/HEAD/LICENSE
 ghcr.io/headlamp-k8s/** # Apache-2.0 | https://github.com/orgs/headlamp-k8s/packages?visibility=public
 ghcr.io/helm/** # Apache-2.0 | https://github.com/orgs/helm/packages?visibility=public
 ghcr.io/hkuds/deeptutor # Apache-2.0 | https://github.com/HKUDS/DeepTutor/blob/HEAD/LICENSE
 ghcr.io/hkuds/lightrag # MIT | https://github.com/HKUDS/LightRAG/blob/HEAD/LICENSE
 ghcr.io/homarr-labs/homarr # Apache-2.0 / AGPL-3.0 | https://github.com/homarr-labs/homarr/blob/HEAD/LICENSE
-ghcr.io/home-assistant/aarch64-hassio-audio # Apache-2.0 | https://github.com/home-assistant/plugin-audio/blob/HEAD/LICENSE
-ghcr.io/home-assistant/aarch64-hassio-cli # GPL-3.0 | https://github.com/home-assistant/plugin-cli/blob/HEAD/LICENSE
-ghcr.io/home-assistant/aarch64-hassio-dns # Apache-2.0 | https://github.com/home-assistant/plugin-dns/blob/HEAD/LICENSE
-ghcr.io/home-assistant/aarch64-hassio-multicast # Apache-2.0 | https://github.com/home-assistant/plugin-multicast/blob/HEAD/LICENSE
-ghcr.io/home-assistant/aarch64-hassio-observer # Apache-2.0 | https://github.com/home-assistant/plugin-observer/blob/HEAD/LICENSE
-ghcr.io/home-assistant/aarch64-hassio-supervisor # Apache-2.0 | https://github.com/home-assistant/supervisor/blob/HEAD/LICENSE
-ghcr.io/home-assistant/amd64-hassio-audio # Apache-2.0 | https://github.com/home-assistant/plugin-audio/blob/HEAD/LICENSE
-ghcr.io/home-assistant/amd64-hassio-cli # GPL-3.0 | https://github.com/home-assistant/plugin-cli/blob/HEAD/LICENSE
-ghcr.io/home-assistant/amd64-hassio-dns # Apache-2.0 | https://github.com/home-assistant/plugin-dns/blob/HEAD/LICENSE
-ghcr.io/home-assistant/amd64-hassio-multicast # Apache-2.0 | https://github.com/home-assistant/plugin-multicast/blob/HEAD/LICENSE
-ghcr.io/home-assistant/amd64-hassio-observer # Apache-2.0 | https://github.com/home-assistant/plugin-observer/blob/HEAD/LICENSE
-ghcr.io/home-assistant/amd64-hassio-supervisor # Apache-2.0 | https://github.com/home-assistant/supervisor/blob/HEAD/LICENSE
-ghcr.io/home-assistant/home-assistant # Apache-2.0 | https://github.com/home-assistant/core/blob/HEAD/LICENSE.md
-ghcr.io/huggingface/chat-ui # Apache-2.0 | https://github.com/huggingface/chat-ui/blob/HEAD/LICENSE
-ghcr.io/huggingface/hf-csi-driver # Apache-2.0 | https://github.com/huggingface/hf-csi-driver/blob/HEAD/LICENSE
-ghcr.io/huggingface/hf-mount-fuse # Apache-2.0 | https://github.com/huggingface/hf-mount/blob/HEAD/LICENSE
-ghcr.io/hwameistor/admission # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
-ghcr.io/hwameistor/apiserver # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
-ghcr.io/hwameistor/exporter # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
-ghcr.io/hwameistor/local-disk-manager # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
-ghcr.io/hwameistor/local-storage # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
-ghcr.io/hwameistor/operator # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
-ghcr.io/hwameistor/scheduler # Apache-2.0 | https://github.com/hwameistor/hwameistor/blob/HEAD/LICENSE
+ghcr.io/home-assistant/** # 组织级放行，未逐一核实：部分 demo 镜像无许可证 | https://github.com/orgs/home-assistant/packages?visibility=public
+ghcr.io/huaweiclouddeveloper/** # 组织级放行，未逐一核实：无法枚举 | https://github.com/huaweiclouddeveloper?tab=packages
+ghcr.io/huggingface/* # 组织级放行，未逐一核实：部分包无源码或许可，厂商 SDK 条款未核 | https://github.com/orgs/huggingface/packages?visibility=public
+ghcr.io/hwameistor/** # 组织级放行，未逐一核实：部分包没有关联源码 | https://github.com/orgs/hwameistor/packages?visibility=public
 ghcr.io/iflytek/** # Apache-2.0 | https://github.com/orgs/iflytek/packages?visibility=public
 ghcr.io/immich-app/postgres # AGPL-3.0 | https://github.com/immich-app/base-images/blob/HEAD/LICENSE
+ghcr.io/infrastructure-io/** # 组织级放行，未逐一核实：topohub 无许可证 | https://github.com/infrastructure-io/topohub
 ghcr.io/inspektor-gadget/gadget/* # Apache-2.0 | https://github.com/orgs/inspektor-gadget/packages?visibility=public
 ghcr.io/jd-opensource/charts/joylive-injector # Apache-2.0 | https://github.com/jd-opensource/joylive-injector/blob/HEAD/LICENSE
 ghcr.io/jd-opensource/joylive-agent # Apache-2.0 | https://github.com/jd-opensource/joylive-agent/blob/HEAD/LICENSE
@@ -190,14 +139,10 @@ ghcr.io/k8snetworkplumbingwg/** # Apache-2.0 | https://github.com/orgs/k8snetwor
 ghcr.io/kagent-dev/kagent/controller # Apache-2.0 | https://github.com/kagent-dev/kagent/blob/HEAD/LICENSE
 ghcr.io/kagent-dev/kagent/golang-adk # Apache-2.0 | https://github.com/kagent-dev/kagent/blob/HEAD/LICENSE
 ghcr.io/kagent-dev/kagent/ui # Apache-2.0 | https://github.com/kagent-dev/kagent/blob/HEAD/LICENSE
+ghcr.io/kagenti/** # 组织级放行，未逐一核实：无法枚举 | https://github.com/orgs/kagenti/packages?visibility=public
 ghcr.io/karakeep-app/karakeep # AGPL-3.0 | https://github.com/karakeep-app/karakeep/blob/HEAD/LICENSE
 ghcr.io/kdoctor-io/** # Apache-2.0 | https://github.com/orgs/kdoctor-io/packages
-ghcr.io/kedacore/http-add-on-interceptor # Apache-2.0 | https://github.com/kedacore/http-add-on/blob/HEAD/LICENSE
-ghcr.io/kedacore/http-add-on-operator # Apache-2.0 | https://github.com/kedacore/http-add-on/blob/HEAD/LICENSE
-ghcr.io/kedacore/http-add-on-scaler # Apache-2.0 | https://github.com/kedacore/http-add-on/blob/HEAD/LICENSE
-ghcr.io/kedacore/keda # Apache-2.0 | https://github.com/kedacore/keda/blob/HEAD/LICENSE
-ghcr.io/kedacore/keda-admission-webhooks # Apache-2.0 | https://github.com/kedacore/keda/blob/HEAD/LICENSE
-ghcr.io/kedacore/keda-metrics-apiserver # Apache-2.0 | https://github.com/kedacore/keda/blob/HEAD/LICENSE
+ghcr.io/kedacore/* # 组织级放行，未逐一核实：测试镜像含 IBM MQ 客户端，条款不明 | https://raw.githubusercontent.com/kedacore/test-tools/HEAD/e2e/images/ibmmq/Dockerfile
 ghcr.io/khoj-ai/** # AGPL-3.0 / MIT | https://github.com/orgs/khoj-ai/packages
 ghcr.io/kite-org/kite # Apache-2.0 | https://github.com/kite-org/kite/blob/HEAD/LICENSE
 ghcr.io/klts-io/** # Apache-2.0 | https://github.com/orgs/klts-io/packages
@@ -209,15 +154,7 @@ ghcr.io/ksmartdata/mysql-operator-sidecar-8.0 # Apache-2.0 / GPL | https://githu
 ghcr.io/kube-logging/** # Apache-2.0 / MIT | https://github.com/orgs/kube-logging/packages
 ghcr.io/kube-vip/** # Apache-2.0 | https://github.com/orgs/kube-vip/packages
 ghcr.io/kubean-io/** # Apache-2.0 | https://github.com/orgs/kubean-io/packages
-ghcr.io/kubeflow/katib/katib-controller # Apache-2.0 | https://github.com/kubeflow/katib/blob/HEAD/LICENSE
-ghcr.io/kubeflow/katib/katib-db-manager # Apache-2.0 | https://github.com/kubeflow/katib/blob/HEAD/LICENSE
-ghcr.io/kubeflow/kfp-api-server # Apache-2.0 | https://github.com/kubeflow/pipelines/blob/HEAD/LICENSE
-ghcr.io/kubeflow/kfp-driver # Apache-2.0 | https://github.com/kubeflow/pipelines/blob/HEAD/LICENSE
-ghcr.io/kubeflow/kfp-frontend # Apache-2.0 | https://github.com/kubeflow/pipelines/blob/HEAD/LICENSE
-ghcr.io/kubeflow/kfp-launcher # Apache-2.0 | https://github.com/kubeflow/pipelines/blob/HEAD/LICENSE
-ghcr.io/kubeflow/kfp-persistence-agent # Apache-2.0 | https://github.com/kubeflow/pipelines/blob/HEAD/LICENSE
-ghcr.io/kubeflow/kfp-scheduled-workflow-controller # Apache-2.0 | https://github.com/kubeflow/pipelines/blob/HEAD/LICENSE
-ghcr.io/kubeflow/trainer/trainer-controller-manager # Apache-2.0 | https://github.com/kubeflow/trainer/blob/HEAD/LICENSE
+ghcr.io/kubeflow/** # 组织级放行，未逐一核实：CUDA/Gaudi notebook 的厂商 SDK 条款未核 | https://github.com/orgs/kubeflow/packages?page=4
 ghcr.io/kyverno/** # Apache-2.0 | https://github.com/orgs/kyverno/packages
 ghcr.io/labring/calico # Apache-2.0 | https://github.com/labring-actions/cluster-image/blob/HEAD/LICENSE
 ghcr.io/labring/fastgpt-sandbox # FastGPT License（基于 Apache-2.0，附加条件不限制再分发） | https://github.com/labring/FastGPT/blob/v4.14.0/LICENSE
@@ -226,11 +163,7 @@ ghcr.io/librespeed/speedtest # LGPL-3.0 | https://github.com/librespeed/speedtes
 ghcr.io/limlll/codex-webui # AGPL-3.0 / Apache-2.0 / MIT | https://github.com/limlll/codex-webui/blob/HEAD/LICENSE
 ghcr.io/linuxsuren/api-testing # Apache-2.0 | https://github.com/LinuxSuRen/api-testing/blob/HEAD/LICENSE
 ghcr.io/linuxsuren/atest-ext-store-orm # Apache-2.0 | https://github.com/LinuxSuRen/atest-ext-store-orm/blob/HEAD/LICENSE
-ghcr.io/llm-d/llm-d-inference-sim # Apache-2.0 | https://github.com/llm-d/llm-d-inference-sim/blob/HEAD/LICENSE
-ghcr.io/llm-d/llm-d-model-service # Apache-2.0 | https://github.com/llm-d/llm-d-model-service/blob/HEAD/LICENSE
-ghcr.io/llm-d/llm-d-router-disagg-sidecar # Apache-2.0 | https://github.com/llm-d/llm-d-router/blob/HEAD/LICENSE
-ghcr.io/llm-d/llm-d-router-endpoint-picker # Apache-2.0 | https://github.com/llm-d/llm-d-router/blob/HEAD/LICENSE
-ghcr.io/llm-d/llm-d-uds-tokenizer # Apache-2.0 | https://github.com/llm-d/llm-d-kv-cache/blob/HEAD/LICENSE
+ghcr.io/llm-d/** # 组织级放行，未逐一核实：部分运行时镜像的厂商 SDK 条款未核 | https://github.com/orgs/llm-d/packages?page=2
 ghcr.io/loft-sh/kubernetes # Apache-2.0 | https://github.com/loft-sh/kubernetes/blob/HEAD/LICENSE
 ghcr.io/logseq/logseq-webapp # AGPL-3.0 | https://github.com/logseq/logseq/blob/HEAD/LICENSE.md
 ghcr.io/luckjiawei/podux # Apache-2.0 | https://github.com/luckjiawei/podux/blob/HEAD/LICENSE
@@ -238,25 +171,18 @@ ghcr.io/luskits/** # Apache-2.0 / GPL | https://github.com/orgs/luskits/packages
 ghcr.io/mastodon/mastodon # AGPL-3.0 | https://github.com/mastodon/mastodon/blob/HEAD/LICENSE
 ghcr.io/matrixhub-ai/** # Apache-2.0 | https://github.com/orgs/matrixhub-ai/packages
 ghcr.io/maybe-finance/** # AGPL-3.0 | https://github.com/orgs/maybe-finance/packages
-ghcr.io/megacloudcontainer/cluster-resource-override-admission # Apache-2.0 | https://github.com/MegaCloudContainer/cluster-resource-override-admission/blob/HEAD/LICENSE
-ghcr.io/megacloudcontainer/cluster-resource-override-admission-operator # Apache-2.0 | https://github.com/MegaCloudContainer/cluster-resource-override-admission-operator/blob/HEAD/LICENSE
-ghcr.io/megacloudcontainer/kube-hunter # Apache-2.0 | https://github.com/MegaCloudContainer/kube-hunter/blob/HEAD/LICENSE
-ghcr.io/megacloudcontainer/kubeaudit # MIT | https://github.com/MegaCloudContainer/kubeaudit/blob/HEAD/LICENSE
+ghcr.io/megacloudcontainer/** # 组织级放行，未逐一核实：部分镜像无源码或许可 | https://github.com/orgs/megacloudcontainer/packages
+ghcr.io/mellanox/** # 组织级放行，未逐一核实：部分镜像基于 NVIDIA DOCA，条款不明 | https://www.nvidia.com/en-us/drivers/nvidia-license/networking.md
 ghcr.io/mendableai/firecrawl # AGPL-3.0 / MIT | https://github.com/firecrawl/firecrawl/blob/HEAD/LICENSE
 ghcr.io/metatool-ai/metamcp # MIT | https://github.com/metatool-ai/metamcp/blob/HEAD/LICENSE
 ghcr.io/metatube-community/metatube-server # Apache-2.0 | https://github.com/metatube-community/metatube-sdk-go/blob/HEAD/LICENSE
-ghcr.io/microsoft/garnet # MIT | https://github.com/microsoft/garnet/blob/HEAD/LICENSE
-ghcr.io/microsoft/garnet-alpine # MIT | https://github.com/microsoft/garnet/blob/HEAD/LICENSE
+ghcr.io/microsoft/** # 组织级放行，未逐一核实：包数量过多未核全，部分含 CUDA/Windows 工具链 | https://github.com/orgs/microsoft/packages
 ghcr.io/mlflow/* # Apache-2.0 | https://github.com/orgs/mlflow/packages
 ghcr.io/modelcontextprotocol/inspector # Apache-2.0 / MIT | https://github.com/modelcontextprotocol/inspector/blob/HEAD/LICENSE
 ghcr.io/mosn/** # Apache-2.0 | https://github.com/orgs/mosn/packages
-ghcr.io/nextcloud-releases/aio-apache # AGPL-3.0 | https://github.com/nextcloud/all-in-one/blob/HEAD/LICENSE
-ghcr.io/nextcloud-releases/aio-nextcloud # AGPL-3.0 | https://github.com/nextcloud/all-in-one/blob/HEAD/LICENSE
-ghcr.io/nextcloud-releases/aio-notify-push # AGPL-3.0 / GPL | https://github.com/nextcloud/all-in-one/blob/main/LICENSE
-ghcr.io/nextcloud-releases/aio-postgresql # AGPL-3.0 / GPL | https://github.com/nextcloud/all-in-one/blob/main/LICENSE
-ghcr.io/nextcloud-releases/aio-redis # AGPL-3.0 / GPL | https://github.com/nextcloud/all-in-one/blob/main/LICENSE
-ghcr.io/nextcloud-releases/all-in-one # AGPL-3.0 / GPL | https://github.com/nextcloud/all-in-one/blob/main/LICENSE
+ghcr.io/nextcloud-releases/* # 组织级放行，未逐一核实：部分镜像无源码，内容未核 | https://github.com/orgs/nextcloud-releases/packages
 ghcr.io/nicholas-fedor/watchtower # Apache-2.0 | https://github.com/nicholas-fedor/watchtower/blob/HEAD/LICENSE.md
+ghcr.io/nousresearch/* # 组织级放行，未逐一核实：看不到包列表 | https://github.com/orgs/NousResearch/packages
 ghcr.io/open-telemetry/opentelemetry-operator/* # Apache-2.0 | https://github.com/open-telemetry/opentelemetry-operator/blob/main/LICENSE
 ghcr.io/open-webui/mcpo # MIT | https://github.com/open-webui/mcpo/blob/main/LICENSE
 ghcr.io/open-webui/oikb # MIT | https://github.com/open-webui/oikb/blob/main/LICENSE
@@ -266,47 +192,24 @@ ghcr.io/openfaas/classic-watchdog # MIT | https://github.com/openfaas/classic-wa
 ghcr.io/openfaas/faas-cli # MIT | https://github.com/openfaas/faas-cli/blob/master/LICENSE
 ghcr.io/openfaas/of-watchdog # MIT | https://github.com/openfaas/of-watchdog/blob/master/LICENSE
 ghcr.io/openhands/openhands # MIT | https://github.com/OpenHands/OpenHands/blob/f4bfa7f9498110d3f193d9eea4f954305fdc70ac/LICENSE
-ghcr.io/openinsight-proj/elastic-alert # Apache-2.0 | https://github.com/openinsight-proj/elastic-alert/blob/main/LICENSE
-ghcr.io/openinsight-proj/jaeger # Apache-2.0 | https://github.com/openinsight-proj/jaeger/blob/insight-main/LICENSE
-ghcr.io/openinsight-proj/openinsight # Apache-2.0 | https://github.com/openinsight-proj/openinsight/blob/main/LICENSE
+ghcr.io/openinsight-proj/** # 组织级放行，未逐一核实：部分包无许可证或源码 | https://github.com/orgs/openinsight-proj/packages
 ghcr.io/openlistteam/openlist-git # AGPL-3.0 | https://github.com/OpenListTeam/OpenList/blob/HEAD/LICENSE
 ghcr.io/ot-container-kit/** # Apache-2.0 | https://github.com/orgs/ot-container-kit/packages
 ghcr.io/parkervcp/yolks # MIT | https://github.com/pelican-eggs/yolks/blob/HEAD/LICENSE.md
 ghcr.io/php/pie # BSD-3-Clause | https://github.com/php/pie/blob/HEAD/LICENSE.md
-ghcr.io/project-hami/hami-dra # Apache-2.0 | https://github.com/Project-HAMi/HAMi-DRA/blob/main/LICENSE
-ghcr.io/project-hami/hami-dra-monitor # Apache-2.0 | https://github.com/Project-HAMi/HAMi-DRA/blob/main/LICENSE
-ghcr.io/project-hami/hami-dra-webhook # Apache-2.0 | https://github.com/Project-HAMi/HAMi-DRA/blob/main/LICENSE
-ghcr.io/project-hami/hami-webui # Apache-2.0 | https://github.com/Project-HAMi/HAMi-WebUI/blob/main/LICENSE
-ghcr.io/project-hami/hami-webui-be-oss # Apache-2.0 | https://github.com/Project-HAMi/HAMi-WebUI/blob/main/LICENSE
-ghcr.io/project-hami/hami-webui-fe-oss # Apache-2.0 | https://github.com/Project-HAMi/HAMi-WebUI/blob/main/LICENSE
-ghcr.io/project-zot/zot # Apache-2.0 | https://github.com/project-zot/zot/blob/main/LICENSE
-ghcr.io/project-zot/zot-linux-amd64 # Apache-2.0 | https://github.com/project-zot/zot/blob/main/LICENSE
-ghcr.io/project-zot/zot-linux-arm64 # Apache-2.0 | https://github.com/project-zot/zot/blob/main/LICENSE
-ghcr.io/project-zot/zot-minimal # Apache-2.0 | https://github.com/project-zot/zot/blob/main/LICENSE
+ghcr.io/project-hami/** # 组织级放行，未逐一核实：vllm-metax 无关联源码 | https://github.com/orgs/project-hami/packages
+ghcr.io/project-zot/** # 组织级放行，未逐一核实：test-images/ci-images 转存第三方软件，未核 | https://github.com/orgs/project-zot/packages?page=2
 ghcr.io/projectcontour/** # Apache-2.0 | https://github.com/orgs/projectcontour/packages
 ghcr.io/prometheus-community/charts/* # Apache-2.0 | https://github.com/prometheus-community/helm-charts/blob/HEAD/LICENSE
-ghcr.io/pterodactyl/installers # MIT | https://github.com/pterodactyl/yolks/blob/master/LICENSE.md
-ghcr.io/pterodactyl/panel # MIT | https://github.com/pterodactyl/panel/blob/2.0-develop/LICENSE.md
-ghcr.io/pterodactyl/wings # MIT | https://github.com/pterodactyl/wings/blob/develop/LICENSE
+ghcr.io/pterodactyl/* # 组织级放行，未逐一核实：部分镜像无源码 | https://github.com/orgs/pterodactyl/packages
 ghcr.io/rails/** # MIT | https://github.com/orgs/rails/packages
-ghcr.io/rancher/aks-operator # Apache-2.0 | https://github.com/rancher/aks-operator/blob/main/License
-ghcr.io/rancher/eks-operator # Apache-2.0 | https://github.com/rancher/eks-operator/blob/main/License
-ghcr.io/rancher/fleet # Apache-2.0 | https://github.com/rancher/fleet/blob/main/LICENSE
-ghcr.io/rancher/fleet-agent # Apache-2.0 | https://github.com/rancher/fleet/blob/main/LICENSE
-ghcr.io/rancher/gke-operator # Apache-2.0 | https://github.com/rancher/gke-operator/blob/main/License
-ghcr.io/rancher/local-path-provisioner # Apache-2.0 | https://github.com/rancher/local-path-provisioner/blob/master/LICENSE
+ghcr.io/rancher/** # 组织级放行，未逐一核实：部分包许可未确认 | https://github.com/orgs/rancher/packages
 ghcr.io/rjmalagon/ollama-linux-amd-apu # MIT | https://github.com/rjmalagon/ollama-linux-amd-apu/blob/HEAD/LICENSE
 ghcr.io/rtsp/** # Apache-2.0 | https://github.com/users/rtsp/packages
-ghcr.io/run-ai/chat-ui # Apache-2.0 | https://github.com/run-ai/chat-ui/blob/main/LICENSE
-ghcr.io/run-ai/fake-gpu-operator/* # MIT / BSD-3 | https://github.com/run-ai/fake-gpu-operator/blob/main/LICENSE
-ghcr.io/run-ai/karta/* # Apache-2.0 | https://github.com/run-ai/karta/blob/main/LICENSE
+ghcr.io/run-ai/** # 组织级放行，未逐一核实：devcontainer 含 CUDA 头文件 | https://github.com/orgs/run-ai/packages
 ghcr.io/seriousm4x/upsnap # MIT | https://github.com/seriousm4x/UpSnap/blob/HEAD/LICENSE
 ghcr.io/shipwright-io/** # Apache-2.0 | https://github.com/orgs/shipwright-io/packages
-ghcr.io/siderolabs/imager # MPL-2.0 / GPL | https://github.com/siderolabs/talos/blob/main/LICENSE
-ghcr.io/siderolabs/installer # MPL-2.0 / GPL | https://github.com/siderolabs/talos/blob/main/LICENSE
-ghcr.io/siderolabs/kubelet # Apache-2.0 | https://github.com/siderolabs/kubelet/blob/main/LICENSE
-ghcr.io/siderolabs/talos # MPL-2.0 / GPL | https://github.com/siderolabs/talos/blob/main/LICENSE
-ghcr.io/siderolabs/talosctl # MPL-2.0 / GPL | https://github.com/siderolabs/talos/blob/main/LICENSE
+ghcr.io/siderolabs/* # 组织级放行，未逐一核实：含 NVIDIA 专有扩展，再分发权未确认 | https://github.com/orgs/siderolabs/packages?q=nvidia
 ghcr.io/siemens/continuous-clearing # MIT | https://github.com/siemens/continuous-clearing/blob/main/LICENSE
 ghcr.io/siemens/ghostwire # MIT | https://github.com/siemens/ghostwire/blob/main/LICENSE
 ghcr.io/siemens/kas/* # MIT | https://github.com/siemens/kas/blob/master/LICENSE
@@ -326,9 +229,7 @@ ghcr.io/suwayomi/suwayomi-server # MPL-2.0 | https://github.com/Suwayomi/Suwayom
 ghcr.io/suwayomi/tachidesk # MPL-2.0 | https://github.com/Suwayomi/Suwayomi-Server/blob/HEAD/LICENSE
 ghcr.io/systemed/tilemaker # FTWPL | https://github.com/systemed/tilemaker/blob/HEAD/LICENCE.txt
 ghcr.io/tangly1024/notionnext # MIT | https://github.com/tangly1024/NotionNext/blob/HEAD/LICENSE
-ghcr.io/tektoncd/chains/* # Apache-2.0 | https://github.com/tektoncd/chains/blob/main/LICENSE
-ghcr.io/tektoncd/results/* # Apache-2.0 | https://github.com/tektoncd/results/blob/main/LICENSE
-ghcr.io/tektoncd/triggers/* # Apache-2.0 | https://github.com/tektoncd/triggers/blob/main/LICENSE
+ghcr.io/tektoncd/** # 组织级放行，未逐一核实：部分工具镜像未核 | https://github.com/orgs/tektoncd/packages?page=4
 ghcr.io/telepresenceio/* # Apache-2.0 | https://github.com/orgs/telepresenceio/packages
 ghcr.io/thomiceli/opengist # AGPL-3.0 | https://github.com/thomiceli/opengist/blob/HEAD/LICENSE
 ghcr.io/timeplus-io/proton # Apache-2.0 | https://github.com/timeplus-io/proton/blob/develop/LICENSE
@@ -337,23 +238,14 @@ ghcr.io/unifabric-io/** # Apache-2.0 / AGPL-3.0 | https://github.com/orgs/unifab
 ghcr.io/universaloj/** # MIT | https://github.com/orgs/universaloj/packages
 ghcr.io/vectordotdev/helm-charts/* # MPL-2.0 | https://github.com/orgs/vectordotdev/packages
 ghcr.io/victoriametrics/helm-charts/* # Apache-2.0 | https://github.com/orgs/victoriametrics/packages
-ghcr.io/vllm-project/guidellm # Apache-2.0 | https://github.com/vllm-project/guidellm/blob/main/LICENSE
-ghcr.io/vllm-project/semantic-router/dashboard # Apache-2.0 | https://github.com/vllm-project/semantic-router/blob/main/LICENSE
+ghcr.io/vllm-project/** # 组织级放行，未逐一核实：CANN/CUDA/ROCm 镜像的厂商条款未核 | https://github.com/orgs/vllm-project/packages
 ghcr.io/voidzero-dev/vite-plus # MIT | https://github.com/voidzero-dev/vite-plus/blob/HEAD/docker/Dockerfile
 ghcr.io/volcengine/openviking # AGPL-3.0 / Apache-2.0 / MIT / BSD | https://github.com/volcengine/OpenViking/blob/HEAD/LICENSING.md
 ghcr.io/we-promise/sure # AGPL-3.0 | https://github.com/we-promise/sure/blob/HEAD/LICENSE
 ghcr.io/webassembly/* # Apache-2.0 | https://github.com/orgs/webassembly/packages
 ghcr.io/wei-shaw/sub2api # LGPL-3.0 | https://github.com/Wei-Shaw/sub2api/blob/HEAD/LICENSE
 ghcr.io/wg-easy/wg-easy # AGPL-3.0 | https://github.com/wg-easy/wg-easy/blob/HEAD/LICENSE
-ghcr.io/wzshiming/anyproxy/* # MIT | https://github.com/wzshiming/anyproxy/blob/master/LICENSE
-ghcr.io/wzshiming/bridge/* # MIT | https://github.com/wzshiming/bridge/blob/master/LICENSE
-ghcr.io/wzshiming/easiest/* # MIT | https://github.com/wzshiming/easiest/blob/master/LICENSE
-ghcr.io/wzshiming/echoserver/* # MIT | https://github.com/wzshiming/echoserver/blob/master/LICENSE
-ghcr.io/wzshiming/fake-kubelet/* # MIT | https://github.com/wzshiming/fake-kubelet/blob/master/LICENSE
-ghcr.io/wzshiming/httpproxy/* # MIT | https://github.com/wzshiming/httpproxy/blob/master/LICENSE
-ghcr.io/wzshiming/kwok/* # Apache-2.0 | https://github.com/wzshiming/kwok/blob/main/LICENSE
-ghcr.io/wzshiming/socks5/* # MIT | https://github.com/wzshiming/socks5/blob/master/LICENSE
-ghcr.io/wzshiming/sss/* # MIT | https://github.com/wzshiming/sss/blob/master/LICENSE
+ghcr.io/wzshiming/** # 组织级放行，未逐一核实：部分包无关联源码，未全部列出 | https://github.com/users/wzshiming/packages?tab=packages
 ghcr.io/yanyang-technology-group/ycomm-web # AGPL-3.0-or-later / GPL | https://ghcr.io/v2/yanyang-technology-group/ycomm-web/manifests/latest
 ghcr.io/yeraze/meshmonitor # BSD-3-Clause / CC BY 4.0 / MIT | https://github.com/Yeraze/meshmonitor/blob/HEAD/THIRD_PARTY_DATA.md
 ghcr.io/yetone/magpie # MIT | https://github.com/yetone/magpie/blob/HEAD/LICENSE
@@ -361,11 +253,7 @@ ghcr.io/ylianst/meshcentral # Apache-2.0 | https://github.com/Ylianst/MeshCentra
 ghcr.io/zalando/** # Apache-2.0 / MIT | https://github.com/orgs/zalando/packages
 ghcr.io/zammad/zammad # AGPL-3.0 | https://github.com/zammad/zammad/blob/HEAD/LICENSE
 ghcr.io/zitadel/** # AGPL-3.0 / Apache-2.0 / MIT | https://github.com/orgs/zitadel/packages
-k8s.gcr.io/coredns/* # Apache-2.0 | https://github.com/coredns/coredns/blob/master/LICENSE
-k8s.gcr.io/kube-apiserver # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/master/LICENSE
-k8s.gcr.io/kube-controller-manager # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/master/LICENSE
-k8s.gcr.io/kube-proxy # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/master/LICENSE
-k8s.gcr.io/kube-scheduler # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/master/LICENSE
+k8s.gcr.io/** # 组织级放行，未逐一核实：顶层名称数百个，逐镜像许可未确认 | https://registry.k8s.io/v2/tags/list
 ollama.ai/library/all-minilm # Apache-2.0 | https://registry.ollama.ai/v2/library/all-minilm/manifests/latest
 ollama.ai/library/gpt-oss # Apache-2.0 | https://registry.ollama.ai/v2/library/gpt-oss/manifests/latest
 ollama.ai/library/nomic-embed-text # Apache-2.0 | https://registry.ollama.ai/v2/library/nomic-embed-text/manifests/latest
@@ -373,7 +261,8 @@ ollama.ai/library/olmo2 # Apache-2.0 | https://registry.ollama.ai/v2/library/olm
 ollama.ai/library/phi4 # MIT | https://registry.ollama.ai/v2/library/phi4/manifests/latest
 ollama.ai/library/qwen3 # Apache-2.0 | https://registry.ollama.ai/v2/library/qwen3/manifests/latest
 ollama.ai/library/smollm2 # Apache-2.0 | https://registry.ollama.ai/v2/library/smollm2/manifests/latest
-public.ecr.aws/appmesh/appmesh-controller # Apache-2.0 | https://github.com/aws/aws-app-mesh-controller-for-k8s/blob/master/LICENSE
+public.ecr.aws/amazonlinux/** # 组织级放行，未逐一核实：未找到再分发声明 | https://api.us-east-1.gallery.ecr.aws/getRepositoryCatalogData
+public.ecr.aws/appmesh/** # 组织级放行，未逐一核实：AWS 构建的 Envoy 镜像条款不明 | https://api.us-east-1.gallery.ecr.aws/describeRepositoryCatalogData
 public.ecr.aws/cloudwatch-agent/** # MIT / Apache-2.0 | https://github.com/aws/amazon-cloudwatch-agent/blob/HEAD/LICENSE
 public.ecr.aws/eks-distro/** # Apache-2.0 | https://raw.githubusercontent.com/aws/eks-distro/main/LICENSE
 public.ecr.aws/karpenter/** # Apache-2.0 | https://raw.githubusercontent.com/aws/karpenter-provider-aws/main/LICENSE
@@ -391,222 +280,32 @@ public.ecr.aws/ubuntu/redis # Canonical IP policy | https://canonical.com/legal/
 public.ecr.aws/ubuntu/squid # Canonical IP policy | https://canonical.com/legal/intellectual-property-policy
 public.ecr.aws/ubuntu/ubuntu # Canonical IP policy | https://canonical.com/legal/intellectual-property-policy
 quay.io/aipipeline/* # Apache-2.0 | https://raw.githubusercontent.com/kubeflow/kfp-tekton/master/LICENSE
-quay.io/argoproj/argo-events # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
-quay.io/argoproj/argo-rollouts # Apache-2.0 | https://github.com/argoproj/argo-rollouts/blob/master/LICENSE
-quay.io/argoproj/argo-workflows-crdinstaller # Apache-2.0 | https://github.com/argoproj/argo-workflows/blob/main/LICENSE
-quay.io/argoproj/argocd # Apache-2.0 | https://github.com/argoproj/argo-cd/blob/master/LICENSE
-quay.io/argoproj/argocd-applicationset # Apache-2.0 | https://github.com/argoproj-labs/applicationset/blob/master/LICENSE
-quay.io/argoproj/argocli # Apache-2.0 | https://github.com/argoproj/argo-workflows/blob/main/LICENSE
-quay.io/argoproj/eventbus-controller # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
-quay.io/argoproj/events-webhook # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
-quay.io/argoproj/eventsource # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
-quay.io/argoproj/eventsource-controller # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
-quay.io/argoproj/kubectl-argo-rollouts # Apache-2.0 | https://github.com/argoproj/argo-rollouts/blob/master/LICENSE
-quay.io/argoproj/sensor # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
-quay.io/argoproj/sensor-controller # Apache-2.0 | https://github.com/argoproj/argo-events/blob/master/LICENSE
-quay.io/argoproj/workflow-controller # Apache-2.0 | https://github.com/argoproj/argo-workflows/blob/main/LICENSE
+quay.io/argoproj/* # 组织级放行，未逐一核实：部分 tag 含 Windows 基础层 | https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/faq
 quay.io/argoprojlabs/* # Apache-2.0 | https://raw.githubusercontent.com/argoproj-labs/argocd-operator/master/LICENSE
 quay.io/ascend/* # 未核实，按维护者决定保留 | https://www.hiascend.com/en/legal/softlicense
 quay.io/brancz/kube-rbac-proxy # Apache-2.0 | https://github.com/brancz/kube-rbac-proxy/blob/master/LICENSE
 quay.io/buildah/* # Apache-2.0 | https://raw.githubusercontent.com/containers/buildah/main/LICENSE
-quay.io/calico/apiserver # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/bird # GPL-2.0 | https://github.com/projectcalico/bird/blob/feature-ipinip/BIRD-README
-quay.io/calico/calico # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/cni # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/confd # MIT | https://github.com/projectcalico/confd/blob/v3.1.7/LICENSE
-quay.io/calico/csi # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/ctl # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/dikastes # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/dind # Apache-2.0 | https://github.com/projectcalico/dind/blob/master/LICENSE
-quay.io/calico/envoy-gateway # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/envoy-proxy # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/envoy-ratelimit # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/felix # Apache-2.0 | https://github.com/projectcalico/felix/blob/v3.2.1/LICENSE
-quay.io/calico/flannel-migration-controller # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/gobgpd # Apache-2.0 | https://github.com/projectcalico/calico-bgp-daemon/blob/master/LICENSE
-quay.io/calico/goldmane # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/guardian # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/istio-install-cni # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/istio-pilot # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/istio-proxyv2 # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/istio-ztunnel # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/k8s-policy-agent # Apache-2.0 | https://github.com/projectcalico/k8s-policy/blob/v0.1.4/LICENSE
-quay.io/calico/key-cert-provisioner # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/kube-controllers # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/kube-policy-controller # Apache-2.0 | https://github.com/projectcalico/k8s-policy/blob/801e858/LICENSE
-quay.io/calico/leader-elector # Apache-2.0 | https://github.com/kubernetes-retired/contrib/blob/master/LICENSE
-quay.io/calico/libnetwork-plugin # Apache-2.0 | https://github.com/projectcalico/libnetwork-plugin/blob/HEAD/LICENSE
-quay.io/calico/mock-node # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/node # Apache-2.0 / GPL | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/node-driver-registrar # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/node-libnetwork # Apache-2.0 | https://github.com/projectcalico/libnetwork-plugin/blob/0acf7fb/LICENSE
-quay.io/calico/operator # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/pilot-webhook # Apache-2.0 | https://github.com/projectcalico/pilot-webhook/blob/HEAD/LICENSE
-quay.io/calico/pod2daemon-flexvol # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/routereflector # Apache-2.0 | https://github.com/projectcalico/routereflector/blob/HEAD/LICENSE
-quay.io/calico/test-signer # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/third-party-cni-plugins # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/typha # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/upgrade # Apache-2.0 | https://github.com/projectcalico/calico-upgrade/blob/HEAD/LICENSE
-quay.io/calico/webhooks # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/whisker # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/whisker-backend # Apache-2.0 | https://github.com/projectcalico/calico/blob/master/LICENSE.md
-quay.io/calico/yaobank-customer # Apache-2.0 | https://github.com/projectcalico/yaobank/blob/HEAD/LICENSE
-quay.io/calico/yaobank-database # Apache-2.0 | https://github.com/projectcalico/yaobank/blob/HEAD/LICENSE
-quay.io/calico/yaobank-summary # Apache-2.0 | https://github.com/projectcalico/yaobank/blob/HEAD/LICENSE
+quay.io/calico/* # 组织级放行，未逐一核实：部分镜像含 Windows 基础层 | https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/faq
 quay.io/ceph/ceph # LGPL-2.1 / GPL | https://github.com/ceph/ceph/blob/HEAD/container/Containerfile
 quay.io/ceph/cosi # Apache-2.0 | https://github.com/ceph/ceph-cosi/blob/HEAD/Dockerfile
 quay.io/cephcsi/cephcsi # Apache-2.0 | https://github.com/ceph/ceph-csi/blob/HEAD/deploy/cephcsi/image/Dockerfile
 quay.io/cilium/* # Apache-2.0 | https://raw.githubusercontent.com/cilium/cilium/main/LICENSE
-quay.io/coreos/butane # Apache-2.0 | https://github.com/coreos/butane/blob/HEAD/LICENSE
-quay.io/coreos/coreos-installer # Apache-2.0 | https://github.com/coreos/coreos-installer/blob/HEAD/LICENSE
-quay.io/coreos/etcd # Apache-2.0 | https://github.com/etcd-io/etcd/blob/HEAD/LICENSE
-quay.io/coreos/fcct # Apache-2.0 | https://github.com/coreos/butane/blob/HEAD/LICENSE
-quay.io/coreos/flannel # Apache-2.0 | https://github.com/flannel-io/flannel/blob/HEAD/LICENSE
-quay.io/coreos/ignition-validate # Apache-2.0 | https://github.com/coreos/ignition/blob/HEAD/LICENSE
+quay.io/coreos/* # 组织级放行，未逐一核实：含商业产品 Tectonic 镜像，未找到许可 | https://quay.io/api/v1/repository?namespace=coreos&public=true
 quay.io/csiaddons/k8s-sidecar # Apache-2.0 | https://github.com/csi-addons/kubernetes-csi-addons/blob/HEAD/build/Containerfile.sidecar
-quay.io/external_storage/cephfs-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/digitalocean-flexplugin # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/digitalocean-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/efs-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/flex-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/glusterblock-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/glusterfile-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/glusterfs-simple-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/iscsi-controller # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/local-volume-provisioner-amd64 # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/local-volume-provisioner-arm # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/local-volume-provisioner-arm64 # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/local-volume-provisioner-bootstrap # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/local-volume-provisioner-ppc64le # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/local-volume-provisioner-s390x # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/local-volume-update-pv-to-beta # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/nfs-client-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/nfs-client-provisioner-arm # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/openebs-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
-quay.io/external_storage/rbd-provisioner # Apache-2.0 | https://github.com/kubernetes-retired/external-storage/blob/HEAD/LICENSE
+quay.io/external_storage/* # 组织级放行，未逐一核实：部分 tag 含 Windows 基础层 | https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/faq
 quay.io/frrouting/frr # GPL-2.0 | https://github.com/FRRouting/frr/blob/HEAD/docker/alpine/Dockerfile
 quay.io/go-skynet/local-ai-addons # MIT | https://github.com/mudler/LocalAI/blob/HEAD/docs/content/addons/contract-reference/first-party-packages.md
 quay.io/goswagger/* # Apache-2.0 | https://raw.githubusercontent.com/go-swagger/go-swagger/master/LICENSE
 quay.io/grafana-operator/* # Apache-2.0 | https://raw.githubusercontent.com/grafana/grafana-operator/master/LICENSE
 quay.io/ibm-spectrum-scale/* # Apache-2.0 | https://raw.githubusercontent.com/IBM/ibm-spectrum-scale-csi/master/LICENSE
 quay.io/jaegertracing/* # Apache-2.0 | https://raw.githubusercontent.com/jaegertracing/jaeger/main/LICENSE
-quay.io/jetstack/base-static # Apache-2.0 | https://github.com/cert-manager/base-images/blob/HEAD/LICENSE
-quay.io/jetstack/base-static-csi # Apache-2.0 | https://github.com/cert-manager/base-images/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-acmesolver # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-acmesolver-amd64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-acmesolver-arm # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-acmesolver-arm64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-acmesolver-ppc64le # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-acmesolver-s390x # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-approver-policy # Apache-2.0 | https://github.com/cert-manager/approver-policy/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-cainjector # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-cainjector-amd64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-cainjector-arm # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-cainjector-arm64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-cainjector-ppc64le # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-cainjector-s390x # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-controller # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-controller-amd64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-controller-arm # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-controller-arm64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-controller-ppc64le # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-controller-s390x # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-csi-driver # Apache-2.0 | https://github.com/cert-manager/csi-driver/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-csi-driver-spiffe # Apache-2.0 | https://github.com/cert-manager/csi-driver-spiffe/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-csi-driver-spiffe-approver # Apache-2.0 | https://github.com/cert-manager/csi-driver-spiffe/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-ctl # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-ctl-amd64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-ctl-arm # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-ctl-arm64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-ctl-ppc64le # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-ctl-s390x # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-google-cas-issuer # Apache-2.0 | https://github.com/cert-manager/google-cas-issuer/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-ingress-shim # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-istio-agent # Apache-2.0 | https://github.com/cert-manager/istio-csr/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-istio-csr # Apache-2.0 | https://github.com/cert-manager/istio-csr/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-package-debian # Apache-2.0 | https://github.com/cert-manager/trust-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-startupapicheck # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-startupapicheck-amd64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-startupapicheck-arm # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-startupapicheck-arm64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-startupapicheck-ppc64le # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-startupapicheck-s390x # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-trust # Apache-2.0 | https://github.com/cert-manager/trust-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-webhook # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-webhook-amd64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-webhook-arm # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-webhook-arm64 # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-webhook-ppc64le # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
-quay.io/jetstack/cert-manager-webhook-s390x # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+quay.io/jetstack/* # 组织级放行，未逐一核实：部分镜像含 Windows 基础层 | https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/faq
 quay.io/jetstack/charts/* # Apache-2.0 | https://raw.githubusercontent.com/cert-manager/cert-manager/master/LICENSE
-quay.io/jetstack/cmctl # Apache-2.0 | https://github.com/cert-manager/cmctl/blob/HEAD/LICENSE
-quay.io/jetstack/kube-oidc-proxy # Apache-2.0 | https://github.com/jetstack/kube-oidc-proxy/blob/HEAD/LICENSE
-quay.io/jetstack/metrics-server-amd64 # Apache-2.0 | https://github.com/jetstack/metrics-server/blob/HEAD/LICENSE
-quay.io/jetstack/navigator-apiserver # Apache-2.0 | https://github.com/jetstack/navigator/blob/HEAD/LICENSE
-quay.io/jetstack/navigator-controller # Apache-2.0 | https://github.com/jetstack/navigator/blob/HEAD/LICENSE
-quay.io/jetstack/navigator-pilot-cassandra # Apache-2.0 | https://github.com/jetstack/navigator/blob/HEAD/LICENSE
-quay.io/jetstack/navigator-pilot-elasticsearch # Apache-2.0 | https://github.com/jetstack/navigator/blob/HEAD/LICENSE
-quay.io/jetstack/policy-approver # Apache-2.0 | https://github.com/cert-manager/approver-policy/blob/HEAD/LICENSE
-quay.io/jetstack/trust-manager # Apache-2.0 | https://github.com/cert-manager/trust-manager/blob/HEAD/LICENSE
-quay.io/jetstack/trust-pkg-debian-bookworm # Apache-2.0 | https://github.com/cert-manager/trust-manager/blob/HEAD/LICENSE
-quay.io/jetstack/trust-pkg-debian-trixie # Apache-2.0 | https://github.com/cert-manager/trust-manager/blob/HEAD/LICENSE
-quay.io/jetstack/ubuntu-nsenter # MIT / GPL | https://github.com/jetstack/ubuntu-nsenter/blob/HEAD/LICENSE
-quay.io/jetstack/vault-helper # Apache-2.0 / MPL-2.0 | https://github.com/jetstack/vault-helper/blob/HEAD/LICENSE
-quay.io/jetstack/vault-issuer # Apache-2.0 | https://github.com/cert-manager/vault-issuer/blob/HEAD/LICENSE
-quay.io/jetstack/vault-unsealer # Apache-2.0 | https://github.com/jetstack/vault-unsealer/blob/HEAD/LICENSE
-quay.io/jetstack/version-checker # Apache-2.0 | https://github.com/jetstack/version-checker/blob/HEAD/LICENSE
-quay.io/jupyter/all-spark-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
-quay.io/jupyter/base-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
-quay.io/jupyter/datascience-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
-quay.io/jupyter/docker-stacks-foundation # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
-quay.io/jupyter/julia-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
-quay.io/jupyter/minimal-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
-quay.io/jupyter/pyspark-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
-quay.io/jupyter/r-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
-quay.io/jupyter/scipy-notebook # BSD-3-Clause | https://github.com/jupyter/docker-stacks/blob/HEAD/LICENSE.md
-quay.io/jupyter/tmpnb # BSD-3-Clause | https://github.com/jupyter/tmpnb/blob/HEAD/LICENSE
+quay.io/jupyter/* # 组织级放行，未逐一核实：cuda tag 含 NVIDIA 专有库 | https://raw.githubusercontent.com/jupyter/docker-stacks/main/images/pytorch-notebook/cuda12/Dockerfile
 quay.io/jupyterhub/* # BSD-3 | https://raw.githubusercontent.com/jupyterhub/zero-to-jupyterhub-k8s/main/LICENSE
-quay.io/k0sproject/bootloose-alpine3.18 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-alpine3.19 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-alpine3.22 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-alpine3.23 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-amazonlinux2023 # Apache-2.0 / GPL-2.0 | https://github.com/amazonlinux/container-images/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-debian10 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-debian12 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-debian13 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-fedora38 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-fedora42 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-rockylinux9 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-ubuntu18.04 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-ubuntu20.04 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-ubuntu22.04 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-ubuntu24.04 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/bootloose-ubuntu26.04 # Apache-2.0 | https://github.com/k0sproject/bootloose/blob/HEAD/LICENSE
-quay.io/k0sproject/calico-cni # Apache-2.0 | https://github.com/projectcalico/calico/blob/HEAD/LICENSE.md
-quay.io/k0sproject/calico-kube-controllers # Apache-2.0 | https://github.com/projectcalico/calico/blob/HEAD/LICENSE.md
-quay.io/k0sproject/calico-node # Apache-2.0 | https://github.com/projectcalico/calico/blob/HEAD/LICENSE.md
-quay.io/k0sproject/cni-node # Apache-2.0 | https://github.com/k0sproject/cni-node/blob/HEAD/LICENSE.md
-quay.io/k0sproject/coredns # Apache-2.0 | https://github.com/coredns/coredns/blob/HEAD/LICENSE
-quay.io/k0sproject/envoy-distroless # Apache-2.0 | https://github.com/envoyproxy/envoy/blob/HEAD/LICENSE
-quay.io/k0sproject/etcd # Apache-2.0 | https://github.com/etcd-io/etcd/blob/HEAD/LICENSE
-quay.io/k0sproject/k0s # Apache-2.0 | https://github.com/k0sproject/k0s/blob/HEAD/LICENSE
-quay.io/k0sproject/k0s-distroless # Apache-2.0 | https://github.com/k0sproject/image-builder/blob/HEAD/LICENSE
-quay.io/k0sproject/k0s-gvisor-plugin # Apache-2.0 | https://github.com/k0sproject/gvisor-plugin/blob/HEAD/LICENSE
-quay.io/k0sproject/k0s-wasm-plugin # Apache-2.0 | https://github.com/k0sproject/wasm-enabler/blob/HEAD/LICENSE
-quay.io/k0sproject/k0smotron # Apache-2.0 | https://github.com/k0sproject/k0smotron/blob/HEAD/LICENSE
-quay.io/k0sproject/kube-proxy # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
-quay.io/k0sproject/kube-router # Apache-2.0 | https://github.com/cloudnativelabs/kube-router/blob/HEAD/LICENSE
-quay.io/k0sproject/metrics-server # Apache-2.0 | https://github.com/kubernetes-sigs/metrics-server/blob/HEAD/LICENSE
-quay.io/k0sproject/prometheus # Apache-2.0 | https://github.com/prometheus/prometheus/blob/HEAD/LICENSE
-quay.io/k0sproject/pushgateway-ttl # Apache-2.0 | https://github.com/dinumathai/pushgateway/blob/HEAD/LICENSE
+quay.io/k0sproject/* # 组织级放行，未逐一核实：部分镜像含 Windows 基础层 | https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/faq
 quay.io/k8scsi/* # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-csi/livenessprobe/master/LICENSE
-quay.io/kata-containers/kata-debug # Apache-2.0 | https://github.com/kata-containers/kata-containers/blob/main/tools/packaging/kata-debug/Dockerfile
-quay.io/kata-containers/kata-monitor # Apache-2.0 | https://github.com/kata-containers/kata-containers/blob/main/tools/packaging/kata-monitor/Dockerfile
-quay.io/kata-containers/kata-monitor-ci # Apache-2.0 | https://github.com/kata-containers/kata-containers/blob/main/tools/packaging/kata-monitor/Dockerfile
-quay.io/kata-containers/kata-webhook-example # Apache-2.0 | https://github.com/kata-containers/kata-containers/blob/main/tools/testing/kata-webhook/Dockerfile
-quay.io/kata-containers/kubectl # Apache-2.0 | https://github.com/kata-containers/kata-containers/blob/main/tools/packaging/kubectl/Dockerfile
-quay.io/kata-containers/numa # Apache-2.0 | https://github.com/kata-containers/kata-containers/blob/main/tests/integration/kubernetes/runtimeclass_workloads/numa/Dockerfile
+quay.io/kata-containers/* # 组织级放行，未逐一核实：kata-deploy 含 NVIDIA 组件，条款未确认 | https://raw.githubusercontent.com/kata-containers/kata-containers/main/tools/osbuilder/rootfs-builder/nvidia/nvidia_chroot.sh
 quay.io/keycloak/keycloak # Apache-2.0 | https://www.redhat.com/licenses/EULA_Red_Hat_Universal_Base_Image_English_20190422.pdf
 quay.io/kiali/* # Apache-2.0 | https://raw.githubusercontent.com/kiali/kiali/master/LICENSE
 quay.io/kiwigrid/* # MIT | https://raw.githubusercontent.com/kiwigrid/k8s-sidecar/master/LICENSE
@@ -617,9 +316,7 @@ quay.io/kubespray/kubespray # Apache-2.0 | https://github.com/kubernetes-sigs/ku
 quay.io/kubespray/vagrant # Apache-2.0 / MIT | https://github.com/kubernetes-sigs/kubespray/blob/v2.32.0/test-infra/vagrant-docker/Dockerfile
 quay.io/kubevirt/* # Apache-2.0 / BSD-3 | https://raw.githubusercontent.com/kubevirt/kubevirt/main/LICENSE
 quay.io/libpod/skopeo_cidev # Apache-2.0 | https://github.com/containers/automation_images/blob/HEAD/skopeo_cidev/Containerfile
-quay.io/martinhelmich/kube-mail # Apache-2.0 | https://github.com/martin-helmich/kube-mail/blob/HEAD/LICENSE
-quay.io/martinhelmich/prometheus-nginxlog-exporter # Apache-2.0 | https://github.com/martin-helmich/prometheus-nginxlog-exporter/blob/HEAD/LICENSE
-quay.io/martinhelmich/spacicon # MIT | https://github.com/martin-helmich/spacicon/blob/HEAD/LICENSE.txt
+quay.io/martinhelmich/** # 组织级放行，未逐一核实：k8s-deployer 无许可证 | https://quay.io/api/v1/repository?namespace=martinhelmich&public=true
 quay.io/metallb/* # Apache-2.0 / GPL | https://raw.githubusercontent.com/metallb/metallb/main/LICENSE
 quay.io/minio/directpv # AGPL-3.0 | https://github.com/minio/directpv/blob/HEAD/LICENSE
 quay.io/minio/kes # AGPL-3.0 | https://github.com/minio/kes/blob/HEAD/LICENSE
@@ -647,41 +344,24 @@ quay.io/nuclio/uhttpc # Apache-2.0 | https://github.com/nuclio/uhttpc/blob/HEAD/
 quay.io/openstack.kolla/* # Apache-2.0 | https://raw.githubusercontent.com/openstack/kolla/master/LICENSE
 quay.io/operator-framework/* # Apache-2.0 | https://raw.githubusercontent.com/operator-framework/operator-sdk/master/LICENSE
 quay.io/operatorhubio/minio-operator # Apache-2.0 / AGPL-3.0 | https://quay.io/repository/operatorhubio/minio-operator
-quay.io/opstree/k8s-vault-webhook # Apache-2.0 | https://github.com/OT-CONTAINER-KIT/k8s-vault-webhook/blob/HEAD/LICENSE
-quay.io/opstree/logging-operator # Apache-2.0 | https://github.com/OT-CONTAINER-KIT/logging-operator/blob/HEAD/LICENSE
-quay.io/opstree/mongodb-operator # Apache-2.0 | https://github.com/OT-CONTAINER-KIT/mongodb-operator/blob/HEAD/LICENSE
-quay.io/opstree/redis-operator # Apache-2.0 | https://github.com/OT-CONTAINER-KIT/redis-operator/blob/HEAD/LICENSE
+quay.io/opstree/* # 组织级放行，未逐一核实：含无许可的内部和测试镜像 | https://quay.io/api/v1/repository?namespace=opstree&public=true
 quay.io/podman/* # Apache-2.0 | https://raw.githubusercontent.com/containers/podman/main/LICENSE
 quay.io/prometheus-operator/* # Apache-2.0 | https://raw.githubusercontent.com/prometheus-operator/prometheus-operator/main/LICENSE
 quay.io/prometheus/* # Apache-2.0 | https://raw.githubusercontent.com/prometheus/prometheus/main/LICENSE
 quay.io/prometheuscommunity/* # Apache-2.0 / MIT / GPL | https://raw.githubusercontent.com/prometheus-community/postgres_exporter/master/LICENSE
 quay.io/pypa/* # MIT | https://raw.githubusercontent.com/pypa/manylinux/main/LICENSE
 quay.io/quarkus/* # Apache-2.0 | https://raw.githubusercontent.com/quarkusio/quarkus-images/main/LICENSE
-quay.io/redhat-developer/code-quarkus # Apache-2.0 | https://github.com/redhat-developer/code.quarkus.redhat.com/blob/HEAD/LICENSE
-quay.io/redhat-developer/devspaces-multicluster-redirector # EPL-2.0 | https://github.com/redhat-developer/devspaces-multicluster-redirector/blob/HEAD/LICENSE
-quay.io/redhat-developer/gitops-backend # Apache-2.0 | https://github.com/redhat-developer/gitops-backend/blob/HEAD/LICENSE
-quay.io/redhat-developer/gitops-commit-status # Apache-2.0 | https://github.com/redhat-developer/gitops-commit-status/blob/HEAD/LICENSE
-quay.io/redhat-developer/openshift-jenkins-operator # Apache-2.0 | https://github.com/redhat-developer/jenkins-operator/blob/HEAD/LICENSE
+quay.io/redhat-developer/* # 组织级放行，未逐一核实：部分镜像基于非 UBI 的红帽基础镜像 | https://quay.io/v2/redhat-developer/kam/manifests/latest
 quay.io/sameersbn/squid # MIT / GPL | https://github.com/sameersbn/docker-squid/blob/HEAD/Dockerfile
 quay.io/skopeo/* # Apache-2.0 | https://raw.githubusercontent.com/containers/skopeo/main/LICENSE
 quay.io/soketi/soketi # AGPL-3.0 | https://github.com/soketi/soketi/blob/HEAD/LICENSE
-quay.io/spotahome/redis-operator # Apache-2.0 | https://github.com/spotahome/redis-operator/blob/HEAD/LICENSE
-quay.io/spotahome/service-level-operator # Apache-2.0 | https://github.com/spotahome/service-level-operator/blob/HEAD/LICENSE
+quay.io/spotahome/* # 组织级放行，未逐一核实：部分源仓库无许可证 | https://quay.io/api/v1/repository?namespace=spotahome&public=true
 quay.io/strimzi/* # Apache-2.0 | https://raw.githubusercontent.com/strimzi/strimzi-kafka-operator/main/LICENSE
 quay.io/submariner/* # Apache-2.0 | https://raw.githubusercontent.com/submariner-io/submariner/master/LICENSE
 quay.io/tigera/operator # Apache-2.0 | https://github.com/tigera/operator/blob/HEAD/LICENSE
 registry.gitlab.com/purelb/purelb/purelb # Apache-2.0 | https://gitlab.com/purelb/purelb/-/blob/HEAD/LICENSE
 registry.heroiclabs.com/heroiclabs/nakama # Apache-2.0 | https://github.com/heroiclabs/nakama/blob/HEAD/LICENSE
-registry.k8s.io/autoscaling/* # Apache-2.0 | https://github.com/kubernetes/autoscaler/blob/HEAD/LICENSE
-registry.k8s.io/coredns/* # Apache-2.0 | https://github.com/coredns/coredns/blob/HEAD/LICENSE
-registry.k8s.io/dns/* # Apache-2.0 | https://github.com/kubernetes/dns/blob/HEAD/LICENSE
-registry.k8s.io/ingress-nginx/* # Apache-2.0 | https://github.com/kubernetes/ingress-nginx/blob/HEAD/LICENSE
-registry.k8s.io/kube-apiserver # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
-registry.k8s.io/kube-controller-manager # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
-registry.k8s.io/kube-proxy # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
-registry.k8s.io/kube-scheduler # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
-registry.k8s.io/kube-state-metrics/* # Apache-2.0 | https://github.com/kubernetes/kube-state-metrics/blob/HEAD/LICENSE
-registry.k8s.io/metrics-server/* # Apache-2.0 | https://github.com/kubernetes-sigs/metrics-server/blob/HEAD/LICENSE
+registry.k8s.io/** # 组织级放行，未逐一核实：部分镜像含 Windows 基础层 | https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/faq
 registry.librechat.ai/danny-avila/librechat-dev # MIT | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
 registry.librechat.ai/danny-avila/librechat-dev-api # MIT | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
 registry.librechat.ai/danny-avila/librechat-rag-api-dev-lite # MIT | https://github.com/danny-avila/rag_api/blob/HEAD/LICENSE
@@ -689,17 +369,7 @@ registry.librechat.ai/librechat-ai/librechat-admin-panel # AGPL-3.0 | https://gi
 registry.librechat.ai/librechat-ai/librechat-dev # MIT | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
 registry.librechat.ai/librechat-ai/librechat-dev-api # MIT | https://github.com/danny-avila/LibreChat/blob/HEAD/LICENSE
 registry.librechat.ai/librechat-ai/librechat-rag-api-dev-lite # MIT | https://github.com/danny-avila/rag_api/blob/HEAD/LICENSE
-registry.opensource.zalan.do/acid/logical-backup # MIT | https://github.com/zalando/postgres-operator/blob/HEAD/LICENSE
-registry.opensource.zalan.do/acid/pgbouncer # MIT | https://github.com/zalando/postgres-operator/blob/HEAD/LICENSE
-registry.opensource.zalan.do/acid/postgres-operator # MIT | https://github.com/zalando/postgres-operator/blob/HEAD/LICENSE
+registry.opensource.zalan.do/** # 组织级放行，未逐一核实：需认证无法枚举 | https://registry.opensource.zalan.do/v2/_catalog
+us-central1-docker.pkg.dev/k8s-staging-images/** # 组织级放行，未逐一核实：无法枚举的未发布构建 | https://raw.githubusercontent.com/kubernetes/k8s.io/main/registry.k8s.io/README.md
 us-central1-docker.pkg.dev/keephq/keep/keep-ui # MIT | https://github.com/keephq/keep/blob/HEAD/LICENSE
-us.gcr.io/k8s-artifacts-prod/autoscaling/* # Apache-2.0 | https://github.com/kubernetes/autoscaler/blob/HEAD/LICENSE
-us.gcr.io/k8s-artifacts-prod/coredns/* # Apache-2.0 | https://github.com/coredns/coredns/blob/HEAD/LICENSE
-us.gcr.io/k8s-artifacts-prod/dns/* # Apache-2.0 | https://github.com/kubernetes/dns/blob/HEAD/LICENSE
-us.gcr.io/k8s-artifacts-prod/ingress-nginx/* # Apache-2.0 | https://github.com/kubernetes/ingress-nginx/blob/HEAD/LICENSE
-us.gcr.io/k8s-artifacts-prod/kube-apiserver # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
-us.gcr.io/k8s-artifacts-prod/kube-controller-manager # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
-us.gcr.io/k8s-artifacts-prod/kube-proxy # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
-us.gcr.io/k8s-artifacts-prod/kube-scheduler # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
-us.gcr.io/k8s-artifacts-prod/kube-state-metrics/* # Apache-2.0 | https://github.com/kubernetes/kube-state-metrics/blob/HEAD/LICENSE
-us.gcr.io/k8s-artifacts-prod/metrics-server/* # Apache-2.0 | https://github.com/kubernetes-sigs/metrics-server/blob/HEAD/LICENSE
+us.gcr.io/k8s-artifacts-prod/** # 组织级放行，未逐一核实：部分镜像含 Windows 基础层 | https://us.gcr.io/v2/k8s-artifacts-prod/tags/list

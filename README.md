@@ -76,6 +76,17 @@ m.daocloud.io/registry.k8s.io/kube-apiserver
 
 ### 加速 Kubneretes
 
+#### 加速安装 kubeadm
+
+``` yaml
+apiVersion: kubeadm.k8s.io/v1beta3
+kind: ClusterConfiguration
+dns:
+  imageRepository: k8s.m.daocloud.io/coredns
+imageRepository: k8s.m.daocloud.io
+...
+```
+
 #### 加速所有 Pod
 
 https://github.com/wzshiming/repimage
