@@ -36,7 +36,8 @@ function check_match_more() {
 
 function format() {
     local file=$1
-    local lines="$(grep -v '^#' "${file}")"
+    # Drop comment lines and trailing comments before matching.
+    local lines="$(grep -v '^#' "${file}" | sed 's/[[:space:]]*#.*//')"
     for line in ${lines}; do
         if [[ "${line}" != *"*" ]]; then
             check_match  "${line}" "${lines}"
@@ -58,9 +59,10 @@ file=$1
 format "${file}" |
     sort -u |
     grep -v '^$' >$1.tmp
-# Merge comment lines back: "# <entry> # <reason>" stays at the place of <entry>.
+# Restore comments. A trailing comment stays on its entry, and a comment line
+# "# <entry> # <reason>" stays at the place of <entry>.
 {
-    awk '{ print $0 "\t" $0 }' $1.tmp
+    awk 'NR == FNR { if ($0 !~ /^#/) line[$1] = $0; next } { print $1 "\t" line[$1] }' "${file}" $1.tmp
     grep '^#' "${file}" | awk '{ print $2 "\t" $0 }'
 } | sort -s -t "$(printf '\t')" -k1,1 | cut -f2- >$1.merged && mv $1.merged $1.tmp
 mv $1.tmp $1
