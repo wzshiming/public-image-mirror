@@ -1,0 +1,153 @@
+container-registry.oracle.com/** # 含 Oracle 标准条款下的商业镜像，禁止向第三方分发 | https://www.oracle.com/downloads/licenses/standard-license.html
+cr.weaviate.io/** # 含 CC BY-NC 模型权重和企业许可代码 | https://raw.githubusercontent.com/facebookresearch/ImageBind/main/README.md
+dhi.io/** # 未取得书面确认：服务条款限制单独分发，Apache-2.0 只明确覆盖构建定义 | https://www.docker.com/legal/docker-terms-service/ ; https://github.com/docker-hardened-images/catalog/blob/main/LICENSE.txt
+docker.elastic.co/** # 旧版默认镜像为 Elastic License 1.0，禁止向第三方分发（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/elastic/elasticsearch/v7.10.2/licenses/ELASTIC-LICENSE.txt
+docker.getcollate.io/openmetadata/* # ingestion 含 msodbcsql18 和 Oracle Instant Client | https://www.chainguard.dev/legal/software-license-agreement-msodbc
+docker.getcollate.io/openmetadata/postgresql # 构建来源或许可未能确认 | https://github.com/open-metadata/OpenMetadata/blob/HEAD/LICENSE
+docker.getcollate.io/openmetadata/server # 含专有或非开源许可组件 | https://github.com/open-metadata/OpenMetadata/blob/HEAD/openmetadata-ui/LICENSE
+docker.io/** # Docker 服务条款只允许随自有软件捆绑分发，禁止单独分发和为未授权商业服务做镜像 | https://www.docker.com/legal/docker-terms-service/
+docker.stirlingpdf.com/stirlingtools/stirling-pdf # 默认构建含专有许可代码 | https://github.com/Stirling-Tools/Stirling-PDF/blob/main/app/proprietary/LICENSE
+gcr.io/** # 无法判断：多租户仓库，任何 GCP 项目都可发布，无法枚举（已改为下方白名单中的具体仓库） | https://gcr.io/v2/deeplearning-platform-release/tags/list
+gcr.io/kaniko-project/* # 构建来源或许可未能确认 | https://github.com/GoogleContainerTools/kaniko/blob/HEAD/LICENSE
+ghcr.io/666ghj/bettafish # 无法判断：仓库代码和历史因侵权函件删除，匿名拉取被拒 | https://github.com/666ghj/BettaFish/blob/announcement/README.md
+ghcr.io/abhigyanpatwari/gitnexus # 仅限非商业目的（PolyForm Noncommercial） | https://github.com/abhigyanpatwari/GitNexus/blob/main/LICENSE
+ghcr.io/abhigyanpatwari/gitnexus-web # 仅限非商业目的（PolyForm Noncommercial） | https://github.com/abhigyanpatwari/GitNexus/blob/main/LICENSE
+ghcr.io/ai-dock/comfyui # 分发镜像需作者明确授权 | https://github.com/ai-dock/comfyui/blob/main/LICENSE.md
+ghcr.io/ai-dynamo/** # 部分镜像基于 NVIDIA 容器，禁止单独分发 | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf
+ghcr.io/ai-dynamo/grove/* # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/ai-dynamo/grove/blob/HEAD/LICENSE
+ghcr.io/analogj/scrutiny # 无法判断：Web 界面基于专有的 Envato 模板，第三方再分发权无法确认 | https://github.com/AnalogJ/scrutiny/blob/HEAD/webapp/frontend/LICENSE.md
+ghcr.io/apache/** # airflow 镜像含 msodbcsql18（其中核实过的仓库仍在 allows.txt） | https://www.chainguard.dev/legal/software-license-agreement-msodbc
+ghcr.io/apache/skywalking-banyandb # 部分 tag 含 Windows 基础层，微软不允许第三方单独再分发 | https://github.com/apache/skywalking-banyandb/blob/HEAD/bydbctl/Dockerfile
+ghcr.io/apache/skywalking/* # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/apache/skywalking/blob/HEAD/LICENSE
+ghcr.io/arcreel/arcreel # 有条件：旧 tag 含专有的 Claude Code 二进制 | https://ghcr.io/arcreel/arcreel:0.40.0 ; https://github.com/anthropics/claude-code/blob/main/LICENSE.md
+ghcr.io/autowarefoundation/autoware # 有条件：-cuda tag 装有 NVIDIA CUDA/TensorRT | https://github.com/autowarefoundation/autoware/blob/HEAD/ansible/roles/cuda/README.md ; https://docs.nvidia.com/cuda/eula/index.html
+ghcr.io/berriai/litellm # 镜像含企业版代码 | https://github.com/BerriAI/litellm/blob/main/litellm/enterprise/LICENSE.md
+ghcr.io/binary-husky/gpt_academic_with_latex # 内置微软 Windows 字体和方正字体 | https://ghcr.io/binary-husky/gpt_academic_with_latex:master ; https://learn.microsoft.com/en-us/typography/fonts/font-faq
+ghcr.io/blakeblackshear/** # frigate -rk tag 含 Rockchip 运行库，仅有限授权 | https://raw.githubusercontent.com/airockchip/rknn-toolkit2/master/LICENSE
+ghcr.io/browserless/chromium # 无法判断：内置 Google Chrome for Testing，未找到再分发授权 | https://github.com/browserless/browserless/blob/HEAD/docker/chromium/Dockerfile ; https://unpkg.com/playwright-core@1.66.1/browsers.json
+ghcr.io/cirruslabs/** # 含 macOS 与 Android SDK 镜像，许可禁止再分发 | https://www.apple.com/legal/sla/docs/macOSSequoia.pdf ; https://developer.android.com/studio/terms
+ghcr.io/containerd/** # 含裸 Windows 基础镜像（其中核实过的仓库仍在 allows.txt） | https://learn.microsoft.com/en-us/virtualization/windowscontainers/images-eula
+ghcr.io/containerd/nri/plugins/* # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/containerd/nri/blob/HEAD/LICENSE
+ghcr.io/coqui-ai/tts # 有条件：基于 NVIDIA CUDA 镜像，只允许作为增值衍生容器分发 | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf ; https://github.com/coqui-ai/TTS/blob/HEAD/LICENSE.txt ; https://github.com/coqui-ai/TTS/blob/HEAD/Dockerfile
+ghcr.io/cross-rs/** # Solaris 镜像含 Oracle 头文件和 libc（推断，未确认是同一份协议） | https://www.oracle.com/contracts/docs/terms_oracle_solaris_170415.pdf
+ghcr.io/decohererk/decotv # 仅限非商业目的（CC BY-NC-SA 4.0） | https://github.com/MoonTechLab/LunaTV/blob/main/LICENSE
+ghcr.io/deepflowio/rust-build # 内含 Android NDK，SDK 许可禁止再分发 | https://developer.android.com/ndk/downloads ; https://ghcr.io/v2/deepflowio/rust-build/manifests/latest (config history)
+ghcr.io/elastic/opentelemetry-demo # latest-frontend-tests 含 Chrome 和 Edge | https://explore.microsoft.com/en-us/edge/terms ; https://github.com/elastic/opentelemetry-demo/blob/HEAD/.github/workflows/component_build-images-elastic.yml ; https://ghcr.io/v2/elastic/opentelemetry-demo/manifests/latest-frontend-tests
+ghcr.io/fish2018/pansou-web # 无法判断：前端仓库没有许可证 | https://github.com/fish2018/pansou-web ; https://ghcr.io/v2/fish2018/pansou-web/manifests/latest
+ghcr.io/freecodecamp/devdocs # 打包了非开源许可的文档（如 Tailwind CSS） | https://github.com/tailwindlabs/tailwindcss.com#license ; https://github.com/freeCodeCamp/devdocs/blob/HEAD/Dockerfile ; https://devdocs.io/docs/docs.json
+ghcr.io/germondai/trawl # 有条件：内置 GeoLite2 数据库，分发有附带条件 | https://www.maxmind.com/en/geolite2/eula ; https://github.com/daijro/geoip-all-in-one#licenses ; https://github.com/germondai/trawl/blob/HEAD/apps/api/Dockerfile
+ghcr.io/getpaseo/* # 内置 Anthropic claude-agent-sdk（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/anthropics/claude-agent-sdk-typescript/main/LICENSE.md
+ghcr.io/getsentry/* # unity-docker 含 Unity Editor 和 Android SDK（其中核实过的仓库仍在 allows.txt） | https://unity.com/legal/editor-terms-of-service/software
+ghcr.io/ggerganov/llama.cpp # 有条件：CUDA tag 受 NVIDIA 容器许可限制 | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf ; https://github.com/ggml-org/llama.cpp/blob/HEAD/LICENSE ; https://ghcr.io/v2/ggerganov/llama.cpp/manifests/server-cuda-b4719
+ghcr.io/ggml-org/llama.cpp # 有条件：tag 含 CUDA、oneAPI 等厂商 SDK | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf ; https://www.intel.com/content/www/us/en/developer/articles/license/end-user-license-agreement.html ; https://github.com/ggml-org/llama.cpp/blob/HEAD/.github/workflows/docker.yml
+ghcr.io/gnzsnz/ib-gateway # 内含 IB Gateway；依据 IB 客户协议（安装时的 EULA 未取到） | https://www.lynxbroker.com/media/doc/ib_clientagreement.pdf
+ghcr.io/goauthentik/** # server 镜像含企业版代码 | https://github.com/goauthentik/authentik/blob/main/authentik/enterprise/LICENSE
+ghcr.io/google/** # xnnpack/android 含 Android NDK（其中核实过的仓库仍在 allows.txt） | https://developer.android.com/studio/terms
+ghcr.io/hassio-addons/** # 含 unifi、plex 专有软件 | https://www.ui.com/eula/ ; https://www.plex.tv/about/privacy-legal/plex-terms-of-service/
+ghcr.io/home-operations/* # 含 plex、emby 专有软件 | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/ ; https://emby.media/terms.html
+ghcr.io/imagegenius/immich # 有条件：含仅限非商业分发的 restic-proxy，另有 CUDA 库 | https://github.com/futo-org/backups/blob/HEAD/LICENSE ; https://github.com/imagegenius/docker-immich/blob/HEAD/Dockerfile ; https://github.com/futo-org/backups/blob/HEAD/packages/restic-proxy/Dockerfile ; https://docs.nvidia.com/cuda/eula/index.html
+ghcr.io/immich-app/** # -rknn tag 含 Rockchip 运行库（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/airockchip/rknn-toolkit2/master/LICENSE
+ghcr.io/imputnet/cobalt # 有条件：镜像带入 CC BY-NC-SA 的 web/ 内容 | https://github.com/imputnet/cobalt/blob/HEAD/Dockerfile ; https://github.com/imputnet/cobalt/blob/HEAD/web/README.md ; https://github.com/imputnet/cobalt/blob/HEAD/web/LICENSE
+ghcr.io/jd-opensource/** # 内置专有的 Claude Code（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
+ghcr.io/kagent-dev/** # claude-harness 内置 Claude Code（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
+ghcr.io/kagent-dev/khook/** # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/kagent-dev/khook/blob/HEAD/LICENSE
+ghcr.io/kagent-dev/kmcp/** # 子通配的包列表无法枚举，可按具体仓库核实后加回 | https://github.com/kagent-dev/kmcp/blob/HEAD/LICENSE
+ghcr.io/koodo-reader/koodo-reader # 无法判断：含无许可头、无源码的压缩代码 | https://github.com/koodo-reader/koodo-reader/blob/HEAD/LICENSE ; https://github.com/koodo-reader/koodo-reader/blob/HEAD/.gitignore ; https://github.com/koodo-reader/koodo-reader/tree/HEAD/src/assets/lib
+ghcr.io/ksmartdata/** # 含专有的 MongoDB Agent（其中核实过的仓库仍在 allows.txt） | https://github.com/mongodb/mongodb-kubernetes-operator/blob/master/scripts/dev/templates/agent/LICENSE
+ghcr.io/labring/fastgpt # 有条件：内置 MaxMind GeoLite2，EULA 限制向第三方披露 | https://github.com/labring/FastGPT/blob/HEAD/projects/app/Dockerfile ; https://github.com/labring/FastGPT/blob/HEAD/LICENSE ; https://www.maxmind.com/en/geolite2/eula
+ghcr.io/labring/lvscare # 有条件：Sealos 许可仅允许非商业免费分发 | https://github.com/labring/sealos/blob/HEAD/LICENSE.md ; https://github.com/labring/sealos/blob/HEAD/lifecycle/docker/lvscare/Dockerfile.release
+ghcr.io/lemker/unifi-os-server # 内含 Ubiquiti 专有软件 | https://www.ui.com/eula/
+ghcr.io/lunatechlab/moontv # 无法判断：匿名拉取被拒，找不到源仓库和许可
+ghcr.io/macbre/nginx-http3 # 无法判断：打包仓库没有许可证 | https://github.com/macbre/docker-nginx-http3 ; https://github.com/macbre/docker-nginx-http3/blob/HEAD/Dockerfile
+ghcr.io/metalbear-co/** # 含闭源的 operator，条款禁止分发 | https://metalbear.com/legal/terms/
+ghcr.io/mostlygeek/llama-swap # 有条件：CUDA tag 受 NVIDIA 容器许可限制 | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf ; https://github.com/mostlygeek/llama-swap/blob/HEAD/LICENSE.md
+ghcr.io/music-assistant/server # 内置 Widevine CDM 密钥，未找到分发授权 | https://github.com/music-assistant/server/blob/HEAD/Dockerfile.base ; https://github.com/music-assistant/server/blob/HEAD/.github/workflows/build-base-image.yml
+ghcr.io/neptunehub/audiomuse-ai # 有条件：-nvidia tag 受 NVIDIA 容器许可限制 | https://github.com/neptunehub/AudioMuse-AI/blob/HEAD/.github/workflows/build-nvidia.yml ; https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf
+ghcr.io/nvidia-ai-iot/vllm # 有条件：NVIDIA 容器许可禁止单独分发 | https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf ; https://ghcr.io/v2/nvidia-ai-iot/vllm/manifests/latest-jetson-thor
+ghcr.io/nvidia/** # 无法判断：含 NVIDIA 专有许可的驱动和 CUDA 镜像，未能全部核实 | https://www.nvidia.com/en-us/drivers/nvidia-license/
+ghcr.io/nvidia/gpu-operator # 含 NVIDIA CUDA 组件，不允许单独分发 | https://ghcr.io/v2/nvidia/gpu-operator (config history)
+ghcr.io/nvidia/k8s-device-plugin # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://ghcr.io/v2/nvidia/k8s-device-plugin (config labels)
+ghcr.io/nvidia/k8s-nim-operator # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://ghcr.io/v2/nvidia/k8s-device-plugin (config labels)
+ghcr.io/nvidia/kai-scheduler/* # 使用 NVIDIA 基础镜像，再分发条款不明或为专有许可 | https://github.com/orgs/NVIDIA/packages?q=kai-scheduler%2F
+ghcr.io/open-telemetry/** # 含基于 IBM WebSphere 的测试镜像（其中核实过的仓库仍在 allows.txt） | https://public.dhe.ibm.com/software/websphere/appserv/support/tools/AST/licenses/WSFPInstall/en.html
+ghcr.io/open-telemetry/opentelemetry-collector-releases/* # 部分 tag 含 Windows 基础层，微软不允许第三方单独再分发 | https://ghcr.io/v2/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-contrib/manifests/latest-windows-2022-amd64
+ghcr.io/open-webui/** # terminals 使用企业许可，禁止分发（其中核实过的仓库仍在 allows.txt） | https://github.com/open-webui/terminals/blob/HEAD/LICENSE
+ghcr.io/open-webui/open-terminal # 含 NVIDIA CUDA 组件，不允许单独分发 | https://github.com/open-webui/open-terminal/blob/main/Dockerfile
+ghcr.io/open-webui/open-webui # 含 NVIDIA CUDA 组件，不允许单独分发 | https://github.com/open-webui/open-webui/blob/main/LICENSE
+ghcr.io/open-webui/pipelines # 含 NVIDIA CUDA 组件，不允许单独分发 | https://github.com/open-webui/pipelines/blob/main/Dockerfile
+ghcr.io/openclaw/openclaw # 有条件：-browser tag 含 Google Chrome | https://github.com/openclaw/openclaw/blob/HEAD/LICENSE ; https://ghcr.io/v2/openclaw/openclaw/manifests/2026.12.20-browser
+ghcr.io/openfaas/** # OpenFaaS CE EULA 禁止分发（其中核实过的仓库仍在 allows.txt） | https://github.com/openfaas/faas/blob/master/EULA.md
+ghcr.io/openhands/agent-canvas # 内置 Anthropic 专有二进制 | https://ghcr.io/v2/openhands/agent-canvas/manifests/latest ; https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/LICENSE.md
+ghcr.io/phioranex/openclaw-docker # 内置 Anthropic claude 二进制和 Chrome | https://ghcr.io/v2/phioranex/openclaw-docker/manifests/latest ; https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/LICENSE.md
+ghcr.io/plankanban/planka # 有条件：PLANKA 社区许可带附加限制 | https://github.com/plankanban/planka/blob/master/LICENSE.md
+ghcr.io/presenton/presenton # 无法判断：内置组件没有许可证 | https://github.com/presenton/presenton/blob/HEAD/Dockerfile ; https://github.com/presenton/presenton-export
+ghcr.io/projecthami/** # 无法判断：没有找到任何包 | https://github.com/orgs/projecthami/packages
+ghcr.io/ptbsare/home-assistant-addons/aarch64-addon-sherpa-onnx-tts-stt # 无法判断：仓库无许可证，内置模型的数据集仅限非商业 | https://huggingface.co/csukuangfj/matcha-icefall-zh-baker/blob/main/README.md ; https://github.com/ptbsare/home-assistant-addons
+ghcr.io/puppeteer/puppeteer # 内置 Google Chrome | https://policies.google.com/terms
+ghcr.io/scaleapi/drugdiscoverybench # 内置专有的 Claude Code | https://ghcr.io/v2/scaleapi/drugdiscoverybench/manifests/1.0.2-lightweight ; https://github.com/anthropics/claude-code/blob/main/LICENSE.md
+ghcr.io/selvakn/gsm-sip-bridge # 有条件：免责声明禁止商业部署 | https://github.com/selvakn/gsm-sip-bridge/blob/HEAD/DISCLAIMER.md
+ghcr.io/siemens/** # developer-portal-partners 限定用途（其中核实过的仓库仍在 allows.txt） | https://github.com/siemens/developer-portal-partners/blob/HEAD/LICENSE.md
+ghcr.io/speaches-ai/speaches # 有条件：CUDA tag 受 NVIDIA 容器许可限制 | https://github.com/speaches-ai/speaches/blob/HEAD/Dockerfile ; https://developer.download.nvidia.com/licenses/NVIDIA_Deep_Learning_Container_License.pdf
+ghcr.io/spidernet-io/** # rdma-tools 含 NVIDIA HPC-X，仅限内部分发（其中核实过的仓库仍在 allows.txt） | https://developer.nvidia.com/networking/hpc-x/eula
+ghcr.io/sugarforever/peanut-shell # 有条件：含 NVIDIA 专有 CUDA 库 | https://github.com/sugarforever/peanut-shell/blob/HEAD/LICENSE ; https://ghcr.io/v2/sugarforever/peanut-shell/manifests/latest
+ghcr.io/szemeng76/lunatv # 仅限非商业目的（CC BY-NC-SA 4.0） | https://github.com/MoonTechLab/LunaTV/blob/main/LICENSE
+ghcr.io/timeplus-io/** # 构建镜像内含 Apple macOS SDK（其中核实过的仓库仍在 allows.txt） | https://www.apple.com/legal/sla/docs/xcode.pdf
+ghcr.io/toeverything/affine-graphql # 无法判断：匿名拉取被拒；后端 EE 许可禁止分发，镜像内容归属不明 | https://github.com/toeverything/AFFiNE/blob/canary/packages/backend/server/LICENSE
+ghcr.io/umami-software/umami # 有条件：内置 GeoLite2 数据库，须署名并限期删除旧版本 | https://www.maxmind.com/en/geolite2/eula
+lscr.io/linuxserver/** # 内含 plex、emby、unifi、chrome、vscode 等禁止再分发的专有软件 | https://www.plex.tv/about/privacy-legal/plex-terms-of-service/ ; https://www.ui.com/eula/ ; https://code.visualstudio.com/license
+mcr.microsoft.com/** # MCR 条款默认禁止分发（Windows 基础镜像、SQL Server 等） | https://mcr.microsoft.com/en-us/terms-of-use
+nvcr.io/** # NVIDIA 软件许可未明示授权不得分发 | https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/
+ollama.ai/** # 含非商业许可模型（如 command-r）（其中核实过的仓库仍在 allows.txt） | https://registry.ollama.ai/v2/library/command-r/blobs/sha256:945eaa8b14280408800a409b7db5d18dbb266a21610d85cb8eb32c93c3243f90
+public.ecr.aws/bitnami/* # 无法判断：目录下没有任何仓库 | https://api.us-east-1.gallery.ecr.aws/describeRepositoryCatalogData
+public.ecr.aws/datadog/** # 部分镜像受 Datadog EULA 限制，禁止分发 | https://datadoghq.com/legal/eula
+public.ecr.aws/datadog/agent # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/DataDog/datadog-agent/blob/main/LICENSE
+public.ecr.aws/datadog/cluster-agent # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/DataDog/datadog-agent/blob/main/LICENSE
+public.ecr.aws/datadog/dogstatsd # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/DataDog/datadog-agent/blob/main/LICENSE
+public.ecr.aws/datadog/operator # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/DataDog/datadog-operator/blob/main/LICENSE
+public.ecr.aws/docker/** # 含 couchbase 企业版、websphere-liberty | https://scancode-licensedb.aboutcode.org/couchbase-enterprise.LICENSE
+public.ecr.aws/dynatrace/** # Dynatrace 订阅条款禁止分发 | https://assets.dynatrace.com/global/legal/Online-SA-April-2023-English.pdf
+public.ecr.aws/dynatrace/dynatrace-bindplane-otel-collector # 仓库没有任何 tag，无法核实 | https://public.ecr.aws/v2/dynatrace/dynatrace-bindplane-otel-collector/tags/list
+public.ecr.aws/dynatrace/dynatrace-operator # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/Dynatrace/dynatrace-operator/blob/main/LICENSE
+public.ecr.aws/dynatrace/dynatrace-otel-collector # 厂商代理/operator，按严格规则删除（源码为开源许可） | https://github.com/Dynatrace/dynatrace-otel-collector/blob/main/LICENSE
+public.ecr.aws/lambda/** # 深度学习镜像含 CUDA 工具包 | https://docs.nvidia.com/cuda/eula/index.html
+public.ecr.aws/lambda/dotnet # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
+public.ecr.aws/lambda/go # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
+public.ecr.aws/lambda/java # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
+public.ecr.aws/lambda/nodejs # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
+public.ecr.aws/lambda/provided # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
+public.ecr.aws/lambda/python # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
+public.ecr.aws/lambda/ruby # 构建来源或许可未能确认 | https://github.com/aws/aws-lambda-base-images/blob/main/README.md
+public.ecr.aws/ubuntu/** # authentik-server 含企业版代码（其中核实过的仓库仍在 allows.txt） | https://raw.githubusercontent.com/goauthentik/authentik/version/2026.5.8/authentik/enterprise/LICENSE
+quay.io/brancz/* # 无法判断：个人测试仓库，许可未确认（已改为下方白名单中的具体仓库） | https://quay.io/api/v1/repository?namespace=brancz&public=true
+quay.io/go-skynet/local-ai # 有条件：GPU tag 含 CUDA 工具链或 oneAPI | https://docs.nvidia.com/cuda/eula/index.html
+quay.io/go-skynet/local-ai-backends # 有条件：GPU tag 含厂商专有库 | https://docs.nvidia.com/cuda/eula/index.html
+quay.io/kubespray/* # 含 RHEL 虚拟机磁盘，再分发须移除红帽商标（其中核实过的仓库仍在 allows.txt） | https://www.redhat.com/licenses/Red-Hat-EndUserLicenseAgreement_Global-English_202611.pdf
+quay.io/kubespray/cephfs-provisioner # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/cephfs-provisioner
+quay.io/kubespray/e2e-conformance # 仓库没有任何 tag，无法核实 | https://quay.io/repository/kubespray/e2e-conformance
+quay.io/kubespray/flannel # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/flannel
+quay.io/kubespray/flannel-cni-plugin # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/flannel-cni-plugin
+quay.io/kubespray/gitlab-kubevirt # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/gitlab-kubevirt
+quay.io/kubespray/haproxy # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/haproxy
+quay.io/kubespray/hello-world # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/hello-world
+quay.io/kubespray/k8s-netchecker-agent # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/k8s-netchecker-agent
+quay.io/kubespray/k8s-netchecker-server # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/k8s-netchecker-server
+quay.io/kubespray/kpm # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm
+quay.io/kubespray/kpm-api # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm-api
+quay.io/kubespray/kpm-backend # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm-backend
+quay.io/kubespray/kpm-ui # 构建来源或许可未能确认 | https://quay.io/repository/kubespray/kpm-ui
+quay.io/kubespray/kubectl # 仓库没有任何 tag，无法核实 | https://quay.io/repository/kubespray/kubectl
+quay.io/kubespray/kubernetes-dashboard # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/kubernetes-dashboard
+quay.io/kubespray/nginx # 转存或重打包的第三方镜像，条款不明 | https://quay.io/repository/kubespray/nginx
+quay.io/minio/* # aistor 为商业软件，禁止再分发（其中核实过的仓库仍在 allows.txt） | https://www.min.io/legal/aistor-free-agreement
+quay.io/mongodb/* # mongodb-enterprise* 的客户协议禁止分发 | https://downloads.mongodb.com/linux/mongodb-linux-x86_64-enterprise-ubuntu2204-9.0.9.tgz
+quay.io/nuclio/* # cuda-python 为 CUDA 开发工具包（其中核实过的仓库仍在 allows.txt） | https://docs.nvidia.com/cuda/eula/index.html
+quay.io/nuclio/prebaked-registry-nuclio # 转存或重打包的第三方镜像，条款不明 | https://github.com/nuclio/prebaked-registry/blob/HEAD/build.sh
+quay.io/tigera/* # calico-enterprise 为商业软件，禁止分发（其中核实过的仓库仍在 allows.txt） | https://www.tigera.io/legal/subscription-agreement/
+registry.developers.crunchydata.com/crunchydata/pgo-deployer # 开发者条款：无订阅或书面协议不得再分发 | https://www.crunchydata.com/developers/terms-of-use
+registry.gitlab.com/gitlab-org/** # 含 EE 镜像，EE 许可禁止分发 | https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/LICENSE
+registry.jujucharms.com/** # 无法判断：需认证无法枚举，任意发布者可发布 | https://registry.jujucharms.com/v2/_catalog
+registry.librechat.ai/** # 会跳转到 ghcr.io 并可拉取任意仓库（其中核实过的仓库仍在 allows.txt） | https://registry.librechat.ai/v2/_catalog
+registry.rocket.chat/** # 含企业版代码，EE 许可禁止分发 | https://github.com/RocketChat/Rocket.Chat/blob/develop/apps/meteor/ee/LICENSE
+registry.supertokens.io/** # 镜像含 ee/ 代码，EE 许可禁止分发 | https://github.com/supertokens/supertokens-core/blob/master/ee/LICENSE.md
+rocks.canonical.com/** # 无法判断：需认证无法核实，且据查已停用 | https://rocks.canonical.com/v2/
+us-central1-docker.pkg.dev/keephq/keep/keep-api # 含 ee/ 代码，EE 许可禁止分发 | https://github.com/keephq/keep/blob/HEAD/ee/LICENSE
