@@ -1,4 +1,3 @@
-# 不支持公开中转分发的条目。格式：条目 # 原因 | 依据链接。初筛结论，不是法律意见；仅作记录，目前没有程序读取本文件
 container-registry.oracle.com/** # 含 Oracle 标准条款下的商业镜像，禁止向第三方分发 | https://www.oracle.com/downloads/licenses/standard-license.html
 cr.weaviate.io/** # 含 CC BY-NC 模型权重和企业许可代码 | https://raw.githubusercontent.com/facebookresearch/ImageBind/main/README.md
 dhi.io/** # 未取得书面确认：服务条款限制单独分发，Apache-2.0 只明确覆盖构建定义 | https://www.docker.com/legal/docker-terms-service/ ; https://github.com/docker-hardened-images/catalog/blob/main/LICENSE.txt
